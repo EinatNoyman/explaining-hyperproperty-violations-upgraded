@@ -26,8 +26,8 @@ AIGER literal encoding: an even literal is a variable, an odd literal is that
 variable negated, literal 0 is FALSE and 1 is TRUE.
 
 Usage:
-    python tools/aag2smv.py examples/leaky_mux/leaky_mux.aag
-    python tools/aag2smv.py examples/*/[a-z]*.aag --verify --steps 10
+    python tools/aag2smv.py benchmarks/examples/leaky_mux/leaky_mux.aag
+    python tools/aag2smv.py benchmarks/benchmarks/examples/*/[a-z]*.aag --verify --steps 10
 """
 
 import argparse
@@ -130,7 +130,7 @@ def sanitize(name):
 
 
 # NuSMV keywords that must never be emitted as a variable name. `in` is a real
-# hazard: examples/triple_cause has an AIGER input literally called `in`.
+# hazard: benchmarks/examples/triple_cause has an AIGER input literally called `in`.
 RESERVED = {
     "MODULE", "VAR", "IVAR", "ASSIGN", "DEFINE", "INIT", "TRANS", "INVAR",
     "SPEC", "LTLSPEC", "CTLSPEC", "FAIRNESS", "JUSTICE", "COMPASSION",

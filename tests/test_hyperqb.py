@@ -26,7 +26,7 @@ from frontends import _formula
 from frontends.hyperqb import parse_counterexample, parse_value
 
 FIXTURE = os.path.join(TESTS_DIR, "fixtures", "hyperqb", "divider_excerpt.txt")
-SIMPLE_BUFFER = os.path.join(REPO, "examples", "simple_buffer")
+SIMPLE_BUFFER = os.path.join(REPO, "benchmarks", "examples", "simple_buffer")
 
 
 def fixture_text():
@@ -119,18 +119,17 @@ class TestFormulaRendering:
 
 class TestValidation:
     def base(self, **kw):
-        args = dict(aag="x", stateMachine="y", finiteSemantics="weak")
+        args = dict(smv="x", stateMachine="y", finiteSemantics="weak")
         args.update(kw)
         return SimpleNamespace(**args)
 
-    def test_needs_a_model_or_a_recorded_run(self):
-        with pytest.raises(frontends.FrontEndError) as exc:
-            frontends.get("hyperqb").validate(self.base())
-        assert "hyperqbModel" in str(exc.value)
+    def test_needs_no_model_file(self):
+        # -smv is the only system file; the bound is the one checker-specific input.
+        frontends.get("hyperqb").validate(self.base(hyperqbK=4))
 
     def test_running_needs_a_bound(self):
         with pytest.raises(frontends.FrontEndError) as exc:
-            frontends.get("hyperqb").validate(self.base(hyperqbModel=["m.smv"]))
+            frontends.get("hyperqb").validate(self.base())
         assert "hyperqbK" in str(exc.value)
 
     def test_recorded_run_is_enough(self):
@@ -140,7 +139,7 @@ class TestValidation:
         """Flat traces + FINITE_STRONG = the counterexample does not even
         register as a violation (STAGE0-FINDING.md)."""
         frontends.get("hyperqb").validate(
-            SimpleNamespace(aag="x", stateMachine="y", hyperqbOutput=FIXTURE))
+            SimpleNamespace(smv="x", stateMachine="y", hyperqbOutput=FIXTURE))
         assert "finiteSemantics weak" in capsys.readouterr().out
 
 
@@ -153,7 +152,7 @@ class TestLoad:
 
     def args(self, tmp_path, recorded=None):
         return SimpleNamespace(
-            aag=os.path.join(SIMPLE_BUFFER, "simple_buffer.aag"),
+            smv=os.path.join(SIMPLE_BUFFER, "simple_buffer.smv"),
             f=FORMULAS["simple_buffer"],
             outName=str(tmp_path / "out"),
             stateMachine=os.path.join(SIMPLE_BUFFER, "simple_buffer.dot"),
@@ -172,7 +171,7 @@ class TestLoad:
     def test_reported_state_agrees_with_simulating_the_aag(self, tmp_path):
         """HyperQB reports `state`; simulating the AIGER model from its
         `secret` choices must reproduce it. Guards against the SMV model and
-        the -aag model being different systems."""
+        the -smv model being different systems."""
         res = frontends.get("hyperqb").load(self.args(tmp_path))
         assert res.diagnostics["mismatches"] == 0
 

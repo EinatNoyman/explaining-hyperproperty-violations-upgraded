@@ -1,0 +1,2 @@
+Forall A . Forall B .
+(G (((req0[A] = req1[B]) & (req1[A] = req0[B]))) -> G (((grant0[A] = grant1[B]) & (grant1[A] = grant0[B]))))

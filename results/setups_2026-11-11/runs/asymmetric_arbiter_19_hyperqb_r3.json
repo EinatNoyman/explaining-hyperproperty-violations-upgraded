@@ -1,0 +1,550 @@
+{
+    "stateVariable": "state",
+    "variables": {
+        "req0": {
+            "type": "input"
+        },
+        "req1": {
+            "type": "input"
+        },
+        "grant0": {
+            "type": "output"
+        },
+        "grant1": {
+            "type": "output"
+        },
+        "state1": {
+            "type": "latch"
+        },
+        "state2": {
+            "type": "latch"
+        },
+        "state0": {
+            "type": "latch"
+        }
+    },
+    "lassoStart": -1,
+    "timesteps": [
+        [
+            {
+                "state": 0,
+                "state1": false,
+                "grant1": false,
+                "req1": true,
+                "grant0": false,
+                "state2": false,
+                "state0": false,
+                "req0": true
+            },
+            {
+                "state": 0,
+                "state1": false,
+                "grant1": false,
+                "req1": true,
+                "grant0": false,
+                "state2": false,
+                "state0": false,
+                "req0": true
+            }
+        ],
+        [
+            {
+                "state": 4,
+                "state1": true,
+                "grant1": false,
+                "req1": false,
+                "grant0": true,
+                "state2": false,
+                "state0": true,
+                "req0": true
+            },
+            {
+                "state": 4,
+                "state1": true,
+                "grant1": false,
+                "req1": true,
+                "grant0": true,
+                "state2": false,
+                "state0": true,
+                "req0": false
+            }
+        ],
+        [
+            {
+                "state": 1,
+                "state1": false,
+                "grant1": true,
+                "req1": true,
+                "grant0": false,
+                "state2": true,
+                "state0": false,
+                "req0": true
+            },
+            {
+                "state": 2,
+                "state1": true,
+                "grant1": true,
+                "req1": true,
+                "grant0": false,
+                "state2": false,
+                "state0": false,
+                "req0": true
+            }
+        ],
+        [
+            {
+                "state": 4,
+                "state1": true,
+                "grant1": false,
+                "req1": true,
+                "grant0": true,
+                "state2": false,
+                "state0": true,
+                "req0": false
+            },
+            {
+                "state": 4,
+                "state1": true,
+                "grant1": false,
+                "req1": false,
+                "grant0": true,
+                "state2": false,
+                "state0": true,
+                "req0": true
+            }
+        ],
+        [
+            {
+                "state": 2,
+                "state1": true,
+                "grant1": true,
+                "req1": false,
+                "grant0": false,
+                "state2": false,
+                "state0": false,
+                "req0": true
+            },
+            {
+                "state": 1,
+                "state1": false,
+                "grant1": true,
+                "req1": true,
+                "grant0": false,
+                "state2": true,
+                "state0": false,
+                "req0": false
+            }
+        ],
+        [
+            {
+                "state": 3,
+                "state1": false,
+                "grant1": false,
+                "req1": true,
+                "grant0": true,
+                "state2": false,
+                "state0": true,
+                "req0": false
+            },
+            {
+                "state": 4,
+                "state1": true,
+                "grant1": false,
+                "req1": false,
+                "grant0": true,
+                "state2": false,
+                "state0": true,
+                "req0": true
+            }
+        ],
+        [
+            {
+                "state": 2,
+                "state1": true,
+                "grant1": true,
+                "req1": false,
+                "grant0": false,
+                "state2": false,
+                "state0": false,
+                "req0": true
+            },
+            {
+                "state": 1,
+                "state1": false,
+                "grant1": true,
+                "req1": true,
+                "grant0": false,
+                "state2": true,
+                "state0": false,
+                "req0": false
+            }
+        ],
+        [
+            {
+                "state": 3,
+                "state1": false,
+                "grant1": false,
+                "req1": true,
+                "grant0": true,
+                "state2": false,
+                "state0": true,
+                "req0": false
+            },
+            {
+                "state": 4,
+                "state1": true,
+                "grant1": false,
+                "req1": false,
+                "grant0": true,
+                "state2": false,
+                "state0": true,
+                "req0": true
+            }
+        ],
+        [
+            {
+                "state": 2,
+                "state1": true,
+                "grant1": true,
+                "req1": false,
+                "grant0": false,
+                "state2": false,
+                "state0": false,
+                "req0": false
+            },
+            {
+                "state": 1,
+                "state1": false,
+                "grant1": true,
+                "req1": false,
+                "grant0": false,
+                "state2": true,
+                "state0": false,
+                "req0": false
+            }
+        ]
+    ],
+    "plain": "(G(((req0_0)<->(req1_1))&((req0_1)<->(req1_0))))->(G(((grant0_0)<->(grant1_1))&((grant0_1)<->(grant1_0))))",
+    "tree": {
+        "name": "root",
+        "id": -1,
+        "children": {
+            "high": [
+                1,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+            ],
+            "isAtomic": false,
+            "id": 0,
+            "name": "->",
+            "children": [
+                {
+                    "high": [
+                        1,
+                        1,
+                        1,
+                        1,
+                        1,
+                        1,
+                        1,
+                        1,
+                        1
+                    ],
+                    "isAtomic": false,
+                    "id": 1,
+                    "name": "G",
+                    "children": [
+                        {
+                            "high": [
+                                1,
+                                1,
+                                1,
+                                1,
+                                1,
+                                1,
+                                1,
+                                1,
+                                1
+                            ],
+                            "isAtomic": false,
+                            "id": 2,
+                            "name": "&",
+                            "children": [
+                                {
+                                    "high": [
+                                        1,
+                                        1,
+                                        1,
+                                        1,
+                                        1,
+                                        1,
+                                        1,
+                                        1,
+                                        1
+                                    ],
+                                    "isAtomic": false,
+                                    "id": 4,
+                                    "name": "<->",
+                                    "children": [
+                                        {
+                                            "high": [
+                                                1,
+                                                1,
+                                                1,
+                                                1,
+                                                1,
+                                                1,
+                                                1,
+                                                1,
+                                                1
+                                            ],
+                                            "isAtomic": true,
+                                            "id": 6,
+                                            "name": "req0",
+                                            "value": 200,
+                                            "variable": "req0",
+                                            "trace": 0
+                                        },
+                                        {
+                                            "high": [
+                                                1,
+                                                1,
+                                                1,
+                                                1,
+                                                1,
+                                                1,
+                                                1,
+                                                1,
+                                                1
+                                            ],
+                                            "isAtomic": true,
+                                            "id": 7,
+                                            "name": "req1",
+                                            "value": 200,
+                                            "variable": "req1",
+                                            "trace": 1
+                                        }
+                                    ]
+                                },
+                                {
+                                    "high": [
+                                        1,
+                                        1,
+                                        1,
+                                        1,
+                                        1,
+                                        1,
+                                        1,
+                                        1,
+                                        1
+                                    ],
+                                    "isAtomic": false,
+                                    "id": 11,
+                                    "name": "<->",
+                                    "children": [
+                                        {
+                                            "high": [
+                                                1,
+                                                1,
+                                                1,
+                                                1,
+                                                1,
+                                                1,
+                                                1,
+                                                1,
+                                                1
+                                            ],
+                                            "isAtomic": true,
+                                            "id": 13,
+                                            "name": "req0",
+                                            "value": 200,
+                                            "variable": "req0",
+                                            "trace": 1
+                                        },
+                                        {
+                                            "high": [
+                                                1,
+                                                1,
+                                                1,
+                                                1,
+                                                1,
+                                                1,
+                                                1,
+                                                1,
+                                                1
+                                            ],
+                                            "isAtomic": true,
+                                            "id": 14,
+                                            "name": "req1",
+                                            "value": 200,
+                                            "variable": "req1",
+                                            "trace": 0
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "high": [
+                        1,
+                        1,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0
+                    ],
+                    "isAtomic": false,
+                    "id": 18,
+                    "name": "G",
+                    "children": [
+                        {
+                            "high": [
+                                0,
+                                1,
+                                0,
+                                0,
+                                0,
+                                0,
+                                0,
+                                0,
+                                0
+                            ],
+                            "isAtomic": false,
+                            "id": 19,
+                            "name": "&",
+                            "children": [
+                                {
+                                    "high": [
+                                        0,
+                                        1,
+                                        0,
+                                        0,
+                                        0,
+                                        0,
+                                        0,
+                                        0,
+                                        0
+                                    ],
+                                    "isAtomic": false,
+                                    "id": 21,
+                                    "name": "<->",
+                                    "children": [
+                                        {
+                                            "high": [
+                                                0,
+                                                1,
+                                                0,
+                                                0,
+                                                0,
+                                                0,
+                                                0,
+                                                0,
+                                                0
+                                            ],
+                                            "isAtomic": true,
+                                            "id": 23,
+                                            "name": "grant0",
+                                            "value": 200,
+                                            "variable": "grant0",
+                                            "trace": 0
+                                        },
+                                        {
+                                            "high": [
+                                                0,
+                                                1,
+                                                0,
+                                                0,
+                                                0,
+                                                0,
+                                                0,
+                                                0,
+                                                0
+                                            ],
+                                            "isAtomic": true,
+                                            "id": 24,
+                                            "name": "grant1",
+                                            "value": 200,
+                                            "variable": "grant1",
+                                            "trace": 1
+                                        }
+                                    ]
+                                },
+                                {
+                                    "high": [
+                                        0,
+                                        0,
+                                        0,
+                                        0,
+                                        0,
+                                        0,
+                                        0,
+                                        0,
+                                        0
+                                    ],
+                                    "isAtomic": false,
+                                    "id": 28,
+                                    "name": "<->",
+                                    "children": [
+                                        {
+                                            "high": [
+                                                0,
+                                                0,
+                                                0,
+                                                0,
+                                                0,
+                                                0,
+                                                0,
+                                                0,
+                                                0
+                                            ],
+                                            "isAtomic": true,
+                                            "id": 30,
+                                            "name": "grant0",
+                                            "value": 200,
+                                            "variable": "grant0",
+                                            "trace": 1
+                                        },
+                                        {
+                                            "high": [
+                                                0,
+                                                0,
+                                                0,
+                                                0,
+                                                0,
+                                                0,
+                                                0,
+                                                0,
+                                                0
+                                            ],
+                                            "isAtomic": true,
+                                            "id": 31,
+                                            "name": "grant1",
+                                            "value": 200,
+                                            "variable": "grant1",
+                                            "trace": 0
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    "prefix": [
+        "Forall",
+        "Forall"
+    ]
+}

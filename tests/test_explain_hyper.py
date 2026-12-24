@@ -22,7 +22,7 @@ REPO_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 EXPLAINHYPER_DIR = os.path.join(REPO_ROOT, "explainhyper")
 sys.path.insert(0, EXPLAINHYPER_DIR)
 
-import aiger
+import smv
 from formula import formula as spot
 from trace import Trace
 from translator import Translator
@@ -30,7 +30,7 @@ from operators import op
 
 # ── Shared helpers (duplicated from conftest.py to avoid import issues) ──
 
-EXAMPLES_DIR = os.path.join(REPO_ROOT, "examples")
+EXAMPLES_DIR = os.path.join(REPO_ROOT, "benchmarks", "examples")
 
 FORMULAS = {
     "running_example": (
@@ -87,7 +87,7 @@ FORMULAS = {
 def make_args(example_dir, example_name, formula, has_dot=True):
     """Create a SimpleNamespace mimicking argparse output for a given example."""
     args = SimpleNamespace()
-    args.aag = os.path.join(example_dir, f"{example_name}.aag")
+    args.smv = os.path.join(example_dir, f"{example_name}.smv")
     args.cex = os.path.join(example_dir, f"{example_name}.cex")
     args.f = formula
     args.outName = os.path.join(example_dir, f"{example_name}_test_output")
@@ -435,7 +435,7 @@ class TestRunningExample:
         args = make_args(running_example_dir, "running_example",
                          FORMULAS["running_example"])
         os.chdir(running_example_dir)
-        circuit = aiger.load(args.aag)
+        circuit = smv.load(args.smv)
         negate, f, num_traces = Translator.mchyper_to_spot(args.f, circuit)
         assert num_traces == 2
 
@@ -580,7 +580,7 @@ class TestTripleForall:
 
     def test_three_traces(self, triple_forall_dir):
         """Should detect 3 trace quantifiers."""
-        circuit = aiger.load(os.path.join(triple_forall_dir, "triple_forall.aag"))
+        circuit = smv.load(os.path.join(triple_forall_dir, "triple_forall.smv"))
         negate, f, num_traces = Translator.mchyper_to_spot(
             FORMULAS["triple_forall"], circuit)
         assert num_traces == 3
@@ -596,17 +596,19 @@ class TestTripleForall:
 
 
 class TestTripleCause:
-    """Integration test for triple_cause (3 quantifiers, no dot file)."""
+    """triple_cause: three quantifiers, and a violation that needs every input set
+    on every trace, so each of the nine input events is a minimal cause alone."""
 
-    @pytest.mark.xfail(reason="triple_cause CEX uses ]i1/]i2 names but py-aiger assigns UUIDs to unnamed inputs")
-    def test_full_pipeline_no_dot(self, triple_cause_dir):
+    def test_nine_singleton_causes(self, triple_cause_dir, capsys):
         import explain_hyper
-        args = make_args(triple_cause_dir, "triple_cause",
-                         FORMULAS["triple_cause"], has_dot=False)
+        args = make_args(triple_cause_dir, "triple_cause", FORMULAS["triple_cause"])
         os.chdir(triple_cause_dir)
-        # Without stateMachine, the tool runs preprocess path only
-        high = explain_hyper.run_preprocess(args)
-        assert high is not None
+        explain_hyper.actual_causality(args)
+        out = capsys.readouterr().out
+        assert "Number of minimal causes (# C): 9" in out
+        for trace in range(3):
+            for name in ("in0", "in1", "in2"):
+                assert "[('%s', 0, 1, %d)]" % (name, trace) in out
 
 
 # ═══════════════════════════════════════════════════════════════════════════════
@@ -698,7 +700,7 @@ class TestCauseVerificationError:
         os.chdir(running_example_dir)
 
         # First run the normal pipeline to get circuit and trace info
-        circuit = aiger.load(args.aag)
+        circuit = smv.load(args.smv)
         # same chain production uses -- see Translator.mchyper_pipeline
         negate, f, fold, num_traces = Translator.mchyper_pipeline(args.f, circuit)
 
@@ -737,7 +739,7 @@ class TestCauseVerificationError:
                          FORMULAS["running_example"])
         os.chdir(running_example_dir)
 
-        circuit = aiger.load(args.aag)
+        circuit = smv.load(args.smv)
         # same chain production uses -- see Translator.mchyper_pipeline
         negate, f, fold, num_traces = Translator.mchyper_pipeline(args.f, circuit)
 
@@ -851,14 +853,14 @@ class TestEdgeCases:
         assert os.path.exists(cex_path)
 
     def test_augmented_aag_created(self, running_example_dir):
-        """The tool should create an augmented .aag file."""
+        """The tool should write the (relabelled) model next to its other outputs."""
         import explain_hyper
         args = make_args(running_example_dir, "running_example",
                          FORMULAS["running_example"])
         os.chdir(running_example_dir)
         explain_hyper.actual_causality(args)
 
-        aag_path = args.outName + "-aag.aag"
+        aag_path = args.outName + "-model.smv"
         assert os.path.exists(aag_path)
 
     def test_dot_output_created(self, running_example_dir):
@@ -913,13 +915,13 @@ class TestCircuitLoading:
     """Test that circuits load correctly."""
 
     def test_running_example_circuit(self, running_example_dir):
-        circuit = aiger.load(os.path.join(running_example_dir, "running_example.aag"))
+        circuit = smv.load(os.path.join(running_example_dir, "running_example.smv"))
         assert "hi" in circuit.inputs
         assert "lo" in circuit.outputs or any("lo" in o for o in circuit.outputs)
         assert "ho" in circuit.outputs or any("ho" in o for o in circuit.outputs)
 
     def test_triple_forall_circuit(self, triple_forall_dir):
-        circuit = aiger.load(os.path.join(triple_forall_dir, "triple_forall.aag"))
+        circuit = smv.load(os.path.join(triple_forall_dir, "triple_forall.smv"))
         assert "x" in circuit.inputs
         assert len(circuit.outputs) == 1
 
@@ -929,7 +931,7 @@ class TestGetCircuitOutputs:
 
     def test_basic_simulation(self, running_example_dir):
         import explain_hyper
-        circuit = aiger.load(os.path.join(running_example_dir, "running_example.aag"))
+        circuit = smv.load(os.path.join(running_example_dir, "running_example.smv"))
         inputs = [{"hi": 0}, {"hi": 1}]
         outputs = explain_hyper.get_circuit_outputs(circuit, inputs)
         assert len(outputs) == 2

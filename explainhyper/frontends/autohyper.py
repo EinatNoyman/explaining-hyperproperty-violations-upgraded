@@ -25,7 +25,7 @@ Witness format, recorded from a real run (tests/fixtures/autohyper/)::
 
 One line per path variable; two parenthesised groups, the prefix then the
 repeating lasso; each state a set of name/value pairs. Only the *input* columns
-are used -- outputs and latches are recomputed by simulating the -aag model,
+are used -- outputs and latches are recomputed by simulating the -smv model,
 which is also what makes the reported latch values a free consistency check.
 """
 
@@ -34,10 +34,9 @@ import re
 import subprocess
 import time
 
-import aiger
 from translator import Translator
 
-from . import _formula, _sim
+from . import _formula, _sim, _system
 from .base import FrontEnd, FrontEndError, FrontEndResult, Option, build_trace, opt, register
 
 _WITNESS_BLOCK = re.compile(r"=+\s*Witnesses\s*=+(.*?)^=====+", re.S | re.M)
@@ -86,16 +85,13 @@ class AutoHyperFrontEnd(FrontEnd):
     name = "autohyper"
     summary = "AutoHyper counterexample (lasso-shaped --witness output)."
 
-    # -aag is a common flag (parser.py): the executable model that
-    # get_circuit_outputs re-simulates when computing counterfactuals.
-    requires = ("aag",)
+    # -smv is a common flag (parser.py): AutoHyper reads it directly, and it is
+    # also the executable model that get_circuit_outputs re-simulates.
+    requires = ("smv",)
 
     options = (
         Option("-autohyperBin", "autohyperBin", default="AutoHyper",
                help="AutoHyper executable, or the .dll to run under dotnet"),
-        Option("-autohyperSystem", "autohyperSystem", nargs="+",
-               help="one system file per quantifier; the i-th quantifier is "
-                    "resolved on the i-th system"),
         Option("-autohyperMode", "autohyperMode", default="nusmv",
                choices=("nusmv", "exp", "bp"),
                help="system encoding, passed as --nusmv/--exp/--bp"),
@@ -106,29 +102,15 @@ class AutoHyperFrontEnd(FrontEnd):
 
     def validate(self, args):
         super(AutoHyperFrontEnd, self).validate(args)
-        recorded = getattr(args, "autohyperWitness", None)
-        systems = getattr(args, "autohyperSystem", None)
-        if not recorded and not systems:
-            raise FrontEndError(
-                "front end 'autohyper' needs either -autohyperSystem (to run "
-                "AutoHyper) or -autohyperWitness (to parse a recorded run)")
-        if not getattr(args, "stateMachine", None):
-            print("warning: no -stateMachine given; without a DOT transition "
-                  "system no candidate causes can be computed and the run will "
-                  "report zero causes.")
 
     def render_formula(self, mchyper_text, aps):
         return _formula.AutoHyperRenderer().render(mchyper_text)
 
     def _run(self, args, num_traces):
         """Invoke AutoHyper and return its stdout."""
-        systems = list(opt(args, self.options[1]) or [])
-        if len(systems) == 1 and num_traces > 1:
-            systems = systems * num_traces          # same system for every quantifier
-        if len(systems) != num_traces:
-            raise FrontEndError(
-                "the formula has %d quantifiers but %d system file(s) were given"
-                % (num_traces, len(systems)))
+        # One system, resolved on every quantifier: "the i-th quantifier is
+        # resolved on the i-th system".
+        systems = [os.path.abspath(args.smv)] * num_traces
 
         formula_path = args.outName + ".autohyper.hq"
         with open(formula_path, "w") as handle:
@@ -136,7 +118,7 @@ class AutoHyperFrontEnd(FrontEnd):
 
         binary = opt(args, self.options[0])
         command = (["dotnet", binary] if binary.endswith(".dll") else [binary])
-        command += ["--" + opt(args, self.options[2]), "--witness"] + systems + [formula_path]
+        command += ["--" + opt(args, self.options[1]), "--witness"] + systems + [formula_path]
 
         try:
             started = time.time()
@@ -154,7 +136,7 @@ class AutoHyperFrontEnd(FrontEnd):
     def load(self, args):
         # Ordering is fixed: the system must be loaded before the formula can be
         # rendered, because the sugar handlers expand against real signal names.
-        circuit = aiger.load(args.aag)
+        circuit = _system.load_system(args)
         negate, f, fold, num_traces = Translator.mchyper_pipeline(args.f, circuit)
 
         recorded = getattr(args, "autohyperWitness", None)
@@ -201,7 +183,7 @@ class AutoHyperFrontEnd(FrontEnd):
         mismatches = _sim.check_reported_values(reported, traces)
         if mismatches:
             print("warning: %d value(s) reported by AutoHyper disagree with "
-                  "simulating -aag; the two models may not be the same system. "
+                  "simulating -smv; the two models may not be the same system. "
                   "First: %s" % (len(mismatches), mismatches[0]))
 
         trace = build_trace(traces, lasso_start, args)

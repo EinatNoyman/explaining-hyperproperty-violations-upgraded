@@ -1,0 +1,211 @@
+diff --git a/mchyper.py b/mchyper.py
+index 29b9755..ac251c7 100755
+--- a/mchyper.py
++++ b/mchyper.py
+@@ -1,4 +1,4 @@
+-#!/usr/bin/env python2.7
++#!/usr/bin/env python3
+ # coding=utf-8
+ 
+ # reads an aag or an aig file and a formula and a strategy.aag file. 
+@@ -24,6 +24,14 @@ usage_string = 'Usage: {}.py [OPTIONS] <bmc/pdr/dot/aig/show> <-f formula/-t fil
+   --cex_file file \t specify in which file to write the cex if -cex flag is set, default is tmp.cex\n\
+   -v <num> \t\t set verbosity level (default 0)'.format(sys.argv[0]) 
+ 
++
++def _run(cmd, data=None, shell=True):
++    """Run cmd, feeding data (str), returning (stdout, stderr) as latin-1 strings
++    so binary AIGER (.aig) content round-trips unchanged."""
++    ps = Popen(cmd, shell=shell, stdin=PIPE if data is not None else None, stdout=PIPE, stderr=PIPE)
++    out, err = ps.communicate(data.encode('latin-1') if data is not None else None)
++    return out.decode('latin-1'), err.decode('latin-1')
++
+ def fun():
+     file_arg = ''
+     formula = ''
+@@ -36,7 +44,7 @@ def fun():
+     verbosity = 0
+     
+     if len(sys.argv) == 1:
+-        print usage_string
++        print(usage_string)
+         return 1;
+ 
+     skip = 0
+@@ -46,7 +54,7 @@ def fun():
+             continue
+         arg = sys.argv[i]
+         if arg == '--help' or arg == '-h':
+-            print usage_string
++            print(usage_string)
+             return 1;
+         elif arg == '-cex':
+             cex_flag = True
+@@ -114,20 +122,19 @@ def fun():
+     if file_arg == '': # no file name given, reading stdin
+         aigerfile = sys.stdin.read()
+     else: # read file
+-        af = open(file_arg, 'r')
++        af = open(file_arg, 'r', encoding='latin-1', newline='')
+         aigerfile = af.read()
+         af.close()
+     
+     if file_arg.endswith('.aig') or aigerfile.startswith('aig'):
+-        print 'Converting to Aiger ASCII format ...\n'
+-        ps = Popen([aigertools + 'aigtoaig -a'], shell=True, stdin=PIPE, stdout=PIPE, stderr=PIPE)
+-        (output,err) = ps.communicate(aigerfile)
++        print('Converting to Aiger ASCII format ...\n')
++        (output,err) = _run([aigertools + 'aigtoaig -a'], aigerfile)
+         aigerfile = output
+ 
+     #print aigerfile
+ 
+     # run the main transformation
+-    print 'Hyper Hyper!'
++    print('Hyper Hyper!')
+     #print 'Formula: ' + formulas[0].replace('\"','\\\"')
+ 
+     #print 'given strategy file: ' + strategy_arg
+@@ -136,50 +143,46 @@ def fun():
+         command_string += ' -s ' + strategy_arg
+     #print 'generated command sting: ' + command_string + '\n---- run MCHyper ----'
+ 
+-    ps = Popen(command_string, shell=True, stdin=PIPE, stdout=PIPE, stderr=PIPE) 
+-    (tool_output_raw,err) = ps.communicate(aigerfile)
++    (tool_output_raw,err) = _run(command_string, aigerfile)
+ 
+     #print 'Raw: \n' + tool_output_raw
+ 
+     #run aigtoaig twice to make sure that the output complies to the conventions regarding the literal order (smallest literals belong to outputs)
+     if (not 'no parse' in err) and (tool_output_raw.startswith('aag')):
+         # convert output from aag to aig
+-        ps = Popen([aigertools + 'aigtoaig'], shell=True, stdin=PIPE, stdout=PIPE, stderr=PIPE)
+-        (aig_output,err) = ps.communicate(tool_output_raw)
++        (aig_output,err) = _run([aigertools + 'aigtoaig'], tool_output_raw)
+         
+         if err != '': 
+-            print 'Error (aigtoaig): ' + err
+-
++            print('Error (aigtoaig): ' + err)
+         # convert output from aig to aag
+-        ps = Popen([aigertools + 'aigtoaig -a'], shell=True, stdin=PIPE, stdout=PIPE, stderr=PIPE)
+-        (tool_output,err) = ps.communicate(aig_output)
++        (tool_output,err) = _run([aigertools + 'aigtoaig -a'], aig_output)
+         
+         if err != '': 
+-            print 'Error (aigtoaig): ' + err
++            print('Error (aigtoaig): ' + err)
+     else:
+         tool_output = tool_output_raw
+ 
+     #print 'Output: \n' + tool_output 
+ 
+-    if verbosity >= 3: print 'Tool output:\n' + tool_output + '------------\n' 
++    if verbosity >= 3: print('Tool output:\n' + tool_output + '------------\n')
+     if verbosity >= 2 and err != '' and err != None: 
+-        print 'Tool error: ' + err
++        print('Tool error: ' + err)
+         #return 1
+     
+     if 'no parse' in err: 
+-        print 'Parsing error in the formula. Unfortunately, no more information is available at the moment.'
++        print('Parsing error in the formula. Unfortunately, no more information is available at the moment.')
+         return 1
+     
+     if not tool_output.startswith('aag'):
+-        print 'Error: Tool did not provide a model.'
++        print('Error: Tool did not provide a model.')
+         return 1
+ 
+     if tool_output.startswith('aag 0 0 0 0 0'):
+-        print 'Error: Aiger for strategy could not be parsed correctly.'
++        print('Error: Aiger for strategy could not be parsed correctly.')
+         return 1
+     
+     if command == 'aag':
+-        print 'Tool output (-aag):\n' + tool_output + '-------------------\n' 
++        print('Tool output (-aag):\n' + tool_output + '-------------------\n')
+         #out_f = open(out_file + '.aag', "w")
+         #out_f.write(tool_output)
+         #out_f.close
+@@ -187,30 +190,28 @@ def fun():
+         return 1
+ 
+     if command == 'aagdot':
+-        ps = Popen([aigertools + 'aigtodot'], shell=True, stdin=PIPE, stdout=PIPE, stderr=PIPE)
+-        (dot_output,err) = ps.communicate(tool_output)
++        (dot_output,err) = _run([aigertools + 'aigtodot'], tool_output)
+     
+         if err != '': 
+-            print 'Error: ' + err
++            print('Error: ' + err)
+             return
+         out_f = open(out_file + '.dot', "w")
+         
+         out_f.write(dot_output)
+         out_f.close
+-        print 'Raw dot output written to: ' + out_file + '.dot'
++        print('Raw dot output written to: ' + out_file + '.dot')
+         return 1
+     
+     
+     # convert output from aag to aig
+-    ps = Popen([aigertools + 'aigtoaig'], shell=True, stdin=PIPE, stdout=PIPE, stderr=PIPE)
+-    (aig_output,err) = ps.communicate(tool_output)
++    (aig_output,err) = _run([aigertools + 'aigtoaig'], tool_output)
+     
+     if err != '': 
+-        print 'Error (aigtoaig): ' + err
++        print('Error (aigtoaig): ' + err)
+         return
+         
+     #sys.stdout.write(aig_output)
+-    aig_tmp_file = open("tmp.aig", "w")
++    aig_tmp_file = open("tmp.aig", "w", encoding="latin-1", newline="")
+     aig_tmp_file.write(aig_output)
+     aig_tmp_file.close()
+     
+@@ -221,27 +222,23 @@ def fun():
+         abc_command += 'write_cex -f ' + cex_file
+     abc_command = "'" + abc_command + "'"
+ 
+-    abc = Popen(abc_bin + ' -q ' + abc_command, shell=True, stdout=PIPE, stderr=PIPE)
++    abc = Popen(abc_bin + ' -q ' + abc_command, shell=True, stdout=PIPE, stderr=PIPE, universal_newlines=True)
+ 
+-    print "ABC is running (use '-v 1' to see output of ABC)\n"
+-    
++    print("ABC is running (use '-v 1' to see output of ABC)\n")
+     (abc_output1,abc_err1) = abc.communicate()
+     
+-    if verbosity >= 1: print "---\n" + abc_output1 + "---\n"
+-    
++    if verbosity >= 1: print("---\n" + abc_output1 + "---\n")
+     cex = False
+     liveness_involved = False
+     if ('Output 0 of miter \"tmp\" was asserted in frame' in abc_output1):
+         cex = True
+-        print 'Counterexample found. Safety violation.'
+-        
++        print('Counterexample found. Safety violation.')
+     if ('Output 1 of miter \"tmp\" was asserted in frame' in abc_output1) :
+         cex = True
+         liveness_involved = True
+-        print 'Counterexample found. Liveness involved.'
+-        
++        print('Counterexample found. Liveness involved.')
+     if cex and cex_flag:
+-        print 'Writing counterexample to: ' + cex_file
++        print('Writing counterexample to: ' + cex_file)
+         cex_f = open(cex_file, "r")
+         cex_file_content = cex_f.read()
+         cex_f.close()
+@@ -250,8 +247,7 @@ def fun():
+         cex_f.write(cex_file_content)
+         cex_f.close()
+     
+-    print ""
+-    
++    print("")
+     return 0
+     
+     

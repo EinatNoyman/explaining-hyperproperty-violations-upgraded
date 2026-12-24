@@ -1,2 +1,0 @@
-forall A. forall B.
-G (({"out"_A} <-> {"out"_B}))

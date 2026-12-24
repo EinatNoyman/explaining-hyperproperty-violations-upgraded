@@ -1,0 +1,2 @@
+forall A. forall B. forall C.
+G (!(({"violation"_A} & ({"violation"_B} & {"violation"_C}))))

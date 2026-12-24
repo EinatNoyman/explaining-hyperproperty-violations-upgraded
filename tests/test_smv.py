@@ -15,8 +15,8 @@ if EXPLAINHYPER_DIR not in sys.path:
 import aiger
 import smv
 
-BENCH = os.path.join(REPO, "hyperqb-examples")
-EXAMPLES = os.path.join(REPO, "examples")
+BENCH = os.path.join(REPO, "benchmarks", "hyperqb_playground")
+EXAMPLES = os.path.join(REPO, "benchmarks", "examples")
 SIMPLE_BUFFER_SMV = os.path.join(EXAMPLES, "simple_buffer", "simple_buffer.smv")
 SIMPLE_BUFFER_AAG = os.path.join(EXAMPLES, "simple_buffer", "simple_buffer.aag")
 
@@ -81,9 +81,52 @@ class TestUnsupported:
         with pytest.raises(smv.SmvUnsupportedError):
             smv.parse_smv(text)
 
-    def test_non_zero_based_range_rejected(self):
+    def test_negative_range_rejected(self):
         with pytest.raises(smv.SmvUnsupportedError):
-            smv.parse_smv("MODULE main VAR x : 1..3;")
+            smv.parse_smv("MODULE main VAR x : -1..3;")
+
+
+class TestExtendedFragment:
+    """Constructs added so more of the HyperQB benchmark models can be read."""
+
+    def parse(self, text):
+        return smv._ExprParser(smv.tokenize(text)).parse()
+
+    @pytest.mark.parametrize("text,expected", [
+        ("7 mod 3", 1), ("6 / 4", 1), ("2 * 3 + 1", 7), ("1 + 2 * 3", 7),
+        ("(2 * 1 - 1) * (1 * 1 / 1)", 1),
+        ("FALSE -> FALSE", 1), ("TRUE -> FALSE", 0), ("TRUE <-> TRUE", 1),
+        ("TRUE -> FALSE -> FALSE", 1),          # right-associative: T -> (F -> F)
+        ("1 = 1 -> 2 = 3", 0),                  # -> binds loosest
+    ])
+    def test_new_operators(self, text, expected):
+        assert smv.evaluate(self.parse(text), {}) == expected
+
+    def test_offset_range(self):
+        m = smv.SmvModel(smv.parse_smv(
+            "MODULE main VAR c : 1..4; i : boolean; ASSIGN init(c) := 1; "
+            "next(c) := case c = 4 : 1; TRUE : c + 1; esac; "
+            "init(i) := {TRUE, FALSE}; next(i) := {TRUE, FALSE}; DEFINE top := c = 4;"), "")
+        sim = m.simulator(); next(sim)
+        tops = [sim.send({"i": False})[0]["top"] for _ in range(5)]
+        assert tops == [False, False, False, True, False]   # c = 1,2,3,4,1
+
+    def test_indexed_names_are_plain_identifiers(self):
+        p = smv.parse_smv("MODULE main VAR items[0] : boolean; ASSIGN init(items[0]) := FALSE; "
+                          "next(items[0]) := !items[0];")
+        assert p.var_order == ["items[0]"]
+
+    def test_init_may_refer_to_another_variable(self):
+        m = smv.SmvModel(smv.parse_smv(
+            "MODULE main VAR a : 0..3; b : 0..3; ASSIGN init(b) := a + 1; init(a) := 2; "
+            "next(a) := a; next(b) := b;"), "")
+        assert m.initial_state(lambda n: 0) == {"a": 2, "b": 3}
+
+    def test_missing_init_is_a_free_start(self):
+        """NuSMV: without init() a variable may start at any value."""
+        m = smv.SmvModel(smv.parse_smv(
+            "MODULE main VAR secret : boolean; ASSIGN next(secret) := secret;"), "")
+        assert m._init_free["secret"] and "secret" in m.inputs
 
 
 class TestBenchmarkModels:

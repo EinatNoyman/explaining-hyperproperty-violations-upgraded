@@ -36,7 +36,7 @@ A verifier that shares code with the thing it verifies cannot catch that code's 
 Run from an example directory, e.g.:
 
 ```bash
-cd examples/leaky_mux
+cd benchmarks/examples/leaky_mux
 python ../../explainhyper/explain_hyper.py -aag leaky_mux.aag -cex leaky_mux.cex \
   -f "<MCHyper formula>" -outName out -stateMachine leaky_mux.dot
 ```
@@ -226,7 +226,7 @@ Put tests in `tests/test_verify_cause.py`. The verifier is worthless if it rubbe
 ## Acceptance
 
 - `pytest tests/test_verify_cause.py -q` green, negative controls included.
-- Runs over all 9 examples in `examples/` for every front end that produced causes.
+- Runs over all 9 examples in `benchmarks/examples/` for every front end that produced causes.
 - Zero imports from `explainhyper/`; verify with
   `grep -nE "^(from|import) (explainhyper|highlighter|ltl2alt|altautomaton|trace|formula|translator|aiger|spot)" tools/verify_cause.py` returning nothing.
 - Report any cause that fails to verify as a **finding about the tool**, with the concrete

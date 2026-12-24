@@ -27,19 +27,20 @@ In addition to the python requirements above, the LTL, automata manipulation and
 
 ## Usage
 
-The input is
-- a HyperLTL specification as a string in the MCHyper (<https://github.com/reactive-systems/MCHyper>) format provided with `-f`
-- system given as DOT (.dot) and Aiger (.aag) provided with `-stateMachine` and `-aag` respectively
-- and a MCHyper counterexample (.cex) provided with `-cex`
+The input is only
+- the system as a NuSMV model (.smv), provided with `-smv`
+- and a HyperLTL specification in **hq** syntax, provided with `-f` (as text, or the path of a `.hq` file). Both hq dialects are accepted: AutoHyper's `forall A. forall B. G({"out"_A} <-> {"out"_B})` and HyperQB's `Forall A . Forall B . G(out[A] = out[B])`. Only universal quantifiers and Boolean propositions are supported. `-formulaFormat mchyper` accepts the [MCHyper](https://github.com/reactive-systems/MCHyper) s-expression instead, e.g. `Forall (Forall (G (Eq (AP "out" 0) (AP "out" 1))))`.
+
+Everything else is derived: the model checker (`-frontend mchyper|autohyper|hyperqb`, default mchyper) is run to obtain the counterexample, and the DOT state machine is generated from the SMV model. Optional overrides: `-cex` (a recorded MCHyper counterexample), `-stateMachine` (a hand-written .dot), `-outName` (default `explain_out/<model name>`).
 
 The output is
 - a cause explaining the hyperproperty violation
 - and a set of all minimal causes.
 
-Example data is provided in `/examples`. The examples are taking from the CAV'22 paper of the same name. In general, any MCHyper counter example file and every Aiger file and its .dot representation work (see [aiger2dot](https://github.com/arminbiere/aiger)).
+Example systems are provided in `benchmarks/examples/<name>/` (each with `.smv`, `.aag`, `.cex`, `.dot`). The examples are taking from the CAV'22 paper of the same name. In general, any MCHyper counter example file and every Aiger file and its .dot representation work (see [aiger2dot](https://github.com/arminbiere/aiger)).
 ```
-cd examples
-python ../explainhyper/explain_hyper.py -aag asymmetric_arbiter.aag -cex asymmetric_arbiter.cex -f "Forall (Forall (Implies (G (And (Eq (AP \"req_0\" 0) (AP \"req_0\" 1)) (Eq (AP \"req_1\" 0) (AP \"req_1\" 1)))) (G (And (Eq (AP \"grant_0\" 0) (AP \"grant_0\" 1)) (Eq (AP \"grant_1\" 0) (AP \"grant_1\" 1))))))" -outName "tmp" -stateMachine "asymmetric_arbiter.dot"
+cd benchmarks/examples/asymmetric_arbiter
+python ../../../explainhyper/explain_hyper.py -smv asymmetric_arbiter.smv -f "Forall A . Forall B . G((req_0[A] = req_0[B]) & (req_1[A] = req_1[B])) -> G((grant_0[A] = grant_0[B]) & (grant_1[A] = grant_1[B]))"
 ```
 
 The command line output is structured as follows:
@@ -53,6 +54,78 @@ Number of minimal causes:
 Time (in s) to compute all causes:
 ```
 Where a cause is given as a tuple (name of AP, time step, truth value, trace belonging). For more information about notation and algorithmic details, please see the corresponding paper.
+
+## Architecture and workflow
+
+The tool runs in four stations (`actual_causality` in `explainhyper/explain_hyper.py`):
+
+```
+model.smv + formula
+      │
+ 1. Γ        frontends/<checker>.py   external model checker, run ONCE → counterexample Γ
+      │
+ 2. C̃        highlighter.dot_minimization   candidate causes (superset of every cause)
+      │
+ 3. Alg. 1   loop in actual_causality       search subsets of C̃, smallest first
+      │         └─ for every subset uses ↓
+ 4. Γ^f ⊨ φ  counterfactual_for + check_formula   flip, re-simulate, trace-check
+      │
+all minimal causes
+```
+
+| Station | Code | What it does |
+|---|---|---|
+| 1. Γ | `load_frontend` → `frontends/` | Runs MCHyper / AutoHyper / HyperQB once. Only the counterexample's **input** values are kept; outputs are recomputed by simulating the SMV model (`smv.py`), the same simulator used later for every counterfactual. The k traces (k = number of `Forall`s) are merged into one trace with suffixed APs (`out_0`, `out_1`, ...), so φ becomes plain LTL. |
+| 2. C̃ | `highlighter.dot_minimization` | `smv2dot.py` builds the state machine; each trace's path through it is found; cvc5 unsat cores keep the inputs that decided which transition was taken. C̃ may contain non-causes but never misses one. |
+| 3. Algorithm 1 | `while` loop in `actual_causality` | Tries subsets of C̃ from smallest to largest (this order makes the minimality check correct). |
+| 4. Γ^f ⊨ φ | `counterfactual_for`, `check_formula` | Flips the subset's inputs, re-simulates the system, and evaluates φ on the one resulting trace with an alternating automaton (`ltl2alt.py`, `highlighter.run`). This is trace checking, not model checking: linear in the trace length. |
+
+**Algorithm 1 (paper) → code:**
+
+| Line | Paper | Code |
+|---|---|---|
+| 1–2 | for every C ⊂ C̃, by increasing size | `while size ...` + `findsubsets` |
+| 3 | Γ^f = intervene(Γ, C, ∅) | `counterfactual_for` |
+| 4 | if Γ^f ⊨ φ | `check_formula(phi, ...)` |
+| 5 | return C | **differs:** C is recorded and the search continues, so *all* minimal causes are returned |
+| 6–9 | ComputeContingency | **not implemented:** causes that need a contingency are not found |
+
+**Cost:** about (number of subsets, up to 2^|C̃|) × (trace length). |C̃| grows with the length of Γ, so the counterexample returned by the model checker dominates the running time.
+
+### Formats and translations
+
+The user gives a system as a **NuSMV model** and a formula in **hq** syntax (either the AutoHyper or the HyperQB dialect; `-formulaFormat mchyper` accepts the MCHyper s-expression instead). Everything else is derived by in-house translators. The hq formula is parsed once into the **MCHyper s-expression**, the single internal form. From there it is printed back into each checker's own hq dialect when needed, and rewritten into plain **LTL** for the explainer. The SMV model is parsed and interpreted by `smv.py`, which is the one simulator behind Γ and every counterfactual; it is bit-blasted to **AIGER** only for MCHyper, and explored state by state into the **DOT** state machine that the candidate-cause step reads. From a checker's counterexample only the input values are kept, and the rest is recomputed by simulation. The candidate causes come from **cvc5** unsat cores over the DOT transition guards, and each counterfactual is checked by evaluating an **alternating automaton** backwards over the trace. The only external tools are the three checkers, Spot (formula parsing), cvc5 (solving) and pygraphviz (reading DOT).
+
+```
+  model.smv                         formula (hq)
+     │                                  │ ① parse → tree → print
+     │                                  ▼
+     │                          MCHyper s-expression (internal form)
+     │                            │                 │ ④ print in the checker's dialect
+ ② parse + interpret   ③ bit-blast│                 ▼
+     ▼                     ▼      │       AutoHyper / HyperQB (.hq)
+  SmvModel               .aag → MCHyper
+     │                            │ checker output ─⑤ parse, keep inputs only
+     ├────────── ⑥ re-simulate ───┴──→ Γ (one merged trace)
+     │                            │ ⑦ text rewrite → Spot → normal forms
+     ⑧ explore states             ▼
+     ▼                          LTL φ ──⑪ automaton, backward evaluation──→ Γ^f ⊨ φ ?
+    DOT ──⑨ guards → cvc5 unsat cores──→ C̃ ──⑩ flip + re-simulate──→ Γ^f
+```
+
+| # | Translation | How | Code |
+|---|---|---|---|
+| ① | hq → MCHyper s-expression | regex tokenizer + recursive-descent parser (operator precedence) builds a tree, printed as an s-expression | `frontends/_formula.py` `parse_hq`, `render_mchyper` |
+| ② | SMV → executable model | parses `VAR`/`ASSIGN`/`DEFINE`; every step evaluates `init`/`next`/`DEFINE` | `smv.py` |
+| ③ | SMV → AIGER (MCHyper only) | bit-blasting: variables become bits, expressions become AND gates (adders, comparators, muxes); checked against `smv.py` by random simulation | `smv2aag.py` |
+| ④ | s-expression → checker hq | tree walk, printing each node in the checker's dialect (`{"a"_A}` / `a[A]`) | `frontends/_formula.py` renderers |
+| ⑤ | checker output → inputs | text parsing of each checker's counterexample format; reported outputs are discarded | each front end |
+| ⑥ | inputs → Γ | step-by-step simulation on `smv.py`; the k runs are merged into one trace (`out_0`, `out_1`, ...) | `frontends/_sim.py`, `trace.py` |
+| ⑦ | s-expression → LTL | keyword replacement (quantifiers dropped, `AP "x" i` → `x_i`, `And` → `&`, ...), then Spot parses it; `W` is rewritten as `R`, sugar is removed, negation is pushed inward | `translator.py` `mchyper_pipeline`, `formula.py` |
+| ⑧ | SMV → DOT | explicit-state exploration of every reachable latch valuation × every input combination; each guard is written as a left-to-right ∧/∨ chain; Moore check | `smv2dot.py` |
+| ⑨ | DOT → C̃ | guards become cvc5 Boolean terms; the trace's inputs are assumptions; repeated unsat cores pick the inputs that decided the path | `highlighter.py` `dot_minimization` |
+| ⑩ | cause → Γ^f | flip the chosen input bits and re-simulate on `smv.py` | `explain_hyper.py` `counterfactual_for` |
+| ⑪ | LTL + trace → true/false | one automaton node per subformula, evaluated backwards from the end of the trace | `ltl2alt.py`, `highlighter.py` `run` |
 
 ## Upgrades over the original CAV'22 artifact
 
@@ -97,7 +170,7 @@ are now detected explicitly (with cvc5) and skipped. Without this fix
 
 The pipeline previously hard-coded two traces. Trace handling is now driven by
 `num_traces` (derived from the quantifier prefix), so specifications with three or
-more quantifiers work; see `examples/triple_forall` and `examples/triple_cause`.
+more quantifiers work; see `benchmarks/examples/triple_forall` and `benchmarks/examples/triple_cause`.
 
 ### Cause verification and regression tests
 
@@ -110,7 +183,7 @@ covering formula/trace units plus end-to-end runs of every example lives in
 ### Known issue: non-deterministic results with parallel transitions
 
 When a state machine has **parallel edges between the same pair of states** — e.g.
-`examples/leaky_mux`, where both `¬a∧¬sel` and `¬b∧sel` lead `state0 → state0` —
+`benchmarks/examples/leaky_mux`, where both `¬a∧¬sel` and `¬b∧sel` lead `state0 → state0` —
 `AGraph.get_edge` returns an arbitrary one of them. The reported causes therefore
 change between runs of the *same* command on the *same* input. This predates the
 cvc5 migration and affects the original code identically (adding an unrelated

@@ -1,0 +1,6 @@
+Hyper Hyper!
+ABC is running (use '-v 1' to see output of ABC)
+
+Counterexample found. Safety violation.
+Writing counterexample to: mchyper.cex
+

@@ -1,0 +1,24 @@
+digraph "" {
+	node [label="\N"];
+	0	[label="initial\n"];
+	0 -> 0	[label="¬req1 ∧ ¬req0"];
+	2	[label=grant1];
+	0 -> 2	[label="req1 ∧ ¬req0"];
+	3	[label=grant0];
+	0 -> 3	[label="¬req1 ∧ req0"];
+	4	[label=grant0];
+	0 -> 4	[label="req1 ∧ req0"];
+	1	[label=grant1];
+	1 -> 3	[label=¬req1];
+	1 -> 4	[label=req1];
+	2 -> 0	[label="¬req1 ∧ ¬req0"];
+	2 -> 2	[label="req1 ∧ ¬req0"];
+	2 -> 3	[label="¬req1 ∧ req0"];
+	2 -> 4	[label="req1 ∧ req0"];
+	3 -> 0	[label="¬req1 ∧ ¬req0"];
+	3 -> 2	[label="req1 ∧ ¬req0"];
+	3 -> 3	[label="¬req1 ∧ req0"];
+	3 -> 4	[label="req1 ∧ req0"];
+	4 -> 1	[label=req0];
+	4 -> 2	[label=¬req0];
+}

@@ -1052,7 +1052,7 @@ def main(argv=None):
     p.add_argument("--frontend", default=None)
     p.add_argument("--run-dir", help="verify every <example>_<frontend> run in this directory")
     p.add_argument("--examples-dir", default=os.path.join(os.path.dirname(os.path.dirname(
-        os.path.abspath(__file__))), "examples"))
+        os.path.abspath(__file__))), "benchmarks", "examples"))
     a = p.parse_args(argv)
 
     if a.run_dir:

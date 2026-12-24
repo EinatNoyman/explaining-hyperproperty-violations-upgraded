@@ -6,7 +6,7 @@
             "type": "python",
             "request": "launch",
             "program": "${workspaceFolder}/explainhyper/explain_hyper.py",
-            "cwd": "${workspaceFolder}/examples",
+            "cwd": "${workspaceFolder}/benchmarks/examples/triple_forall",
             "console": "integratedTerminal",
             "justMyCode": true,
             "args":
@@ -42,8 +42,8 @@
             // ]
             // "args": 
             [
-                "-aag",
-                "triple_forall.aag",
+                "-smv",
+                "triple_forall.smv",
                 "-cex",
                 "triple_forall.cex",
                 "-f",

@@ -25,7 +25,7 @@ from frontends.autohyper import parse_state, parse_witness
 
 FIXTURES = os.path.join(TESTS_DIR, "fixtures", "autohyper")
 WITNESS = os.path.join(FIXTURES, "simple_buffer_od.witness.txt")
-SIMPLE_BUFFER = os.path.join(REPO, "examples", "simple_buffer")
+SIMPLE_BUFFER = os.path.join(REPO, "benchmarks", "examples", "simple_buffer")
 
 
 def read_witness():
@@ -84,21 +84,19 @@ class TestFormulaRendering:
 
 
 class TestValidation:
-    def test_needs_a_system_or_a_recorded_witness(self):
-        with pytest.raises(frontends.FrontEndError) as exc:
-            frontends.get("autohyper").validate(
-                SimpleNamespace(aag="x", stateMachine="y"))
-        assert "autohyperSystem" in str(exc.value)
+    def test_needs_no_system_file(self):
+        # One input for every checker: -smv is the only system file required.
+        frontends.get("autohyper").validate(SimpleNamespace(smv="x", stateMachine="y"))
 
     def test_recorded_witness_is_enough(self):
         frontends.get("autohyper").validate(
-            SimpleNamespace(aag="x", stateMachine="y", autohyperWitness=WITNESS))
+            SimpleNamespace(smv="x", stateMachine="y", autohyperWitness=WITNESS))
 
 
 class TestLoad:
     def args(self, tmp_path):
         return SimpleNamespace(
-            aag=os.path.join(SIMPLE_BUFFER, "simple_buffer.aag"),
+            smv=os.path.join(SIMPLE_BUFFER, "simple_buffer.smv"),
             f=FORMULAS["simple_buffer"],
             outName=str(tmp_path / "out"),
             stateMachine=os.path.join(SIMPLE_BUFFER, "simple_buffer.dot"),
@@ -115,7 +113,7 @@ class TestLoad:
         assert res.all_aps == [{"secret"}, {"out"}, {"state"}]
 
     def test_reported_values_agree_with_simulating_the_aag(self, tmp_path):
-        """The consistency check that guards against -aag and the checker's
+        """The consistency check that guards against -smv and the checker's
         model being different systems."""
         res = frontends.get("autohyper").load(self.args(tmp_path))
         assert res.diagnostics["mismatches"] == 0

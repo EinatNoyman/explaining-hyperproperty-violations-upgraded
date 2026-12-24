@@ -27,7 +27,7 @@ Two properties of the format matter here:
 * It is a **partial model** -- variables the solver never constrained are
   simply absent. That does not hurt: only the input columns are read, an unset
   input defaults to false, and outputs and latches are recomputed by
-  simulating the -aag model.
+  simulating the -smv model.
 * It is **flat**. There is no lasso, so ``lasso_start`` is always -1, which
   walks straight into Defect 2 of STAGE0-FINDING.md -- on a finite trace `G` is
   false at the horizon, so the negated specification cannot hold and the
@@ -38,13 +38,13 @@ Two properties of the format matter here:
 """
 
 import re
+import os
 import subprocess
 import time
 
-import aiger
 from translator import Translator
 
-from . import _formula, _sim
+from . import _formula, _sim, _system
 from .base import FrontEnd, FrontEndError, FrontEndResult, Option, build_trace, opt, register
 
 _VERDICT = re.compile(r"^\s*result:\s*(sat|unsat|unknown)", re.M | re.I)
@@ -104,22 +104,17 @@ class HyperQbFrontEnd(FrontEnd):
     name = "hyperqb"
     summary = "HyperQB 2.0 counterexample (bounded, flat k-step trace)."
 
-    # -aag is a common flag (parser.py): the executable model that
-    # get_circuit_outputs re-simulates when computing counterfactuals.
-    requires = ("aag",)
+    # -smv is a common flag (parser.py): HyperQB reads it directly, and it is
+    # also the executable model that get_circuit_outputs re-simulates.
+    requires = ("smv",)
 
     options = (
         Option("-hyperqbBin", "hyperqbBin", default="hyperqb",
                help="hyperqb executable (default: hyperqb on PATH)"),
-        Option("-hyperqbModel", "hyperqbModel", nargs="+",
-               help="one model file per quantifier (-n SMV / -v Yosys build script)"),
         Option("-hyperqbK", "hyperqbK", help="bounded unrolling depth (-k)"),
         Option("-hyperqbSemantics", "hyperqbSemantics", default="pes",
                choices=("pes", "opt", "hpes", "hopt"),
                help="bounded-semantics mode passed as -s; pes is the bug-hunting one"),
-        Option("-hyperqbTop", "hyperqbTop", help="top module name, Verilog only (-t)"),
-        Option("-hyperqbVerilog", "hyperqbVerilog", default=False,
-               help="pass the models with -v (Yosys build scripts) instead of -n"),
         Option("-hyperqbOutput", "hyperqbOutput",
                help="parse this recorded hyperqb output instead of invoking it "
                     "(offline; no binary needed)"),
@@ -128,46 +123,28 @@ class HyperQbFrontEnd(FrontEnd):
     def validate(self, args):
         super(HyperQbFrontEnd, self).validate(args)
         recorded = getattr(args, "hyperqbOutput", None)
-        models = getattr(args, "hyperqbModel", None)
-        if not recorded and not models:
-            raise FrontEndError(
-                "front end 'hyperqb' needs either -hyperqbModel (to run HyperQB) "
-                "or -hyperqbOutput (to parse a recorded run)")
         if not recorded and not getattr(args, "hyperqbK", None):
             raise FrontEndError("front end 'hyperqb' needs -hyperqbK (the unrolling bound)")
-        if getattr(args, "finiteSemantics", "strong") != "weak":
-            print("warning: HyperQB counterexamples are flat (no lasso). Under the "
-                  "default -finiteSemantics strong, `G` is false at the horizon and "
+        if getattr(args, "finiteSemantics", "strong") == "strong":
+            print("warning: HyperQB counterexamples are flat (no lasso). Under "
+                  "-finiteSemantics strong, `G` is false at the horizon and "
                   "the counterexample will not register as a violation at all. "
-                  "Consider -finiteSemantics weak. See STAGE0-FINDING.md.")
-        if not getattr(args, "stateMachine", None):
-            print("warning: no -stateMachine given; without a DOT transition system "
-                  "no candidate causes can be computed and the run reports zero causes.")
+                  "Use -finiteSemantics weak (the default). See STAGE0-FINDING.md.")
 
     def render_formula(self, mchyper_text, aps):
         return _formula.HyperQbRenderer().render(mchyper_text)
 
     def _run(self, args, num_traces):
-        models = list(opt(args, self.options[1]) or [])
-        if len(models) == 1 and num_traces > 1:
-            models = models * num_traces
-        if len(models) != num_traces:
-            raise FrontEndError(
-                "the formula has %d quantifiers but %d model file(s) were given"
-                % (num_traces, len(models)))
+        models = [os.path.abspath(args.smv)] * num_traces      # one system, every quantifier
 
         formula_path = args.outName + ".hq"
         with open(formula_path, "w") as handle:
             handle.write(self.render_formula(args.f, None))
 
-        flag = "-v" if opt(args, self.options[5]) else "-n"
-        command = [opt(args, self.options[0]), flag] + models + [
+        command = [opt(args, self.options[0]), "-n"] + models + [
             "-f", formula_path,
-            "-k", str(opt(args, self.options[2])),
-            "-s", str(opt(args, self.options[3])), "-c"]
-        top = opt(args, self.options[4])
-        if top:
-            command += ["-t", str(top)]
+            "-k", str(opt(args, self.options[1])),
+            "-s", str(opt(args, self.options[2])), "-c"]
 
         try:
             started = time.time()
@@ -183,7 +160,7 @@ class HyperQbFrontEnd(FrontEnd):
     def load(self, args):
         # Load the system first: the formula cannot be rendered before it,
         # because the sugar handlers expand against real signal names.
-        circuit = aiger.load(args.aag)
+        circuit = _system.load_system(args)
         negate, f, fold, num_traces = Translator.mchyper_pipeline(args.f, circuit)
 
         recorded = getattr(args, "hyperqbOutput", None)
@@ -232,7 +209,7 @@ class HyperQbFrontEnd(FrontEnd):
         mismatches = _sim.check_reported_values(reported, traces)
         if mismatches:
             print("warning: %d value(s) reported by HyperQB disagree with simulating "
-                  "-aag; the two models may not be the same system. First: %s"
+                  "-smv; the two models may not be the same system. First: %s"
                   % (len(mismatches), mismatches[0]))
 
         # Flat: no loop was reported, so the trace is finite by construction.

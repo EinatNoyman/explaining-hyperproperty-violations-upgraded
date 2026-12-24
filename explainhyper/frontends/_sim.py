@@ -20,7 +20,7 @@ def get_circuit_outputs(circuit, inputs):
     This is the intervention semantics of the causality definition: after an
     input is flipped, the resulting outputs have to be *recomputed*, not read
     off the counterexample. `circuit` is any SystemModel -- a py-aiger circuit
-    or an smv.SmvModel.
+    (an smv.SmvModel).
     """
     output_list = []
     simulator = circuit.simulator()
@@ -50,7 +50,7 @@ def partition_and_relabel(args, circuit):
     for x in set(circuit.latches):
         all_latches.add(Translator.filter_out_spot_syntax_from_APs(x))
         circuit = circuit.relabel('latch', {x: Translator.filter_out_spot_syntax_from_APs(x)})
-    circuit.write(args.outName + "-aag.aag")
+    circuit.write(args.outName + "-model.smv")
     return [all_inputs, all_outputs, all_latches], circuit
 
 
@@ -95,7 +95,7 @@ def check_reported_values(reported, traces, warn=None):
     """Compare values a checker reported against what simulation produced.
 
     A checker that reports outputs or registers gives us a free consistency
-    check: if its model and the `-aag` model are not the same system, the
+    check: if its model and the `-smv` model are not the same system, the
     causes computed here are for the wrong machine. Returns the list of
     mismatches; the caller decides how loudly to complain.
     """

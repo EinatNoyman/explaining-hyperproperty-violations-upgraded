@@ -29,9 +29,9 @@ FORMULAS = {
 
 def probe(name):
     import explain_hyper
-    exdir = os.path.join(REPO, "examples", name)
+    exdir = os.path.join(REPO, "benchmarks", "examples", name)
     os.chdir(exdir)
-    args = SimpleNamespace(aag=os.path.join(exdir, name+".aag"), cex=os.path.join(exdir, name+".cex"),
+    args = SimpleNamespace(smv=os.path.join(exdir, name+".smv"), cex=os.path.join(exdir, name+".cex"),
                            f=FORMULAS[name], outName=os.path.join(OUT, name+"_probe"),
                            stateMachine=os.path.join(exdir, name+".dot"),
                            finiteSemantics=os.environ.get("FINSEM","strong"))

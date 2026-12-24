@@ -9,7 +9,7 @@ actual causality is defined relative to a counterexample -- cause(phi, T,
 Gamma) -- so if different checkers return structurally different Gamma, the
 computed causes can differ too. This script measures whether they do.
 
-  MCHyper    reads examples/<name>/<name>.cex, the counterexample recorded in
+  MCHyper    reads benchmarks/examples/<name>/<name>.cex, the counterexample recorded in
              the original CAV'22 artifact. MCHyper itself is unmaintained and
              not installed here, so it is *replayed*, never run. That is sound
              for comparing causes (the .cex is a faithful recording of what the
@@ -57,7 +57,7 @@ sys.path.insert(0, os.path.join(REPO, "explainhyper"))
 
 CHECKERS = ("mchyper", "autohyper", "hyperqb")
 
-# examples/running_example's shipped formula references the AP `li`, which does
+# benchmarks/examples/running_example's shipped formula references the AP `li`, which does
 # not exist in running_example.aag (its only input is `hi`). MCHyper tolerates
 # this -- an AP that is never true makes `G(li_0 = li_1)` vacuously true, so the
 # formula collapses to its consequent -- but AutoHyper and HyperQB both reject
@@ -128,11 +128,11 @@ def discover(examples_dir, only):
         if only and not any(pattern in name for pattern in only):
             continue
         paths = {kind: os.path.join(directory, "%s.%s" % (name, kind))
-                 for kind in ("aag", "cex", "dot", "smv")}
-        # Both are hard requirements: .aag is the executable model used to
+                 for kind in ("cex", "dot", "smv")}
+        # Both are hard requirements: .smv is the executable model used to
         # recompute outputs for counterfactuals, and without .dot no candidate
         # causes are computed at all and every run would report zero.
-        if not (os.path.exists(paths["aag"]) and os.path.exists(paths["dot"])):
+        if not (os.path.exists(paths["smv"]) and os.path.exists(paths["dot"])):
             continue
         found.append((name, directory, paths))
     return found
@@ -141,8 +141,8 @@ def discover(examples_dir, only):
 def build_argv(args, name, paths, checker, formula):
     common = [
         sys.executable, os.path.join(REPO, "explainhyper", "explain_hyper.py"),
-        "-aag", paths["aag"],
-        "-f", formula,
+        "-smv", paths["smv"],
+        "-f", formula, "-formulaFormat", "mchyper",
         "-stateMachine", paths["dot"],
         "-outName", os.path.join(args.out, "%s_%s" % (name, checker)),
         "-maxCauseSize", str(args.max_cause_size),
@@ -152,18 +152,14 @@ def build_argv(args, name, paths, checker, formula):
         if not os.path.exists(paths["cex"]):
             return None, "no .cex recorded for this example"
         return common + ["-cex", paths["cex"]], None
-    if not os.path.exists(paths["smv"]):
-        return None, "no .smv model (generate with tools/aag2smv.py)"
     if checker == "autohyper":
         if not os.path.exists(args.autohyper_dll):
             return None, "AutoHyper not installed at %s" % args.autohyper_dll
-        return common + ["-autohyperSystem", paths["smv"],
-                         "-autohyperBin", args.autohyper_dll], None
+        return common + ["-autohyperBin", args.autohyper_dll], None
     if checker == "hyperqb":
         if not os.path.exists(args.hyperqb_bin):
             return None, "HyperQB not installed at %s" % args.hyperqb_bin
-        return common + ["-hyperqbModel", paths["smv"],
-                         "-hyperqbBin", args.hyperqb_bin,
+        return common + ["-hyperqbBin", args.hyperqb_bin,
                          "-hyperqbK", str(args.k),
                          "-hyperqbSemantics", args.semantics,
                          # HyperQB counterexamples are flat, so `G` is false at
@@ -346,7 +342,7 @@ def write_csv(path, columns, rows):
 def main():
     parser = argparse.ArgumentParser(
         description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    parser.add_argument("--examples", default=os.path.join(REPO, "examples"))
+    parser.add_argument("--examples", default=os.path.join(REPO, "benchmarks", "examples"))
     parser.add_argument("--out", default=os.path.join(HERE, "_cause_out"))
     parser.add_argument("--only", type=lambda s: s.split(","), default=None)
     parser.add_argument("--checkers", type=lambda s: s.split(","), default=list(CHECKERS))
@@ -398,7 +394,7 @@ def main():
 
     found = discover(args.examples, args.only)
     if not found:
-        print("no examples with both .aag and .dot under %s" % args.examples)
+        print("no examples with both .smv and .dot under %s" % args.examples)
         return 1
 
     print("comparing %d example(s) x %d checker(s), cap |C| <= %d, timeout %ds\n"

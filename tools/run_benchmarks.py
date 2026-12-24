@@ -233,18 +233,17 @@ def causality_table(args, env):
     from conftest_formulas import FORMULAS
 
     rows = []
-    examples = os.path.join(REPO, "examples")
+    examples = os.path.join(REPO, "benchmarks", "examples")
     for name in sorted(os.listdir(examples)):
         directory = os.path.join(examples, name)
         if not os.path.isdir(directory) or name not in FORMULAS:
             continue
         if args.only and not any(p in name for p in args.only):
             continue
-        aag = os.path.join(directory, name + ".aag")
         dot = os.path.join(directory, name + ".dot")
         cex = os.path.join(directory, name + ".cex")
         smv = os.path.join(directory, name + ".smv")
-        if not (os.path.exists(aag) and os.path.exists(dot)):
+        if not (os.path.exists(smv) and os.path.exists(dot)):
             continue
 
         row = {"example": name}
@@ -253,12 +252,12 @@ def causality_table(args, env):
             plans.append(("mchyper", ["-frontend", "mchyper", "-cex", cex]))
         if os.path.exists(smv) and args.autohyper_dll:
             plans.append(("autohyper", [
-                "-frontend", "autohyper", "-autohyperSystem", smv,
+                "-frontend", "autohyper",
                 "-autohyperBin", args.autohyper_dll,
                 "-maxCauseSize", str(args.max_cause_size)]))
         if os.path.exists(smv) and os.path.exists(args.hyperqb_bin):
             plans.append(("hyperqb", [
-                "-frontend", "hyperqb", "-hyperqbModel", smv,
+                "-frontend", "hyperqb",
                 "-hyperqbBin", args.hyperqb_bin,
                 "-hyperqbK", str(args.k), "-hyperqbSemantics", "pes",
                 "-finiteSemantics", "weak",
@@ -268,7 +267,7 @@ def causality_table(args, env):
             for solver in args.solvers:
                 key = "%s+%s" % (frontend, solver)
                 argv = [sys.executable, os.path.join(REPO, "explainhyper", "explain_hyper.py"),
-                        "-aag", aag, "-f", FORMULAS[name],
+                        "-smv", smv, "-f", FORMULAS[name], "-formulaFormat", "mchyper",
                         "-outName", os.path.join(args.out, "%s_%s_%s" % (name, frontend, solver)),
                         "-stateMachine", dot, "-solver", solver] + extra
                 note = ""

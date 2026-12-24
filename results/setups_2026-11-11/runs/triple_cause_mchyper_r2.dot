@@ -1,0 +1,9 @@
+digraph "" {
+	node [label="\N"];
+	0	[label="initial\n"];
+	0 -> 0	[label="¬in2 ∨ ¬in1 ∨ ¬in0"];
+	1	[label=violation];
+	0 -> 1	[label="in2 ∧ in1 ∧ in0"];
+	1 -> 0	[label="¬in2 ∨ ¬in1 ∨ ¬in0"];
+	1 -> 1	[label="in2 ∧ in1 ∧ in0"];
+}

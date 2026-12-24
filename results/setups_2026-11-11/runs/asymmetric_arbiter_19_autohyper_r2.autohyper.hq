@@ -1,0 +1,2 @@
+forall A. forall B.
+(G ((({"req0"_A} <-> {"req1"_B}) & ({"req1"_A} <-> {"req0"_B}))) -> G ((({"grant0"_A} <-> {"grant1"_B}) & ({"grant1"_A} <-> {"grant0"_B}))))

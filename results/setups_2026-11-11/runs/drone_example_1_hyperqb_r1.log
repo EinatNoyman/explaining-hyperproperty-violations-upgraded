@@ -1,0 +1,19 @@
+Size of the counter example (|Gamma|) is: 54
+The size of the formula (|phi|) is 19
+C tilde:
+for trace 0: [('bound', 6, 1, 0), ('bound', 7, 1, 0), ('bound', 3, 1, 0), ('up', 5, 0, 0), ('up', 3, 0, 0), ('bound', 5, 1, 0), ('bound', 1, 0, 0), ('up', 1, 0, 0), ('bound', 4, 0, 0), ('up', 4, 1, 0), ('bound', 2, 0, 0), ('up', 2, 1, 0)]
+for trace 1: [('bound', 6, 1, 1), ('bound', 7, 1, 1), ('bound', 3, 1, 1), ('bound', 5, 1, 1), ('bound', 1, 0, 1), ('up', 1, 0, 1), ('bound', 4, 0, 1), ('up', 4, 0, 1), ('bound', 2, 0, 1), ('up', 2, 0, 1)]
+Cause syntax: (AP, Time step, Truth value, Trace belonging)
+Time to obtain the counterexample (time(Gamma)):
+0.2897520065307617
+Time spent in the model checker itself (time(checker)):
+0.21870827674865723
+Time to compute this set of causes (time(C tilde)):
+0.08572840690612793
+Computing all minimal causes now...
+The time of the minimality search (time(search)):
+2.302279233932495
+All minimal causes (forall C): [[('bound', 6, 1, 0)], [('bound', 7, 1, 0)], [('bound', 3, 1, 0)], [('bound', 5, 1, 0)], [('bound', 1, 0, 0)], [('bound', 4, 0, 0)], [('bound', 2, 0, 0)], [('bound', 6, 1, 1)], [('bound', 7, 1, 1)], [('bound', 3, 1, 1)], [('bound', 5, 1, 1)], [('bound', 1, 0, 1)], [('bound', 4, 0, 1)], [('bound', 2, 0, 1)], [('up', 4, 1, 0), ('up', 2, 1, 0)], [('up', 4, 1, 0), ('up', 2, 0, 1)], [('up', 2, 1, 0), ('up', 4, 0, 1)], [('up', 4, 0, 1), ('up', 2, 0, 1)]]
+Number of minimal causes (# C): 18
+The time to compute all causes (time(forall C)) took: 
+2.7065682411193848

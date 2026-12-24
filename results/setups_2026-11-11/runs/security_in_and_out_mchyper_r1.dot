@@ -1,0 +1,21 @@
+digraph "" {
+	node [label="\N"];
+	0	[label="initial\n"];
+	2	[label=""];
+	0 -> 2	[label=hi];
+	3	[label=ho];
+	0 -> 3	[label=¬hi];
+	1	[label="lo\nho"];
+	4	[label="lo\nho"];
+	1 -> 4	[label=hi];
+	5	[label="lo\nho"];
+	1 -> 5	[label=¬hi];
+	2 -> 1	[label=hi];
+	2 -> 3	[label=¬hi];
+	3 -> 2	[label=hi];
+	3 -> 3	[label=¬hi];
+	4 -> 4	[label=hi];
+	4 -> 5	[label=¬hi];
+	5 -> 4	[label=hi];
+	5 -> 5	[label=¬hi];
+}

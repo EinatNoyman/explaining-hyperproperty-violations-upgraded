@@ -1,0 +1,33 @@
+-- triple_cause: three inputs that must ALL be set to raise `violation`.
+--
+-- Used with a three-quantifier formula: "at no step do all three traces violate
+-- at once". The violation needs every input on every trace, so each single input
+-- event is a cause on its own -- nine minimal causes of size one.
+--
+-- The original triple_cause.aag computed `violation = in & i1 & i2` directly from
+-- the current inputs (two of its inputs were unnamed). An output that reads the
+-- current inputs is not a Moore machine, so it has no DOT state machine for the
+-- candidate-cause step. Here the conjunction is registered in a latch, so
+-- `violation` rises one step after the three inputs are set.
+--
+-- This file is the source of truth: triple_cause.aag is compiled from it
+-- (explainhyper/smv2aag.py), triple_cause.dot is generated from it
+-- (explainhyper/smv2dot.py), triple_cause.cex was recorded by running MCHyper.
+MODULE main
+VAR
+  in0 : boolean;
+  in1 : boolean;
+  in2 : boolean;
+  hit : boolean;
+ASSIGN
+  init(hit) := FALSE;
+  next(hit) := in0 & in1 & in2;
+
+  init(in0) := {TRUE, FALSE};
+  next(in0) := {TRUE, FALSE};
+  init(in1) := {TRUE, FALSE};
+  next(in1) := {TRUE, FALSE};
+  init(in2) := {TRUE, FALSE};
+  next(in2) := {TRUE, FALSE};
+DEFINE
+  violation := hit;

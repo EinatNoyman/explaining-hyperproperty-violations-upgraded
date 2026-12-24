@@ -1,0 +1,12 @@
+digraph moore {
+    "'state0' = 0; 'state1' = 0;" [label="initial\n"]
+    "'state0' = 0; 'state1' = 1;" [label="lo"]
+    "'state0' = 1; 'state1' = 0;" [label="ho"]
+    "'state0' = 1; 'state1' = 1;" [label="lo\nho"]
+    "'state0' = 0; 'state1' = 0;" -> "'state0' = 0; 'state1' = 1;" [label="¬hi"]
+    "'state0' = 0; 'state1' = 0;" -> "'state0' = 1; 'state1' = 0;" [label="hi"]
+    "'state0' = 0; 'state1' = 1;" -> "'state0' = 1; 'state1' = 0;" [label="hi"]
+    "'state0' = 0; 'state1' = 1;" -> "'state0' = 1; 'state1' = 1;" [label="¬hi"]
+    "'state0' = 1; 'state1' = 0;" -> "'state0' = 1; 'state1' = 1;" [label="hi ∨ ¬hi"]
+    "'state0' = 1; 'state1' = 1;" -> "'state0' = 1; 'state1' = 1;" [label="hi ∨ ¬hi"]
+}

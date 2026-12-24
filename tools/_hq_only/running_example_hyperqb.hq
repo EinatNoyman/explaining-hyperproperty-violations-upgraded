@@ -1,2 +1,0 @@
-Forall A . Forall B .
-G (((lo[A] = lo[B]) & (ho[A] = ho[B])))

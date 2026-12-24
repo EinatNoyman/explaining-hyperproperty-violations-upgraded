@@ -4,17 +4,25 @@ MCHyper self-composes an AIGER circuit and hands it to ABC. It emits a
 lasso-shaped counterexample as a flat list of ``signal_traceid@timestep=0|1``
 lines, marking the loop point with ``I:remember_state@t=1``.
 
-The code here is the pre-refactor implementation, moved verbatim so the
-extraction is behaviour-preserving.
+The user supplies an SMV model like for every other checker; the AIGER circuit
+MCHyper needs is compiled from it automatically (smv2aag.py) and checked against
+the SMV interpreter before MCHyper sees it.
 """
 
+import os
 import re
+import shutil
+import subprocess
+import sys
+import tempfile
+import time
 
-import aiger
+import smv2aag
 from formula import formula as spot
 from translator import Translator
 
-from .base import FrontEnd, FrontEndResult, Option, build_trace, register
+from . import _system
+from .base import FrontEnd, FrontEndError, FrontEndResult, Option, build_trace, opt, register
 
 
 def write_outputs(list_outputs, dict_outputs_list, traces, current_time_step, augmented_cex, num_traces):
@@ -140,31 +148,118 @@ def simulate_circuit(args, f, circuit, num_traces): # f only because it will be 
     for x in latches:
         all_latches.add(Translator.filter_out_spot_syntax_from_APs(x))
         circuit = circuit.relabel('latch', {x: Translator.filter_out_spot_syntax_from_APs(x)})
-    circuit.write(args.outName + "-aag.aag")
+    circuit.write(args.outName + "-model.smv")
     all_aps = [all_inputs, all_outputs, all_latches]
     return (traces, lasso_start, all_aps, circuit)
+
+
+def locate_mchyper(explicit=None):
+    """Find MCHyper's driver script (``mchyper.py``).
+
+    Order: the ``-mchyperBin`` flag, then ``$MCHYPER_HOME``, then ``~/opt/MCHyper``
+    (where ``tools/install_mchyper.sh`` puts it). Returns an absolute path, or
+    None when nothing usable is found. The path must be absolute because the
+    driver locates ABC, the Aiger tools and its Haskell binary relative to its
+    own location.
+    """
+    candidates = [explicit] if explicit else []
+    home = os.environ.get("MCHYPER_HOME")
+    if home:
+        candidates.append(os.path.join(home, "mchyper.py"))
+    candidates.append(os.path.join(os.path.expanduser("~"), "opt", "MCHyper", "mchyper.py"))
+    for candidate in candidates:
+        if candidate and os.path.isfile(candidate):
+            return os.path.abspath(candidate)
+    return None
 
 
 @register
 class MCHyperFrontEnd(FrontEnd):
     name = "mchyper"
-    summary = "MCHyper counterexample (AIGER circuit + .cex). The original path."
+    summary = ("MCHyper. Runs MCHyper itself (on an AIGER circuit compiled from "
+               "-smv) unless a recorded counterexample is given with -cex.")
 
-    # -aag is a common flag (parser.py): the executable model that
-    # get_circuit_outputs re-simulates when computing counterfactuals.
-    requires = ("aag",)
+    # -smv is a common flag (parser.py): the executable model that
+    # get_circuit_outputs re-simulates, and the source MCHyper's circuit is
+    # compiled from.
+    requires = ("smv",)
 
     options = (
-        Option("-cex", "cex", required=True,
-               help="the MCHyper counterexample file to be processed"),
+        Option("-cex", "cex",
+               help="a recorded MCHyper counterexample file to explain, instead of "
+                    "running MCHyper (offline)"),
+        Option("-mchyperBin", "mchyperBin",
+               help="path to MCHyper's mchyper.py (default: $MCHYPER_HOME, then "
+                    "~/opt/MCHyper; see tools/install_mchyper.sh)"),
+        Option("-mchyperEngine", "mchyperEngine", default="pdr",
+               choices=("pdr", "bmc", "bmc2", "bmc3", "int"),
+               help="ABC engine MCHyper hands the self-composed circuit to. pdr is "
+                    "complete; the bmc engines only search up to a bound"),
     )
 
     def validate(self, args):
         super(MCHyperFrontEnd, self).validate(args)
+        if not getattr(args, "cex", None) and locate_mchyper(opt(args, self.options[1])) is None:
+            raise FrontEndError(
+                "front end 'mchyper' needs either -cex (to explain a recorded "
+                "counterexample) or a working MCHyper install (-mchyperBin, "
+                "$MCHYPER_HOME, or ~/opt/MCHyper -- run tools/install_mchyper.sh)")
+
+    def _run(self, args):
+        """Run MCHyper on a circuit compiled from -smv; return the path of its raw .cex."""
+        binary = locate_mchyper(opt(args, self.options[1]))
+        aag_path = os.path.abspath(args.outName + ".mchyper.aag")
+        try:
+            smv2aag.build_aag(_system.load_system(args), aag_path)
+        except smv2aag.SmvError as exc:
+            raise FrontEndError(
+                "MCHyper cannot be run on this model: %s. Use -frontend autohyper or "
+                "hyperqb, or pass a recorded counterexample with -cex." % exc)
+        engine = opt(args, self.options[2])
+        cex_path = os.path.abspath(args.outName + ".mchyper.cex")
+        if os.path.exists(cex_path):
+            os.remove(cex_path)          # never mistake a stale file for a fresh result
+        # ABC receives the cex path inside a command string and splits it on
+        # spaces, so a path with a space is silently not written (and MCHyper then
+        # reformats whatever stale file was there). Let ABC write a plain name in
+        # the private working directory and copy it out afterwards.
+        command = [sys.executable, binary, "-f", args.f, aag_path,
+                   "-" + engine, "-cex", "--cex_file", "mchyper.cex"]
+        # MCHyper writes tmp.aig and abc.history into its working directory, so give
+        # every run a private one: concurrent runs must not overwrite each other.
+        with tempfile.TemporaryDirectory(prefix="mchyper-") as workdir:
+            try:
+                started = time.time()
+                done = subprocess.run(command, cwd=workdir, capture_output=True, text=True)
+                self.checker_seconds = time.time() - started
+            except OSError as exc:
+                raise FrontEndError("could not run MCHyper: %s" % exc)
+            written = os.path.join(workdir, "mchyper.cex")
+            if os.path.exists(written):
+                shutil.copyfile(written, cex_path)
+        output = done.stdout + done.stderr
+        with open(args.outName + ".mchyper.log", "w") as handle:
+            handle.write(output)
+
+        if "Counterexample found" in output and os.path.exists(cex_path):
+            return cex_path
+        if "Parsing error in the formula" in output or "Tool did not provide a model" in output:
+            raise FrontEndError("MCHyper could not process the input:\n%s" % output.strip()[-500:])
+        if done.returncode != 0 or "Error" in output:
+            raise FrontEndError("MCHyper failed:\n%s" % output.strip()[-500:])
+        scope = ("" if engine in ("pdr", "int")
+                 else " within its search bound (-%s)" % engine)
+        raise FrontEndError(
+            "MCHyper found no counterexample%s: the property holds, so there is "
+            "nothing to explain." % scope)
 
     def load(self, args):
+        # A recorded counterexample wins; otherwise run MCHyper to get one.
+        if not getattr(args, "cex", None):
+            args.cex = self._run(args)
+
         # load circuit to use for simulation and formula transformation
-        circuit = aiger.load(args.aag)
+        circuit = _system.load_system(args)
 
         # transform formula to spot input format and check if it is universal or existential
         (negate, f, fold, num_traces) = Translator.mchyper_pipeline(args.f, circuit)
@@ -183,4 +278,5 @@ class MCHyperFrontEnd(FrontEnd):
             f=f,
             fold=fold,
             trace=trace,
+            diagnostics={"checker_s": getattr(self, "checker_seconds", 0.0)},
         )

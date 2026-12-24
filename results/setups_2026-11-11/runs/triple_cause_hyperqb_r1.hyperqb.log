@@ -1,0 +1,121 @@
+Model Creation Time: 0.0995916
+Encoding Time: 0.004227
+result: unsat.
+
+State 0:
+  hit_0_A = false
+  hit_0_B = false
+  hit_0_C = false
+  in0_0_A = true
+  in0_0_B = true
+  in0_0_C = true
+  in1_0_A = true
+  in1_0_B = true
+  in1_0_C = true
+  in2_0_A = true
+  in2_0_B = true
+  in2_0_C = true
+
+State 1:
+  hit_1_A = true
+  hit_1_B = true
+  hit_1_C = true
+  in0_1_A = true
+  in0_1_B = true
+  in0_1_C = true
+  in1_1_A = true
+  in1_1_B = true
+  in1_1_C = true
+  in2_1_A = true
+  in2_1_B = true
+  in2_1_C = true
+
+State 2:
+  hit_2_A = true
+  hit_2_B = true
+  hit_2_C = true
+  in0_2_A = true
+  in0_2_B = true
+  in0_2_C = true
+  in1_2_A = true
+  in1_2_B = true
+  in1_2_C = true
+  in2_2_A = true
+  in2_2_B = true
+  in2_2_C = true
+
+State 3:
+  hit_3_A = true
+  hit_3_B = true
+  hit_3_C = true
+  in0_3_A = true
+  in0_3_B = true
+  in0_3_C = true
+  in1_3_A = true
+  in1_3_B = true
+  in1_3_C = true
+  in2_3_A = true
+  in2_3_B = true
+  in2_3_C = true
+
+State 4:
+  hit_4_A = true
+  hit_4_B = true
+  hit_4_C = true
+  in0_4_A = false
+  in0_4_B = false
+  in0_4_C = false
+  in1_4_A = false
+  in1_4_B = false
+  in1_4_C = false
+  in2_4_A = false
+  in2_4_B = false
+  in2_4_C = false
+
+State 5:
+  hit_5_A = false
+  hit_5_B = false
+  hit_5_C = false
+  in0_5_A = true
+  in0_5_B = true
+  in0_5_C = true
+  in1_5_A = true
+  in1_5_B = true
+  in1_5_C = true
+  in2_5_A = true
+  in2_5_B = true
+  in2_5_C = true
+
+State 6:
+  hit_6_A = true
+  hit_6_B = true
+  hit_6_C = true
+  in0_6_A = true
+  in0_6_B = true
+  in0_6_C = true
+  in1_6_A = true
+  in1_6_B = true
+  in1_6_C = true
+  in2_6_A = true
+  in2_6_B = true
+  in2_6_C = true
+
+State 7:
+  hit_7_A = true
+  hit_7_B = true
+  hit_7_C = true
+  in0_7_A = true
+  in0_7_B = true
+  in0_7_C = true
+  in1_7_A = true
+  in1_7_B = true
+  in1_7_C = true
+  in2_7_A = true
+  in2_7_B = true
+  in2_7_C = true
+
+State 8:
+  hit_8_A = true
+  hit_8_B = true
+  hit_8_C = true
+Solve Time: 0.036

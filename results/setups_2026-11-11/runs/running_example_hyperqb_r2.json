@@ -1,0 +1,342 @@
+{
+    "stateVariable": "state",
+    "variables": {
+        "hi": {
+            "type": "input"
+        },
+        "ho": {
+            "type": "output"
+        },
+        "lo": {
+            "type": "output"
+        },
+        "state1": {
+            "type": "latch"
+        },
+        "state0": {
+            "type": "latch"
+        }
+    },
+    "lassoStart": -1,
+    "timesteps": [
+        [
+            {
+                "state": 0,
+                "ho": false,
+                "state1": false,
+                "hi": false,
+                "lo": false,
+                "state0": false
+            },
+            {
+                "state": 0,
+                "ho": false,
+                "state1": false,
+                "hi": false,
+                "lo": false,
+                "state0": false
+            }
+        ],
+        [
+            {
+                "state": 1,
+                "ho": false,
+                "state1": true,
+                "hi": false,
+                "lo": true,
+                "state0": false
+            },
+            {
+                "state": 1,
+                "ho": false,
+                "state1": true,
+                "hi": true,
+                "lo": true,
+                "state0": false
+            }
+        ],
+        [
+            {
+                "state": 3,
+                "ho": true,
+                "state1": true,
+                "hi": false,
+                "lo": true,
+                "state0": true
+            },
+            {
+                "state": 2,
+                "ho": true,
+                "state1": false,
+                "hi": false,
+                "lo": false,
+                "state0": true
+            }
+        ],
+        [
+            {
+                "state": 3,
+                "ho": true,
+                "state1": true,
+                "hi": true,
+                "lo": true,
+                "state0": true
+            },
+            {
+                "state": 3,
+                "ho": true,
+                "state1": true,
+                "hi": true,
+                "lo": true,
+                "state0": true
+            }
+        ],
+        [
+            {
+                "state": 3,
+                "ho": true,
+                "state1": true,
+                "hi": false,
+                "lo": true,
+                "state0": true
+            },
+            {
+                "state": 3,
+                "ho": true,
+                "state1": true,
+                "hi": true,
+                "lo": true,
+                "state0": true
+            }
+        ],
+        [
+            {
+                "state": 3,
+                "ho": true,
+                "state1": true,
+                "hi": false,
+                "lo": true,
+                "state0": true
+            },
+            {
+                "state": 3,
+                "ho": true,
+                "state1": true,
+                "hi": false,
+                "lo": true,
+                "state0": true
+            }
+        ],
+        [
+            {
+                "state": 3,
+                "ho": true,
+                "state1": true,
+                "hi": false,
+                "lo": true,
+                "state0": true
+            },
+            {
+                "state": 3,
+                "ho": true,
+                "state1": true,
+                "hi": false,
+                "lo": true,
+                "state0": true
+            }
+        ],
+        [
+            {
+                "state": 3,
+                "ho": true,
+                "state1": true,
+                "hi": false,
+                "lo": true,
+                "state0": true
+            },
+            {
+                "state": 3,
+                "ho": true,
+                "state1": true,
+                "hi": false,
+                "lo": true,
+                "state0": true
+            }
+        ],
+        [
+            {
+                "state": 3,
+                "ho": true,
+                "state1": true,
+                "hi": false,
+                "lo": true,
+                "state0": true
+            },
+            {
+                "state": 3,
+                "ho": true,
+                "state1": true,
+                "hi": false,
+                "lo": true,
+                "state0": true
+            }
+        ]
+    ],
+    "plain": "G(((lo_0)<->(lo_1))&((ho_0)<->(ho_1)))",
+    "tree": {
+        "name": "root",
+        "id": -1,
+        "children": {
+            "high": [
+                1,
+                1,
+                1,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+            ],
+            "isAtomic": false,
+            "id": 0,
+            "name": "G",
+            "children": [
+                {
+                    "high": [
+                        0,
+                        0,
+                        1,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0
+                    ],
+                    "isAtomic": false,
+                    "id": 1,
+                    "name": "&",
+                    "children": [
+                        {
+                            "high": [
+                                0,
+                                0,
+                                1,
+                                0,
+                                0,
+                                0,
+                                0,
+                                0,
+                                0
+                            ],
+                            "isAtomic": false,
+                            "id": 3,
+                            "name": "<->",
+                            "children": [
+                                {
+                                    "high": [
+                                        0,
+                                        0,
+                                        1,
+                                        0,
+                                        0,
+                                        0,
+                                        0,
+                                        0,
+                                        0
+                                    ],
+                                    "isAtomic": true,
+                                    "id": 5,
+                                    "name": "lo",
+                                    "value": 200,
+                                    "variable": "lo",
+                                    "trace": 0
+                                },
+                                {
+                                    "high": [
+                                        0,
+                                        0,
+                                        1,
+                                        0,
+                                        0,
+                                        0,
+                                        0,
+                                        0,
+                                        0
+                                    ],
+                                    "isAtomic": true,
+                                    "id": 6,
+                                    "name": "lo",
+                                    "value": 200,
+                                    "variable": "lo",
+                                    "trace": 1
+                                }
+                            ]
+                        },
+                        {
+                            "high": [
+                                0,
+                                0,
+                                0,
+                                0,
+                                0,
+                                0,
+                                0,
+                                0,
+                                0
+                            ],
+                            "isAtomic": false,
+                            "id": 10,
+                            "name": "<->",
+                            "children": [
+                                {
+                                    "high": [
+                                        0,
+                                        0,
+                                        0,
+                                        0,
+                                        0,
+                                        0,
+                                        0,
+                                        0,
+                                        0
+                                    ],
+                                    "isAtomic": true,
+                                    "id": 12,
+                                    "name": "ho",
+                                    "value": 200,
+                                    "variable": "ho",
+                                    "trace": 0
+                                },
+                                {
+                                    "high": [
+                                        0,
+                                        0,
+                                        0,
+                                        0,
+                                        0,
+                                        0,
+                                        0,
+                                        0,
+                                        0
+                                    ],
+                                    "isAtomic": true,
+                                    "id": 13,
+                                    "name": "ho",
+                                    "value": 200,
+                                    "variable": "ho",
+                                    "trace": 1
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    "prefix": [
+        "Forall",
+        "Forall"
+    ]
+}

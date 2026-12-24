@@ -34,11 +34,14 @@ Supported fragment
 Deliberately small, and anything outside it raises SmvUnsupportedError rather
 than being silently mis-executed:
 
-    yes   single MODULE main; VAR with boolean and 0..N; ASSIGN with
-          init()/next(); case..esac; DEFINE; operators = != < <= > >= & | ! +
-          - and TRUE/FALSE; set literals {a,b,..}
-    no    module instantiation, arrays, word[n], symbolic enums, TRANS/INIT/
-          INVAR/FAIRNESS, mod, bit operations
+    yes   single MODULE main; VAR with boolean and lo..hi (lo >= 0); names
+          with index suffixes (items[0]); ASSIGN with init()/next(); case..esac;
+          DEFINE; operators -> <-> | & = != < <= > >= + - * / mod ! and
+          TRUE/FALSE; set literals {a,b,..}; an init() that refers to other
+          variables; a variable without init() starts at any value of its range
+          (NuSMV semantics)
+    no    module instantiation, `array` types, word[n], symbolic enums,
+          TRANS/INIT/INVAR/FAIRNESS, bit operations
 """
 
 import re
@@ -60,14 +63,14 @@ _TOKEN = re.compile(r"""
       (?P<ws>\s+)
     | (?P<comment>--[^\n]*)
     | (?P<num>\d+)
-    | (?P<id>[A-Za-z_][A-Za-z0-9_.]*)
+    | (?P<id>[A-Za-z_][A-Za-z0-9_.]*(?:\[\d+\])*)
     | (?P<op><->|->|!=|<=|>=|:=|\.\.|[=<>&|!+\-*/(){}:;,])
 """, re.VERBOSE)
 
 _KEYWORDS = {"MODULE", "VAR", "ASSIGN", "DEFINE", "case", "esac", "init",
              "next", "TRUE", "FALSE", "boolean"}
 _REJECT = {"TRANS": "TRANS", "INIT": "INIT constraints", "INVAR": "INVAR",
-           "FAIRNESS": "FAIRNESS", "JUSTICE": "JUSTICE", "mod": "the mod operator",
+           "FAIRNESS": "FAIRNESS", "JUSTICE": "JUSTICE",
            "array": "arrays", "word": "word types", "process": "processes"}
 
 
@@ -97,7 +100,8 @@ def tokenize(text):
 #   ('case', [(cond, val), ...]) ('set', [e, ...])
 # --------------------------------------------------------------------------
 
-_PRECEDENCE = [("|",), ("&",), ("=", "!=", "<", "<=", ">", ">="), ("+", "-")]
+_PRECEDENCE = [("->",), ("<->",), ("|",), ("&",), ("=", "!=", "<", "<=", ">", ">="),
+               ("+", "-"), ("*", "/", "mod")]
 
 
 class _ExprParser:
@@ -118,6 +122,11 @@ class _ExprParser:
         if level == len(_PRECEDENCE):
             return self.parse_unary()
         node = self.parse(level + 1)
+        if _PRECEDENCE[level] == ("->",):              # right-associative
+            if self.peek()[1] == "->":
+                self.take()
+                return ("bin", "->", node, self.parse(level))
+            return node
         while self.peek()[1] in _PRECEDENCE[level]:
             op = self.take()
             node = ("bin", op, node, self.parse(level + 1))
@@ -212,6 +221,14 @@ def evaluate(node, env):
         if op == ">=": return 1 if left >= right else 0
         if op == "+":  return left + right
         if op == "-":  return left - right
+        if op == "*":  return left * right
+        if op == "->": return 1 if (not left or right) else 0
+        if op == "<->": return 1 if bool(left) == bool(right) else 0
+        if op in ("/", "mod"):
+            if right == 0:
+                raise SmvError("division by zero")
+            quotient = abs(left) // abs(right) * (1 if (left < 0) == (right < 0) else -1)
+            return quotient if op == "/" else left - right * quotient
         raise SmvUnsupportedError("operator %r" % op)
     raise SmvError("unknown node %r" % (node,))
 
@@ -279,9 +296,9 @@ def parse_smv(text):
                         "only `boolean` and `lo..hi` variable types are supported")
                 i += 1
                 hi = int(value_at(i)); i += 1
-                if lo != 0:
+                if lo < 0:
                     raise SmvUnsupportedError(
-                        "ranges must start at 0, found %d..%d for %r" % (lo, hi, name))
+                        "negative ranges are not supported, found %d..%d for %r" % (lo, hi, name))
                 program.ranges[name] = (lo, hi)
             else:
                 raise SmvUnsupportedError(
@@ -352,7 +369,8 @@ class SmvModel(object):
         self._relabel = dict(relabelling or {})
 
         # A variable is caller-driven when its init or its next can branch.
-        self._init_free = {n: n in program.init and is_nondeterministic(program.init[n])
+        # NuSMV: a variable without init() may start at any value of its type.
+        self._init_free = {n: (n not in program.init) or is_nondeterministic(program.init[n])
                            for n in program.var_order}
         self._next_free = {n: (n not in program.next) or is_nondeterministic(program.next[n])
                            for n in program.var_order}
@@ -425,14 +443,7 @@ class SmvModel(object):
     def simulator(self):
         """Generator matching py-aiger: next(sim), then sim.send(inputs)."""
         supplied = yield
-        state = {}
-        for name in self.program.var_order:
-            expr = self.program.init.get(name)
-            if expr is None or self._init_free[name]:
-                state[name] = self._decode(name, supplied)
-            else:
-                value = evaluate(expr, {})
-                state[name] = value.pop() if isinstance(value, set) else value
+        state = self.initial_state(lambda name: self._decode(name, supplied))
 
         while True:
             env = self._env(state)
@@ -458,6 +469,29 @@ class SmvModel(object):
             state = nxt_state
             for name in self._pure_inputs:
                 state[name] = self._decode(name, supplied)
+
+    def initial_state(self, choose):
+        """Initial values; `choose(name)` supplies a free one. An init() may refer
+        to other variables, so deterministic ones are evaluated in dependency
+        order (a cycle is an error)."""
+        state = {n: choose(n) for n in self.program.var_order if self._init_free[n]}
+        pending = [n for n in self.program.var_order if n not in state]
+        while pending:
+            progressed = False
+            for name in list(pending):
+                try:
+                    value = evaluate(self.program.init[name], self._env(state))
+                except SmvError as exc:
+                    if "undefined identifier" in str(exc):
+                        continue
+                    raise
+                state[name] = value.pop() if isinstance(value, set) else value
+                pending.remove(name)
+                progressed = True
+            if not progressed:
+                raise SmvError("init() of %s cannot be evaluated (cyclic or undefined "
+                               "reference)" % ", ".join(pending))
+        return state
 
     # -- SystemModel plumbing ---------------------------------------------
     def relabel(self, kind, mapping):

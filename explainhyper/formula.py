@@ -106,6 +106,13 @@ class formula:
             a = formula.formula_from_spot(f[0])
             b = formula.formula_from_spot(f[1])
             return formula.R(a, b)
+        if f._is(spot.op_W):
+            # a W b == b R (a | b). No later stage (normal forms, negation, the
+            # alternating automaton) handles W, so it is rewritten here, once.
+            # Without this case the function fell through and returned None.
+            a = formula.formula_from_spot(f[0])
+            b = formula.formula_from_spot(f[1])
+            return formula.R(b, formula.Or([a, b]))
         if f._is(spot.op_Implies):
             a = formula.formula_from_spot(f[0])
             b = formula.formula_from_spot(f[1])

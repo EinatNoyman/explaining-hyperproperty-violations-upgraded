@@ -1,0 +1,8 @@
+digraph moore {
+    "'hit' = 0;" [label="initial\n"]
+    "'hit' = 1;" [label="violation"]
+    "'hit' = 0;" -> "'hit' = 0;" [label="¬in2 ∨ ¬in1 ∨ ¬in0"]
+    "'hit' = 0;" -> "'hit' = 1;" [label="in2 ∧ in1 ∧ in0"]
+    "'hit' = 1;" -> "'hit' = 0;" [label="¬in2 ∨ ¬in1 ∨ ¬in0"]
+    "'hit' = 1;" -> "'hit' = 1;" [label="in2 ∧ in1 ∧ in0"]
+}

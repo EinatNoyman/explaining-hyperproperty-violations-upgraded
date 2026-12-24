@@ -1,0 +1,19 @@
+Size of the counter example (|Gamma|) is: 35
+The size of the formula (|phi|) is 19
+C tilde:
+for trace 0: [('hi', 0, 0, 0), ('hi', 3, 0, 0), ('hi', 2, 1, 0), ('hi', 1, 0, 0)]
+for trace 1: [('hi', 3, 1, 1), ('hi', 1, 1, 1), ('hi', 0, 1, 1), ('hi', 2, 1, 1)]
+Cause syntax: (AP, Time step, Truth value, Trace belonging)
+Time to obtain the counterexample (time(Gamma)):
+0.6329348087310791
+Time spent in the model checker itself (time(checker)):
+0.09198164939880371
+Time to compute this set of causes (time(C tilde)):
+0.07816886901855469
+Computing all minimal causes now...
+The time of the minimality search (time(search)):
+1.586127519607544
+All minimal causes (forall C): [[('hi', 0, 0, 0), ('hi', 1, 0, 0)], [('hi', 3, 0, 0), ('hi', 1, 1, 1)], [('hi', 1, 0, 0), ('hi', 0, 1, 1)], [('hi', 3, 0, 0), ('hi', 2, 1, 0), ('hi', 0, 1, 1), ('hi', 2, 1, 1)]]
+Number of minimal causes (# C): 4
+The time to compute all causes (time(forall C)) took: 
+2.322113037109375

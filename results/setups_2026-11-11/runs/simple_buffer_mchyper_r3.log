@@ -1,0 +1,19 @@
+Size of the counter example (|Gamma|) is: 6
+The size of the formula (|phi|) is 9
+C tilde:
+for trace 0: [('secret', 0, 1, 0)]
+for trace 1: [('secret', 0, 0, 1)]
+Cause syntax: (AP, Time step, Truth value, Trace belonging)
+Time to obtain the counterexample (time(Gamma)):
+0.8424854278564453
+Time spent in the model checker itself (time(checker)):
+0.5282626152038574
+Time to compute this set of causes (time(C tilde)):
+0.061130523681640625
+Computing all minimal causes now...
+The time of the minimality search (time(search)):
+0.011364459991455078
+All minimal causes (forall C): [[('secret', 0, 1, 0)], [('secret', 0, 0, 1)]]
+Number of minimal causes (# C): 2
+The time to compute all causes (time(forall C)) took: 
+0.9291887283325195

@@ -12,14 +12,14 @@ for _d in (EXPLAINHYPER_DIR, TESTS_DIR):
     if _d not in sys.path:
         sys.path.insert(0, _d)
 
-import aiger
+import smv
 import frontends
 from conftest import FORMULAS
 from formula import formula as spot
 from translator import Translator
 
 EXAMPLES = os.path.join(
-    os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "examples")
+    os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "benchmarks", "examples")
 
 
 class TestRegistry:
@@ -50,15 +50,18 @@ class TestValidation:
     def test_mchyper_needs_aag(self):
         with pytest.raises(frontends.FrontEndError) as exc:
             frontends.get("mchyper").validate(SimpleNamespace(cex="x"))
-        assert "-aag" in str(exc.value)
+        assert "-smv" in str(exc.value)
 
-    def test_mchyper_needs_cex(self):
+    def test_mchyper_needs_cex_or_an_install(self, tmp_path, monkeypatch):
+        # Hermetic: hide any MCHyper install on the machine running the tests.
+        monkeypatch.setenv("MCHYPER_HOME", str(tmp_path / "nowhere"))
+        monkeypatch.setenv("HOME", str(tmp_path))
         with pytest.raises(frontends.FrontEndError) as exc:
-            frontends.get("mchyper").validate(SimpleNamespace(aag="x"))
+            frontends.get("mchyper").validate(SimpleNamespace(smv="x"))
         assert "-cex" in str(exc.value)
 
     def test_mchyper_accepts_both(self):
-        frontends.get("mchyper").validate(SimpleNamespace(aag="x", cex="y"))
+        frontends.get("mchyper").validate(SimpleNamespace(smv="x", cex="y"))
 
     def test_every_front_end_implements_load(self):
         """All three are implemented; none should fall through to the base
@@ -91,7 +94,7 @@ class TestMchyperPipeline:
 
     @pytest.mark.parametrize("name", sorted(GOLDEN))
     def test_golden(self, name):
-        circuit = aiger.load(os.path.join(EXAMPLES, name, name + ".aag"))
+        circuit = smv.load(os.path.join(EXAMPLES, name, name + ".smv"))
         negate, f, fold, num_traces = Translator.mchyper_pipeline(FORMULAS[name], circuit)
         exp_negate, exp_num, exp_f, exp_fold = self.GOLDEN[name]
         assert (negate, num_traces) == (exp_negate, exp_num)
@@ -100,7 +103,7 @@ class TestMchyperPipeline:
 
     def test_matches_the_manual_chain(self):
         """mchyper_pipeline must stay equivalent to spelling the chain out."""
-        circuit = aiger.load(os.path.join(EXAMPLES, "simple_buffer", "simple_buffer.aag"))
+        circuit = smv.load(os.path.join(EXAMPLES, "simple_buffer", "simple_buffer.smv"))
         text = FORMULAS["simple_buffer"]
 
         negate, f, fold, num_traces = Translator.mchyper_pipeline(text, circuit)
@@ -123,8 +126,8 @@ class TestAtomRenderer:
         assert Translator.default_atom("req_0", "1") == "req_0_1"
 
     def test_custom_atom_is_threaded_through_the_sugar(self):
-        circuit = aiger.load(
-            os.path.join(EXAMPLES, "simple_buffer", "simple_buffer.aag"))
+        circuit = smv.load(
+            os.path.join(EXAMPLES, "simple_buffer", "simple_buffer.smv"))
         rendered = Translator.handle_SameState(
             "0", "1", circuit, atom=lambda n, t: '{"%s"_%s}' % (n, "AB"[int(t)]))
         assert '{"state"_A}' in rendered and '{"state"_B}' in rendered

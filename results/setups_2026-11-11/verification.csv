@@ -1,0 +1,248 @@
+example,frontend,cause,sat,cf,min,verdict,why,witness_subset,witness_contingency,finite_semantics,max_contingency,gamma_violates,lasso
+asymmetric_arbiter,mchyper,{req_1@6=0(t0)},pass,pass,pass,VALID,,{req_1@6=0(t0)},{},weak,2,yes,lasso@3 (last row repeats loop-start state; dropped)
+asymmetric_arbiter,mchyper,{req_0@1=0(t0)},pass,pass,pass,VALID,,{req_0@1=0(t0)},{},weak,2,yes,lasso@3 (last row repeats loop-start state; dropped)
+asymmetric_arbiter,mchyper,{req_0@5=1(t0)},pass,pass,pass,VALID,,{req_0@5=1(t0)},{},weak,2,yes,lasso@3 (last row repeats loop-start state; dropped)
+asymmetric_arbiter,mchyper,{req_1@4=1(t0)},pass,pass,pass,VALID,,{req_1@4=1(t0)},{},weak,2,yes,lasso@3 (last row repeats loop-start state; dropped)
+asymmetric_arbiter,mchyper,{req_1@0=1(t0)},pass,pass,pass,VALID,,{req_1@0=1(t0)},{},weak,2,yes,lasso@3 (last row repeats loop-start state; dropped)
+asymmetric_arbiter,mchyper,{req_0@0=1(t0)},pass,pass,pass,VALID,,{req_0@0=1(t0)},{},weak,2,yes,lasso@3 (last row repeats loop-start state; dropped)
+asymmetric_arbiter,mchyper,{req_1@3=1(t0)},pass,pass,pass,VALID,,{req_1@3=1(t0)},{},weak,2,yes,lasso@3 (last row repeats loop-start state; dropped)
+asymmetric_arbiter,mchyper,{req_0@3=1(t0)},pass,pass,pass,VALID,,{req_0@3=1(t0)},{},weak,2,yes,lasso@3 (last row repeats loop-start state; dropped)
+asymmetric_arbiter,mchyper,{req_1@2=0(t0)},pass,pass,pass,VALID,,{req_1@2=0(t0)},{},weak,2,yes,lasso@3 (last row repeats loop-start state; dropped)
+asymmetric_arbiter,mchyper,{req_0@2=0(t0)},pass,pass,pass,VALID,,{req_0@2=0(t0)},{},weak,2,yes,lasso@3 (last row repeats loop-start state; dropped)
+asymmetric_arbiter,mchyper,{req_0@1=0(t1)},pass,pass,pass,VALID,,{req_0@1=0(t1)},{},weak,2,yes,lasso@3 (last row repeats loop-start state; dropped)
+asymmetric_arbiter,mchyper,{req_0@4=0(t1)},pass,pass,pass,VALID,,{req_0@4=0(t1)},{},weak,2,yes,lasso@3 (last row repeats loop-start state; dropped)
+asymmetric_arbiter,mchyper,{req_1@0=1(t1)},pass,pass,pass,VALID,,{req_1@0=1(t1)},{},weak,2,yes,lasso@3 (last row repeats loop-start state; dropped)
+asymmetric_arbiter,mchyper,{req_0@0=1(t1)},pass,pass,pass,VALID,,{req_0@0=1(t1)},{},weak,2,yes,lasso@3 (last row repeats loop-start state; dropped)
+asymmetric_arbiter,mchyper,{req_1@3=1(t1)},pass,pass,pass,VALID,,{req_1@3=1(t1)},{},weak,2,yes,lasso@3 (last row repeats loop-start state; dropped)
+asymmetric_arbiter,mchyper,{req_0@3=1(t1)},pass,pass,pass,VALID,,{req_0@3=1(t1)},{},weak,2,yes,lasso@3 (last row repeats loop-start state; dropped)
+asymmetric_arbiter,mchyper,{req_1@5=0(t1)},pass,pass,pass,VALID,,{req_1@5=0(t1)},{},weak,2,yes,lasso@3 (last row repeats loop-start state; dropped)
+asymmetric_arbiter,mchyper,{req_0@5=1(t1)},pass,pass,pass,VALID,,{req_0@5=1(t1)},{},weak,2,yes,lasso@3 (last row repeats loop-start state; dropped)
+asymmetric_arbiter,mchyper,{req_1@6=0(t1)},pass,pass,pass,VALID,,{req_1@6=0(t1)},{},weak,2,yes,lasso@3 (last row repeats loop-start state; dropped)
+asymmetric_arbiter,mchyper,{req_0@6=0(t1)},pass,pass,pass,VALID,,{req_0@6=0(t1)},{},weak,2,yes,lasso@3 (last row repeats loop-start state; dropped)
+asymmetric_arbiter,mchyper,{req_1@2=0(t1)},pass,pass,pass,VALID,,{req_1@2=0(t1)},{},weak,2,yes,lasso@3 (last row repeats loop-start state; dropped)
+asymmetric_arbiter,mchyper,{req_0@2=0(t1)},pass,pass,pass,VALID,,{req_0@2=0(t1)},{},weak,2,yes,lasso@3 (last row repeats loop-start state; dropped)
+asymmetric_arbiter,hyperqb,{req_0@5=1(t0)},pass,pass,pass,VALID,,{req_0@5=1(t0)},{},weak,2,yes,"finite, 9 rows"
+asymmetric_arbiter,hyperqb,{req_1@6=1(t0)},pass,pass,pass,VALID,,{req_1@6=1(t0)},{},weak,2,yes,"finite, 9 rows"
+asymmetric_arbiter,hyperqb,{req_0@7=1(t0)},pass,pass,pass,VALID,,{req_0@7=1(t0)},{},weak,2,yes,"finite, 9 rows"
+asymmetric_arbiter,hyperqb,{req_0@1=0(t0)},pass,pass,pass,VALID,,{req_0@1=0(t0)},{},weak,2,yes,"finite, 9 rows"
+asymmetric_arbiter,hyperqb,{tb_secret@4=1(t0)},pass,pass,pass,VALID,,{tb_secret@4=1(t0)},{},weak,2,yes,"finite, 9 rows"
+asymmetric_arbiter,hyperqb,{req_1@4=1(t0)},pass,pass,pass,VALID,,{req_1@4=1(t0)},{},weak,2,yes,"finite, 9 rows"
+asymmetric_arbiter,hyperqb,{req_0@4=1(t0)},pass,pass,pass,VALID,,{req_0@4=1(t0)},{},weak,2,yes,"finite, 9 rows"
+asymmetric_arbiter,hyperqb,{req_1@0=1(t0)},pass,pass,pass,VALID,,{req_1@0=1(t0)},{},weak,2,yes,"finite, 9 rows"
+asymmetric_arbiter,hyperqb,{req_0@0=1(t0)},pass,pass,pass,VALID,,{req_0@0=1(t0)},{},weak,2,yes,"finite, 9 rows"
+asymmetric_arbiter,hyperqb,{req_1@3=0(t0)},pass,pass,pass,VALID,,{req_1@3=0(t0)},{},weak,2,yes,"finite, 9 rows"
+asymmetric_arbiter,hyperqb,{req_0@3=0(t0)},pass,pass,pass,VALID,,{req_0@3=0(t0)},{},weak,2,yes,"finite, 9 rows"
+asymmetric_arbiter,hyperqb,{req_1@2=0(t0)},pass,pass,pass,VALID,,{req_1@2=0(t0)},{},weak,2,yes,"finite, 9 rows"
+asymmetric_arbiter,hyperqb,{req_0@2=0(t0)},pass,pass,pass,VALID,,{req_0@2=0(t0)},{},weak,2,yes,"finite, 9 rows"
+asymmetric_arbiter,hyperqb,{req_1@5=0(t1)},pass,pass,pass,VALID,,{req_1@5=0(t1)},{},weak,2,yes,"finite, 9 rows"
+asymmetric_arbiter,hyperqb,{req_1@7=1(t1)},pass,pass,pass,VALID,,{req_1@7=1(t1)},{},weak,2,yes,"finite, 9 rows"
+asymmetric_arbiter,hyperqb,{req_0@1=0(t1)},pass,pass,pass,VALID,,{req_0@1=0(t1)},{},weak,2,yes,"finite, 9 rows"
+asymmetric_arbiter,hyperqb,{req_1@0=1(t1)},pass,pass,pass,VALID,,{req_1@0=1(t1)},{},weak,2,yes,"finite, 9 rows"
+asymmetric_arbiter,hyperqb,{req_0@0=1(t1)},pass,pass,pass,VALID,,{req_0@0=1(t1)},{},weak,2,yes,"finite, 9 rows"
+asymmetric_arbiter,hyperqb,{tb_secret@4=0(t1)},pass,pass,pass,VALID,,{tb_secret@4=0(t1)},{},weak,2,yes,"finite, 9 rows"
+asymmetric_arbiter,hyperqb,{req_1@4=1(t1)},pass,pass,pass,VALID,,{req_1@4=1(t1)},{},weak,2,yes,"finite, 9 rows"
+asymmetric_arbiter,hyperqb,{req_0@4=1(t1)},pass,pass,pass,VALID,,{req_0@4=1(t1)},{},weak,2,yes,"finite, 9 rows"
+asymmetric_arbiter,hyperqb,{req_1@6=1(t1)},pass,pass,pass,VALID,,{req_1@6=1(t1)},{},weak,2,yes,"finite, 9 rows"
+asymmetric_arbiter,hyperqb,{req_0@6=1(t1)},pass,pass,pass,VALID,,{req_0@6=1(t1)},{},weak,2,yes,"finite, 9 rows"
+asymmetric_arbiter,hyperqb,{req_1@3=0(t1)},pass,pass,pass,VALID,,{req_1@3=0(t1)},{},weak,2,yes,"finite, 9 rows"
+asymmetric_arbiter,hyperqb,{req_0@3=0(t1)},pass,pass,pass,VALID,,{req_0@3=0(t1)},{},weak,2,yes,"finite, 9 rows"
+asymmetric_arbiter,hyperqb,{req_1@2=0(t1)},pass,pass,pass,VALID,,{req_1@2=0(t1)},{},weak,2,yes,"finite, 9 rows"
+asymmetric_arbiter,hyperqb,{req_0@2=0(t1)},pass,pass,pass,VALID,,{req_0@2=0(t1)},{},weak,2,yes,"finite, 9 rows"
+asymmetric_arbiter_19,mchyper,{req0@1=0(t0)},pass,pass,pass,VALID,,{req0@1=0(t0)},{},weak,2,yes,lasso@3 (last row repeats loop-start state; dropped)
+asymmetric_arbiter_19,mchyper,{req1@0=1(t0)},pass,pass,pass,VALID,,{req1@0=1(t0)},{},weak,2,yes,lasso@3 (last row repeats loop-start state; dropped)
+asymmetric_arbiter_19,mchyper,{req0@0=1(t0)},pass,pass,pass,VALID,,{req0@0=1(t0)},{},weak,2,yes,lasso@3 (last row repeats loop-start state; dropped)
+asymmetric_arbiter_19,mchyper,{req1@2=0(t0)},pass,pass,pass,VALID,,{req1@2=0(t0)},{},weak,2,yes,lasso@3 (last row repeats loop-start state; dropped)
+asymmetric_arbiter_19,mchyper,{req0@2=0(t0)},pass,pass,pass,VALID,,{req0@2=0(t0)},{},weak,2,yes,lasso@3 (last row repeats loop-start state; dropped)
+asymmetric_arbiter_19,mchyper,{req0@1=0(t1)},pass,pass,pass,VALID,,{req0@1=0(t1)},{},weak,2,yes,lasso@3 (last row repeats loop-start state; dropped)
+asymmetric_arbiter_19,mchyper,{req1@0=1(t1)},pass,pass,pass,VALID,,{req1@0=1(t1)},{},weak,2,yes,lasso@3 (last row repeats loop-start state; dropped)
+asymmetric_arbiter_19,mchyper,{req0@0=1(t1)},pass,pass,pass,VALID,,{req0@0=1(t1)},{},weak,2,yes,lasso@3 (last row repeats loop-start state; dropped)
+asymmetric_arbiter_19,mchyper,{req1@2=0(t1)},pass,pass,pass,VALID,,{req1@2=0(t1)},{},weak,2,yes,lasso@3 (last row repeats loop-start state; dropped)
+asymmetric_arbiter_19,mchyper,{req0@2=0(t1)},pass,pass,pass,VALID,,{req0@2=0(t1)},{},weak,2,yes,lasso@3 (last row repeats loop-start state; dropped)
+asymmetric_arbiter_19,autohyper,{req0@15=0(t0)},pass,pass,pass,VALID,,{req0@15=0(t0)},{},weak,2,yes,lasso@17 (last row repeats loop-start state; dropped)
+asymmetric_arbiter_19,autohyper,{req0@24=0(t0)},pass,pass,pass,VALID,,{req0@24=0(t0)},{},weak,2,yes,lasso@17 (last row repeats loop-start state; dropped)
+asymmetric_arbiter_19,autohyper,{req0@1=0(t0)},pass,pass,pass,VALID,,{req0@1=0(t0)},{},weak,2,yes,lasso@17 (last row repeats loop-start state; dropped)
+asymmetric_arbiter_19,autohyper,{req0@9=0(t0)},pass,pass,pass,VALID,,{req0@9=0(t0)},{},weak,2,yes,lasso@17 (last row repeats loop-start state; dropped)
+asymmetric_arbiter_19,autohyper,{req0@30=0(t0)},pass,pass,pass,VALID,,{req0@30=0(t0)},{},weak,2,yes,lasso@17 (last row repeats loop-start state; dropped)
+asymmetric_arbiter_19,autohyper,{req1@14=1(t0)},pass,pass,pass,VALID,,{req1@14=1(t0)},{},weak,2,yes,lasso@17 (last row repeats loop-start state; dropped)
+asymmetric_arbiter_19,autohyper,{req0@14=1(t0)},pass,pass,pass,VALID,,{req0@14=1(t0)},{},weak,2,yes,lasso@17 (last row repeats loop-start state; dropped)
+asymmetric_arbiter_19,autohyper,{req1@23=1(t0)},pass,pass,pass,VALID,,{req1@23=1(t0)},{},weak,2,yes,lasso@17 (last row repeats loop-start state; dropped)
+asymmetric_arbiter_19,autohyper,{req0@23=1(t0)},pass,pass,pass,VALID,,{req0@23=1(t0)},{},weak,2,yes,lasso@17 (last row repeats loop-start state; dropped)
+asymmetric_arbiter_19,autohyper,{req1@29=1(t0)},pass,pass,pass,VALID,,{req1@29=1(t0)},{},weak,2,yes,lasso@17 (last row repeats loop-start state; dropped)
+asymmetric_arbiter_19,autohyper,{req0@29=1(t0)},pass,pass,pass,VALID,,{req0@29=1(t0)},{},weak,2,yes,lasso@17 (last row repeats loop-start state; dropped)
+asymmetric_arbiter_19,autohyper,{req1@8=1(t0)},pass,pass,pass,VALID,,{req1@8=1(t0)},{},weak,2,yes,lasso@17 (last row repeats loop-start state; dropped)
+asymmetric_arbiter_19,autohyper,{req0@8=1(t0)},pass,pass,pass,VALID,,{req0@8=1(t0)},{},weak,2,yes,lasso@17 (last row repeats loop-start state; dropped)
+asymmetric_arbiter_19,autohyper,{req1@0=1(t0)},pass,pass,pass,VALID,,{req1@0=1(t0)},{},weak,2,yes,lasso@17 (last row repeats loop-start state; dropped)
+asymmetric_arbiter_19,autohyper,{req0@0=1(t0)},pass,pass,pass,VALID,,{req0@0=1(t0)},{},weak,2,yes,lasso@17 (last row repeats loop-start state; dropped)
+asymmetric_arbiter_19,autohyper,{req1@6=0(t0)},pass,pass,pass,VALID,,{req1@6=0(t0)},{},weak,2,yes,lasso@17 (last row repeats loop-start state; dropped)
+asymmetric_arbiter_19,autohyper,{req0@6=1(t0)},pass,pass,pass,VALID,,{req0@6=1(t0)},{},weak,2,yes,lasso@17 (last row repeats loop-start state; dropped)
+asymmetric_arbiter_19,autohyper,{req1@19=1(t0)},pass,pass,pass,VALID,,{req1@19=1(t0)},{},weak,2,yes,lasso@17 (last row repeats loop-start state; dropped)
+asymmetric_arbiter_19,autohyper,{req0@19=0(t0)},pass,pass,pass,VALID,,{req0@19=0(t0)},{},weak,2,yes,lasso@17 (last row repeats loop-start state; dropped)
+asymmetric_arbiter_19,autohyper,{req1@25=1(t0)},pass,pass,pass,VALID,,{req1@25=1(t0)},{},weak,2,yes,lasso@17 (last row repeats loop-start state; dropped)
+asymmetric_arbiter_19,autohyper,{req0@25=0(t0)},pass,pass,pass,VALID,,{req0@25=0(t0)},{},weak,2,yes,lasso@17 (last row repeats loop-start state; dropped)
+asymmetric_arbiter_19,autohyper,{req1@27=0(t0)},pass,pass,pass,VALID,,{req1@27=0(t0)},{},weak,2,yes,lasso@17 (last row repeats loop-start state; dropped)
+asymmetric_arbiter_19,autohyper,{req0@27=1(t0)},pass,pass,pass,VALID,,{req0@27=1(t0)},{},weak,2,yes,lasso@17 (last row repeats loop-start state; dropped)
+asymmetric_arbiter_19,autohyper,{req1@20=0(t0)},pass,pass,pass,VALID,,{req1@20=0(t0)},{},weak,2,yes,lasso@17 (last row repeats loop-start state; dropped)
+asymmetric_arbiter_19,autohyper,{req0@20=0(t0)},pass,pass,pass,VALID,,{req0@20=0(t0)},{},weak,2,yes,lasso@17 (last row repeats loop-start state; dropped)
+asymmetric_arbiter_19,autohyper,{req1@26=1(t0)},pass,pass,pass,VALID,,{req1@26=1(t0)},{},weak,2,yes,lasso@17 (last row repeats loop-start state; dropped)
+asymmetric_arbiter_19,autohyper,{req0@26=0(t0)},pass,pass,pass,VALID,,{req0@26=0(t0)},{},weak,2,yes,lasso@17 (last row repeats loop-start state; dropped)
+asymmetric_arbiter_19,autohyper,{req1@4=1(t0)},pass,pass,pass,VALID,,{req1@4=1(t0)},{},weak,2,yes,lasso@17 (last row repeats loop-start state; dropped)
+asymmetric_arbiter_19,autohyper,{req0@4=0(t0)},pass,pass,pass,VALID,,{req0@4=0(t0)},{},weak,2,yes,lasso@17 (last row repeats loop-start state; dropped)
+asymmetric_arbiter_19,autohyper,{req1@28=1(t0)},pass,pass,pass,VALID,,{req1@28=1(t0)},{},weak,2,yes,lasso@17 (last row repeats loop-start state; dropped)
+asymmetric_arbiter_19,autohyper,{req0@28=0(t0)},pass,pass,pass,VALID,,{req0@28=0(t0)},{},weak,2,yes,lasso@17 (last row repeats loop-start state; dropped)
+asymmetric_arbiter_19,autohyper,{req1@22=0(t0)},pass,pass,pass,VALID,,{req1@22=0(t0)},{},weak,2,yes,lasso@17 (last row repeats loop-start state; dropped)
+asymmetric_arbiter_19,autohyper,{req0@22=0(t0)},pass,pass,pass,VALID,,{req0@22=0(t0)},{},weak,2,yes,lasso@17 (last row repeats loop-start state; dropped)
+asymmetric_arbiter_19,autohyper,{req1@10=1(t0)},pass,pass,pass,VALID,,{req1@10=1(t0)},{},weak,2,yes,lasso@17 (last row repeats loop-start state; dropped)
+asymmetric_arbiter_19,autohyper,{req0@10=0(t0)},pass,pass,pass,VALID,,{req0@10=0(t0)},{},weak,2,yes,lasso@17 (last row repeats loop-start state; dropped)
+asymmetric_arbiter_19,autohyper,{req1@11=1(t0)},pass,pass,pass,VALID,,{req1@11=1(t0)},{},weak,2,yes,lasso@17 (last row repeats loop-start state; dropped)
+asymmetric_arbiter_19,autohyper,{req0@11=0(t0)},pass,pass,pass,VALID,,{req0@11=0(t0)},{},weak,2,yes,lasso@17 (last row repeats loop-start state; dropped)
+asymmetric_arbiter_19,autohyper,{req1@5=0(t0)},pass,pass,pass,VALID,,{req1@5=0(t0)},{},weak,2,yes,lasso@17 (last row repeats loop-start state; dropped)
+asymmetric_arbiter_19,autohyper,{req0@5=0(t0)},pass,pass,pass,VALID,,{req0@5=0(t0)},{},weak,2,yes,lasso@17 (last row repeats loop-start state; dropped)
+asymmetric_arbiter_19,autohyper,{req1@2=0(t0)},pass,pass,pass,VALID,,{req1@2=0(t0)},{},weak,2,yes,lasso@17 (last row repeats loop-start state; dropped)
+asymmetric_arbiter_19,autohyper,{req0@2=0(t0)},pass,pass,pass,VALID,,{req0@2=0(t0)},{},weak,2,yes,lasso@17 (last row repeats loop-start state; dropped)
+asymmetric_arbiter_19,autohyper,{req1@21=0(t0)},pass,pass,pass,VALID,,{req1@21=0(t0)},{},weak,2,yes,lasso@17 (last row repeats loop-start state; dropped)
+asymmetric_arbiter_19,autohyper,{req0@21=1(t0)},pass,pass,pass,VALID,,{req0@21=1(t0)},{},weak,2,yes,lasso@17 (last row repeats loop-start state; dropped)
+asymmetric_arbiter_19,autohyper,{req1@7=0(t0)},pass,pass,pass,VALID,,{req1@7=0(t0)},{},weak,2,yes,lasso@17 (last row repeats loop-start state; dropped)
+asymmetric_arbiter_19,autohyper,{req0@7=0(t0)},pass,pass,pass,VALID,,{req0@7=0(t0)},{},weak,2,yes,lasso@17 (last row repeats loop-start state; dropped)
+asymmetric_arbiter_19,autohyper,{req1@13=1(t0)},pass,pass,pass,VALID,,{req1@13=1(t0)},{},weak,2,yes,lasso@17 (last row repeats loop-start state; dropped)
+asymmetric_arbiter_19,autohyper,{req0@13=0(t0)},pass,pass,pass,VALID,,{req0@13=0(t0)},{},weak,2,yes,lasso@17 (last row repeats loop-start state; dropped)
+asymmetric_arbiter_19,autohyper,{req1@16=0(t0)},pass,pass,pass,VALID,,{req1@16=0(t0)},{},weak,2,yes,lasso@17 (last row repeats loop-start state; dropped)
+asymmetric_arbiter_19,autohyper,{req0@16=0(t0)},pass,pass,pass,VALID,,{req0@16=0(t0)},{},weak,2,yes,lasso@17 (last row repeats loop-start state; dropped)
+asymmetric_arbiter_19,autohyper,{req1@17=0(t0)},pass,pass,pass,VALID,,{req1@17=0(t0)},{},weak,2,yes,lasso@17 (last row repeats loop-start state; dropped)
+asymmetric_arbiter_19,autohyper,{req0@17=0(t0)},pass,pass,pass,VALID,,{req0@17=0(t0)},{},weak,2,yes,lasso@17 (last row repeats loop-start state; dropped)
+asymmetric_arbiter_19,autohyper,{req1@3=0(t0)},pass,pass,pass,VALID,,{req1@3=0(t0)},{},weak,2,yes,lasso@17 (last row repeats loop-start state; dropped)
+asymmetric_arbiter_19,autohyper,{req0@3=0(t0)},pass,pass,pass,VALID,,{req0@3=0(t0)},{},weak,2,yes,lasso@17 (last row repeats loop-start state; dropped)
+asymmetric_arbiter_19,autohyper,{req1@12=0(t0)},pass,pass,pass,VALID,,{req1@12=0(t0)},{},weak,2,yes,lasso@17 (last row repeats loop-start state; dropped)
+asymmetric_arbiter_19,autohyper,{req0@12=1(t0)},pass,pass,pass,VALID,,{req0@12=1(t0)},{},weak,2,yes,lasso@17 (last row repeats loop-start state; dropped)
+asymmetric_arbiter_19,autohyper,{req1@18=0(t0)},pass,pass,pass,VALID,,{req1@18=0(t0)},{},weak,2,yes,lasso@17 (last row repeats loop-start state; dropped)
+asymmetric_arbiter_19,autohyper,{req0@18=0(t0)},pass,pass,pass,VALID,,{req0@18=0(t0)},{},weak,2,yes,lasso@17 (last row repeats loop-start state; dropped)
+asymmetric_arbiter_19,autohyper,{req0@24=0(t1)},pass,pass,pass,VALID,,{req0@24=0(t1)},{},weak,2,yes,lasso@17 (last row repeats loop-start state; dropped)
+asymmetric_arbiter_19,autohyper,{req0@30=1(t1)},pass,pass,pass,VALID,,{req0@30=1(t1)},{},weak,2,yes,lasso@17 (last row repeats loop-start state; dropped)
+asymmetric_arbiter_19,autohyper,{req0@1=0(t1)},pass,pass,pass,VALID,,{req0@1=0(t1)},{},weak,2,yes,lasso@17 (last row repeats loop-start state; dropped)
+asymmetric_arbiter_19,autohyper,{req1@16=0(t1)},pass,pass,pass,VALID,,{req1@16=0(t1)},{},weak,2,yes,lasso@17 (last row repeats loop-start state; dropped)
+asymmetric_arbiter_19,autohyper,{req0@15=1(t1)},pass,pass,pass,VALID,,{req0@15=1(t1)},{},weak,2,yes,lasso@17 (last row repeats loop-start state; dropped)
+asymmetric_arbiter_19,autohyper,{req0@9=0(t1)},pass,pass,pass,VALID,,{req0@9=0(t1)},{},weak,2,yes,lasso@17 (last row repeats loop-start state; dropped)
+asymmetric_arbiter_19,autohyper,{req1@14=1(t1)},pass,pass,pass,VALID,,{req1@14=1(t1)},{},weak,2,yes,lasso@17 (last row repeats loop-start state; dropped)
+asymmetric_arbiter_19,autohyper,{req0@14=1(t1)},pass,pass,pass,VALID,,{req0@14=1(t1)},{},weak,2,yes,lasso@17 (last row repeats loop-start state; dropped)
+asymmetric_arbiter_19,autohyper,{req1@23=1(t1)},pass,pass,pass,VALID,,{req1@23=1(t1)},{},weak,2,yes,lasso@17 (last row repeats loop-start state; dropped)
+asymmetric_arbiter_19,autohyper,{req0@23=1(t1)},pass,pass,pass,VALID,,{req0@23=1(t1)},{},weak,2,yes,lasso@17 (last row repeats loop-start state; dropped)
+asymmetric_arbiter_19,autohyper,{req1@29=1(t1)},pass,pass,pass,VALID,,{req1@29=1(t1)},{},weak,2,yes,lasso@17 (last row repeats loop-start state; dropped)
+asymmetric_arbiter_19,autohyper,{req0@29=1(t1)},pass,pass,pass,VALID,,{req0@29=1(t1)},{},weak,2,yes,lasso@17 (last row repeats loop-start state; dropped)
+asymmetric_arbiter_19,autohyper,{req1@8=1(t1)},pass,pass,pass,VALID,,{req1@8=1(t1)},{},weak,2,yes,lasso@17 (last row repeats loop-start state; dropped)
+asymmetric_arbiter_19,autohyper,{req0@8=1(t1)},pass,pass,pass,VALID,,{req0@8=1(t1)},{},weak,2,yes,lasso@17 (last row repeats loop-start state; dropped)
+asymmetric_arbiter_19,autohyper,{req1@0=1(t1)},pass,pass,pass,VALID,,{req1@0=1(t1)},{},weak,2,yes,lasso@17 (last row repeats loop-start state; dropped)
+asymmetric_arbiter_19,autohyper,{req0@0=1(t1)},pass,pass,pass,VALID,,{req0@0=1(t1)},{},weak,2,yes,lasso@17 (last row repeats loop-start state; dropped)
+asymmetric_arbiter_19,autohyper,{req1@4=0(t1)},pass,pass,pass,VALID,,{req1@4=0(t1)},{},weak,2,yes,lasso@17 (last row repeats loop-start state; dropped)
+asymmetric_arbiter_19,autohyper,{req0@4=1(t1)},pass,pass,pass,VALID,,{req0@4=1(t1)},{},weak,2,yes,lasso@17 (last row repeats loop-start state; dropped)
+asymmetric_arbiter_19,autohyper,{req1@20=0(t1)},pass,pass,pass,VALID,,{req1@20=0(t1)},{},weak,2,yes,lasso@17 (last row repeats loop-start state; dropped)
+asymmetric_arbiter_19,autohyper,{req0@20=0(t1)},pass,pass,pass,VALID,,{req0@20=0(t1)},{},weak,2,yes,lasso@17 (last row repeats loop-start state; dropped)
+asymmetric_arbiter_19,autohyper,{req1@6=1(t1)},pass,pass,pass,VALID,,{req1@6=1(t1)},{},weak,2,yes,lasso@17 (last row repeats loop-start state; dropped)
+asymmetric_arbiter_19,autohyper,{req0@6=0(t1)},pass,pass,pass,VALID,,{req0@6=0(t1)},{},weak,2,yes,lasso@17 (last row repeats loop-start state; dropped)
+asymmetric_arbiter_19,autohyper,{req1@25=0(t1)},pass,pass,pass,VALID,,{req1@25=0(t1)},{},weak,2,yes,lasso@17 (last row repeats loop-start state; dropped)
+asymmetric_arbiter_19,autohyper,{req0@25=1(t1)},pass,pass,pass,VALID,,{req0@25=1(t1)},{},weak,2,yes,lasso@17 (last row repeats loop-start state; dropped)
+asymmetric_arbiter_19,autohyper,{req1@19=0(t1)},pass,pass,pass,VALID,,{req1@19=0(t1)},{},weak,2,yes,lasso@17 (last row repeats loop-start state; dropped)
+asymmetric_arbiter_19,autohyper,{req0@19=1(t1)},pass,pass,pass,VALID,,{req0@19=1(t1)},{},weak,2,yes,lasso@17 (last row repeats loop-start state; dropped)
+asymmetric_arbiter_19,autohyper,{req1@22=0(t1)},pass,pass,pass,VALID,,{req1@22=0(t1)},{},weak,2,yes,lasso@17 (last row repeats loop-start state; dropped)
+asymmetric_arbiter_19,autohyper,{req0@22=0(t1)},pass,pass,pass,VALID,,{req0@22=0(t1)},{},weak,2,yes,lasso@17 (last row repeats loop-start state; dropped)
+asymmetric_arbiter_19,autohyper,{req1@27=1(t1)},pass,pass,pass,VALID,,{req1@27=1(t1)},{},weak,2,yes,lasso@17 (last row repeats loop-start state; dropped)
+asymmetric_arbiter_19,autohyper,{req0@27=0(t1)},pass,pass,pass,VALID,,{req0@27=0(t1)},{},weak,2,yes,lasso@17 (last row repeats loop-start state; dropped)
+asymmetric_arbiter_19,autohyper,{req1@13=0(t1)},pass,pass,pass,VALID,,{req1@13=0(t1)},{},weak,2,yes,lasso@17 (last row repeats loop-start state; dropped)
+asymmetric_arbiter_19,autohyper,{req0@13=1(t1)},pass,pass,pass,VALID,,{req0@13=1(t1)},{},weak,2,yes,lasso@17 (last row repeats loop-start state; dropped)
+asymmetric_arbiter_19,autohyper,{req1@21=1(t1)},pass,pass,pass,VALID,,{req1@21=1(t1)},{},weak,2,yes,lasso@17 (last row repeats loop-start state; dropped)
+asymmetric_arbiter_19,autohyper,{req0@21=0(t1)},pass,pass,pass,VALID,,{req0@21=0(t1)},{},weak,2,yes,lasso@17 (last row repeats loop-start state; dropped)
+asymmetric_arbiter_19,autohyper,{req1@5=0(t1)},pass,pass,pass,VALID,,{req1@5=0(t1)},{},weak,2,yes,lasso@17 (last row repeats loop-start state; dropped)
+asymmetric_arbiter_19,autohyper,{req0@5=0(t1)},pass,pass,pass,VALID,,{req0@5=0(t1)},{},weak,2,yes,lasso@17 (last row repeats loop-start state; dropped)
+asymmetric_arbiter_19,autohyper,{req1@12=1(t1)},pass,pass,pass,VALID,,{req1@12=1(t1)},{},weak,2,yes,lasso@17 (last row repeats loop-start state; dropped)
+asymmetric_arbiter_19,autohyper,{req0@12=0(t1)},pass,pass,pass,VALID,,{req0@12=0(t1)},{},weak,2,yes,lasso@17 (last row repeats loop-start state; dropped)
+asymmetric_arbiter_19,autohyper,{req1@2=0(t1)},pass,pass,pass,VALID,,{req1@2=0(t1)},{},weak,2,yes,lasso@17 (last row repeats loop-start state; dropped)
+asymmetric_arbiter_19,autohyper,{req0@2=0(t1)},pass,pass,pass,VALID,,{req0@2=0(t1)},{},weak,2,yes,lasso@17 (last row repeats loop-start state; dropped)
+asymmetric_arbiter_19,autohyper,{req1@7=0(t1)},pass,pass,pass,VALID,,{req1@7=0(t1)},{},weak,2,yes,lasso@17 (last row repeats loop-start state; dropped)
+asymmetric_arbiter_19,autohyper,{req0@7=0(t1)},pass,pass,pass,VALID,,{req0@7=0(t1)},{},weak,2,yes,lasso@17 (last row repeats loop-start state; dropped)
+asymmetric_arbiter_19,autohyper,{req1@11=0(t1)},pass,pass,pass,VALID,,{req1@11=0(t1)},{},weak,2,yes,lasso@17 (last row repeats loop-start state; dropped)
+asymmetric_arbiter_19,autohyper,{req0@11=1(t1)},pass,pass,pass,VALID,,{req0@11=1(t1)},{},weak,2,yes,lasso@17 (last row repeats loop-start state; dropped)
+asymmetric_arbiter_19,autohyper,{req1@17=0(t1)},pass,pass,pass,VALID,,{req1@17=0(t1)},{},weak,2,yes,lasso@17 (last row repeats loop-start state; dropped)
+asymmetric_arbiter_19,autohyper,{req0@17=0(t1)},pass,pass,pass,VALID,,{req0@17=0(t1)},{},weak,2,yes,lasso@17 (last row repeats loop-start state; dropped)
+asymmetric_arbiter_19,autohyper,{req1@3=0(t1)},pass,pass,pass,VALID,,{req1@3=0(t1)},{},weak,2,yes,lasso@17 (last row repeats loop-start state; dropped)
+asymmetric_arbiter_19,autohyper,{req0@3=0(t1)},pass,pass,pass,VALID,,{req0@3=0(t1)},{},weak,2,yes,lasso@17 (last row repeats loop-start state; dropped)
+asymmetric_arbiter_19,autohyper,{req1@10=0(t1)},pass,pass,pass,VALID,,{req1@10=0(t1)},{},weak,2,yes,lasso@17 (last row repeats loop-start state; dropped)
+asymmetric_arbiter_19,autohyper,{req0@10=1(t1)},pass,pass,pass,VALID,,{req0@10=1(t1)},{},weak,2,yes,lasso@17 (last row repeats loop-start state; dropped)
+asymmetric_arbiter_19,autohyper,{req1@18=0(t1)},pass,pass,pass,VALID,,{req1@18=0(t1)},{},weak,2,yes,lasso@17 (last row repeats loop-start state; dropped)
+asymmetric_arbiter_19,autohyper,{req0@18=0(t1)},pass,pass,pass,VALID,,{req0@18=0(t1)},{},weak,2,yes,lasso@17 (last row repeats loop-start state; dropped)
+asymmetric_arbiter_19,autohyper,{req1@28=0(t1)},pass,pass,pass,VALID,,{req1@28=0(t1)},{},weak,2,yes,lasso@17 (last row repeats loop-start state; dropped)
+asymmetric_arbiter_19,autohyper,{req0@28=1(t1)},pass,pass,pass,VALID,,{req0@28=1(t1)},{},weak,2,yes,lasso@17 (last row repeats loop-start state; dropped)
+asymmetric_arbiter_19,autohyper,{req1@26=0(t1)},pass,pass,pass,VALID,,{req1@26=0(t1)},{},weak,2,yes,lasso@17 (last row repeats loop-start state; dropped)
+asymmetric_arbiter_19,autohyper,{req0@26=1(t1)},pass,pass,pass,VALID,,{req0@26=1(t1)},{},weak,2,yes,lasso@17 (last row repeats loop-start state; dropped)
+asymmetric_arbiter_19,hyperqb,{req0@3=0(t0)},pass,pass,pass,VALID,,{req0@3=0(t0)},{},weak,2,yes,"finite, 9 rows"
+asymmetric_arbiter_19,hyperqb,{req0@1=1(t0)},pass,pass,pass,VALID,,{req0@1=1(t0)},{},weak,2,yes,"finite, 9 rows"
+asymmetric_arbiter_19,hyperqb,{req1@2=1(t0)},pass,pass,pass,VALID,,{req1@2=1(t0)},{},weak,2,yes,"finite, 9 rows"
+asymmetric_arbiter_19,hyperqb,{req1@0=1(t0)},pass,pass,pass,VALID,,{req1@0=1(t0)},{},weak,2,yes,"finite, 9 rows"
+asymmetric_arbiter_19,hyperqb,{req0@0=1(t0)},pass,pass,pass,VALID,,{req0@0=1(t0)},{},weak,2,yes,"finite, 9 rows"
+asymmetric_arbiter_19,hyperqb,{req1@7=1(t0)},pass,pass,pass,VALID,,{req1@7=1(t0)},{},weak,2,yes,"finite, 9 rows"
+asymmetric_arbiter_19,hyperqb,{req0@7=0(t0)},pass,pass,pass,VALID,,{req0@7=0(t0)},{},weak,2,yes,"finite, 9 rows"
+asymmetric_arbiter_19,hyperqb,{req1@6=0(t0)},pass,pass,pass,VALID,,{req1@6=0(t0)},{},weak,2,yes,"finite, 9 rows"
+asymmetric_arbiter_19,hyperqb,{req0@6=1(t0)},pass,pass,pass,VALID,,{req0@6=1(t0)},{},weak,2,yes,"finite, 9 rows"
+asymmetric_arbiter_19,hyperqb,{req1@4=0(t0)},pass,pass,pass,VALID,,{req1@4=0(t0)},{},weak,2,yes,"finite, 9 rows"
+asymmetric_arbiter_19,hyperqb,{req0@4=1(t0)},pass,pass,pass,VALID,,{req0@4=1(t0)},{},weak,2,yes,"finite, 9 rows"
+asymmetric_arbiter_19,hyperqb,{req1@5=1(t0)},pass,pass,pass,VALID,,{req1@5=1(t0)},{},weak,2,yes,"finite, 9 rows"
+asymmetric_arbiter_19,hyperqb,{req0@5=0(t0)},pass,pass,pass,VALID,,{req0@5=0(t0)},{},weak,2,yes,"finite, 9 rows"
+asymmetric_arbiter_19,hyperqb,{req0@5=1(t1)},pass,pass,pass,VALID,,{req0@5=1(t1)},{},weak,2,yes,"finite, 9 rows"
+asymmetric_arbiter_19,hyperqb,{req0@3=1(t1)},pass,pass,pass,VALID,,{req0@3=1(t1)},{},weak,2,yes,"finite, 9 rows"
+asymmetric_arbiter_19,hyperqb,{req1@6=1(t1)},pass,pass,pass,VALID,,{req1@6=1(t1)},{},weak,2,yes,"finite, 9 rows"
+asymmetric_arbiter_19,hyperqb,{req0@7=1(t1)},pass,pass,pass,VALID,,{req0@7=1(t1)},{},weak,2,yes,"finite, 9 rows"
+asymmetric_arbiter_19,hyperqb,{req1@4=1(t1)},pass,pass,pass,VALID,,{req1@4=1(t1)},{},weak,2,yes,"finite, 9 rows"
+asymmetric_arbiter_19,hyperqb,{req0@1=0(t1)},pass,pass,pass,VALID,,{req0@1=0(t1)},{},weak,2,yes,"finite, 9 rows"
+asymmetric_arbiter_19,hyperqb,{req1@0=1(t1)},pass,pass,pass,VALID,,{req1@0=1(t1)},{},weak,2,yes,"finite, 9 rows"
+asymmetric_arbiter_19,hyperqb,{req0@0=1(t1)},pass,pass,pass,VALID,,{req0@0=1(t1)},{},weak,2,yes,"finite, 9 rows"
+asymmetric_arbiter_19,hyperqb,{req1@2=1(t1)},pass,pass,pass,VALID,,{req1@2=1(t1)},{},weak,2,yes,"finite, 9 rows"
+asymmetric_arbiter_19,hyperqb,{req0@2=1(t1)},pass,pass,pass,VALID,,{req0@2=1(t1)},{},weak,2,yes,"finite, 9 rows"
+drone_example_1,mchyper,{bound@5=1(t0)},pass,pass,pass,VALID,,{bound@5=1(t0)},{},weak,2,yes,lasso@5 (last row repeats loop-start state; dropped)
+drone_example_1,mchyper,{bound@2=1(t0)},pass,pass,pass,VALID,,{bound@2=1(t0)},{},weak,2,yes,lasso@5 (last row repeats loop-start state; dropped)
+drone_example_1,mchyper,{bound@1=0(t0)},pass,pass,pass,VALID,,{bound@1=0(t0)},{},weak,2,yes,lasso@5 (last row repeats loop-start state; dropped)
+drone_example_1,mchyper,{bound@4=0(t0)},pass,pass,pass,VALID,,{bound@4=0(t0)},{},weak,2,yes,lasso@5 (last row repeats loop-start state; dropped)
+drone_example_1,mchyper,{bound@3=0(t0)},pass,pass,pass,VALID,,{bound@3=0(t0)},{},weak,2,yes,lasso@5 (last row repeats loop-start state; dropped)
+drone_example_1,mchyper,{bound@5=1(t1)},pass,pass,pass,VALID,,{bound@5=1(t1)},{},weak,2,yes,lasso@5 (last row repeats loop-start state; dropped)
+drone_example_1,mchyper,{bound@2=1(t1)},pass,pass,pass,VALID,,{bound@2=1(t1)},{},weak,2,yes,lasso@5 (last row repeats loop-start state; dropped)
+drone_example_1,mchyper,{bound@4=0(t1)},pass,pass,pass,VALID,,{bound@4=0(t1)},{},weak,2,yes,lasso@5 (last row repeats loop-start state; dropped)
+drone_example_1,mchyper,{bound@1=0(t1)},pass,pass,pass,VALID,,{bound@1=0(t1)},{},weak,2,yes,lasso@5 (last row repeats loop-start state; dropped)
+drone_example_1,mchyper,{bound@3=0(t1)},pass,pass,pass,VALID,,{bound@3=0(t1)},{},weak,2,yes,lasso@5 (last row repeats loop-start state; dropped)
+drone_example_1,hyperqb,{bound@6=1(t0)},pass,pass,pass,VALID,,{bound@6=1(t0)},{},weak,2,yes,"finite, 9 rows"
+drone_example_1,hyperqb,{bound@7=1(t0)},pass,pass,pass,VALID,,{bound@7=1(t0)},{},weak,2,yes,"finite, 9 rows"
+drone_example_1,hyperqb,{bound@3=1(t0)},pass,pass,pass,VALID,,{bound@3=1(t0)},{},weak,2,yes,"finite, 9 rows"
+drone_example_1,hyperqb,{bound@5=1(t0)},pass,pass,pass,VALID,,{bound@5=1(t0)},{},weak,2,yes,"finite, 9 rows"
+drone_example_1,hyperqb,{bound@1=0(t0)},pass,pass,pass,VALID,,{bound@1=0(t0)},{},weak,2,yes,"finite, 9 rows"
+drone_example_1,hyperqb,{bound@4=0(t0)},pass,pass,pass,VALID,,{bound@4=0(t0)},{},weak,2,yes,"finite, 9 rows"
+drone_example_1,hyperqb,{bound@2=0(t0)},pass,pass,pass,VALID,,{bound@2=0(t0)},{},weak,2,yes,"finite, 9 rows"
+drone_example_1,hyperqb,{bound@6=1(t1)},pass,pass,pass,VALID,,{bound@6=1(t1)},{},weak,2,yes,"finite, 9 rows"
+drone_example_1,hyperqb,{bound@7=1(t1)},pass,pass,pass,VALID,,{bound@7=1(t1)},{},weak,2,yes,"finite, 9 rows"
+drone_example_1,hyperqb,{bound@3=1(t1)},pass,pass,pass,VALID,,{bound@3=1(t1)},{},weak,2,yes,"finite, 9 rows"
+drone_example_1,hyperqb,{bound@5=1(t1)},pass,pass,pass,VALID,,{bound@5=1(t1)},{},weak,2,yes,"finite, 9 rows"
+drone_example_1,hyperqb,{bound@1=0(t1)},pass,pass,pass,VALID,,{bound@1=0(t1)},{},weak,2,yes,"finite, 9 rows"
+drone_example_1,hyperqb,{bound@4=0(t1)},pass,pass,pass,VALID,,{bound@4=0(t1)},{},weak,2,yes,"finite, 9 rows"
+drone_example_1,hyperqb,{bound@2=0(t1)},pass,pass,pass,VALID,,{bound@2=0(t1)},{},weak,2,yes,"finite, 9 rows"
+drone_example_1,hyperqb,"{up@4=1(t0), up@2=1(t0)}",pass,pass,pass,VALID,,"{up@4=1(t0), up@2=1(t0)}",{},weak,2,yes,"finite, 9 rows"
+drone_example_1,hyperqb,"{up@4=1(t0), up@2=0(t1)}",pass,pass,pass,VALID,,"{up@4=1(t0), up@2=0(t1)}",{},weak,2,yes,"finite, 9 rows"
+drone_example_1,hyperqb,"{up@2=1(t0), up@4=0(t1)}",pass,pass,pass,VALID,,"{up@2=1(t0), up@4=0(t1)}",{},weak,2,yes,"finite, 9 rows"
+drone_example_1,hyperqb,"{up@4=0(t1), up@2=0(t1)}",pass,pass,pass,VALID,,"{up@4=0(t1), up@2=0(t1)}",{},weak,2,yes,"finite, 9 rows"
+running_example,mchyper,{hi@0=0(t0)},pass,pass,pass,VALID,,{hi@0=0(t0)},{},weak,2,yes,"finite, 2 rows"
+running_example,mchyper,{hi@0=1(t1)},pass,pass,pass,VALID,,{hi@0=1(t1)},{},weak,2,yes,"finite, 2 rows"
+running_example,autohyper,{hi@1=0(t0)},pass,pass,pass,VALID,,{hi@1=0(t0)},{},weak,2,yes,lasso@6 (last row repeats loop-start state; dropped)
+running_example,autohyper,{hi@1=1(t1)},pass,pass,pass,VALID,,{hi@1=1(t1)},{},weak,2,yes,lasso@6 (last row repeats loop-start state; dropped)
+running_example,autohyper,"{hi@0=0(t0), hi@0=0(t1)}",pass,pass,pass,VALID,,"{hi@0=0(t0), hi@0=0(t1)}",{},weak,2,yes,lasso@6 (last row repeats loop-start state; dropped)
+running_example,hyperqb,{hi@1=0(t0)},pass,pass,pass,VALID,,{hi@1=0(t0)},{},weak,2,yes,"finite, 9 rows"
+running_example,hyperqb,{hi@1=1(t1)},pass,pass,pass,VALID,,{hi@1=1(t1)},{},weak,2,yes,"finite, 9 rows"
+running_example,hyperqb,"{hi@0=0(t0), hi@0=0(t1)}",pass,pass,pass,VALID,,"{hi@0=0(t0), hi@0=0(t1)}",{},weak,2,yes,"finite, 9 rows"
+security_in_and_out,mchyper,"{hi@0=0(t0), hi@1=0(t0)}",pass,pass,pass,VALID,,"{hi@0=0(t0), hi@1=0(t0)}",{},weak,2,yes,lasso@3 (last row repeats loop-start state; dropped)
+security_in_and_out,mchyper,"{hi@1=0(t0), hi@0=1(t1)}",pass,pass,pass,VALID,,"{hi@1=0(t0), hi@0=1(t1)}",{},weak,2,yes,lasso@3 (last row repeats loop-start state; dropped)
+security_in_and_out,mchyper,"{hi@3=0(t0), hi@1=1(t1)}",pass,pass,pass,VALID,,"{hi@3=0(t0), hi@1=1(t1)}",{},weak,2,yes,lasso@3 (last row repeats loop-start state; dropped)
+security_in_and_out,mchyper,"{hi@3=0(t0), hi@2=1(t0), hi@0=1(t1), hi@2=1(t1)}",pass,pass,fail,INVALID,"MIN: proper subset {hi@3=0(t0), hi@0=1(t1)} already satisfies SAT and CF (C'={hi@3=0(t0), hi@0=1(t1)}, W={ho@2=1(t1)})","{hi@3=0(t0), hi@2=1(t0), hi@0=1(t1), hi@2=1(t1)}",{},weak,2,yes,lasso@3 (last row repeats loop-start state; dropped)
+simple_buffer,mchyper,{secret@0=1(t0)},pass,pass,pass,VALID,,{secret@0=1(t0)},{},weak,2,yes,"finite, 2 rows"
+simple_buffer,mchyper,{secret@0=0(t1)},pass,pass,pass,VALID,,{secret@0=0(t1)},{},weak,2,yes,"finite, 2 rows"
+triple_cause,mchyper,{in2@0=1(t0)},pass,pass,pass,VALID,,{in2@0=1(t0)},{},weak,2,yes,"finite, 2 rows"
+triple_cause,mchyper,{in1@0=1(t0)},pass,pass,pass,VALID,,{in1@0=1(t0)},{},weak,2,yes,"finite, 2 rows"
+triple_cause,mchyper,{in0@0=1(t0)},pass,pass,pass,VALID,,{in0@0=1(t0)},{},weak,2,yes,"finite, 2 rows"
+triple_cause,mchyper,{in2@0=1(t1)},pass,pass,pass,VALID,,{in2@0=1(t1)},{},weak,2,yes,"finite, 2 rows"
+triple_cause,mchyper,{in1@0=1(t1)},pass,pass,pass,VALID,,{in1@0=1(t1)},{},weak,2,yes,"finite, 2 rows"
+triple_cause,mchyper,{in0@0=1(t1)},pass,pass,pass,VALID,,{in0@0=1(t1)},{},weak,2,yes,"finite, 2 rows"
+triple_cause,mchyper,{in2@0=1(t2)},pass,pass,pass,VALID,,{in2@0=1(t2)},{},weak,2,yes,"finite, 2 rows"
+triple_cause,mchyper,{in1@0=1(t2)},pass,pass,pass,VALID,,{in1@0=1(t2)},{},weak,2,yes,"finite, 2 rows"
+triple_cause,mchyper,{in0@0=1(t2)},pass,pass,pass,VALID,,{in0@0=1(t2)},{},weak,2,yes,"finite, 2 rows"
+triple_forall,mchyper,{x@0=1(t0)},pass,pass,pass,VALID,,{x@0=1(t0)},{},weak,2,yes,"finite, 2 rows"

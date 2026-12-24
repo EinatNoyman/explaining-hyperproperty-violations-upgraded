@@ -1,2 +1,0 @@
-Forall A . Forall B .
-(F(halt[A])) = (F(halt[B]))

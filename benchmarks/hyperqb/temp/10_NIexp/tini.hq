@@ -1,3 +1,0 @@
-Forall A . Exists B .
-F(halt[A]) ->
-G(~halt[B] | ((halt[B])->((~(high[A]=high[B])) & (x[A]=x[B]))))

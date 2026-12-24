@@ -163,19 +163,22 @@ class Translator:
         # handle atomic propositions: transform 'AP "<name>" <trace_id>' to '<name>_<trace_id>'
         _atom = atom or Translator.default_atom
         formula = re.sub(r"AP\s+?\"([^:@=]+?)\"\s+?([0-9]+?)", lambda match: _atom(match.group(1), match.group(2)), formula) 
-        # replace boolean and temporal operators with corresponding spot operators
+        # replace boolean and temporal operators with corresponding spot operators.
+        # ORDER MATTERS: a keyword that contains another must be replaced first.
+        # "WUntil" used to come after "Until", which turned it into "WU" and
+        # made spot reject every formula with a weak until.
         formula = formula.replace("Neg", "!")
         formula = formula.replace("And", "&")
         formula = formula.replace("Or", "|")
         formula = formula.replace("Implies", "i")
-        formula = formula.replace("Eq", "e")
         formula = formula.replace("Neq", "! e")
+        formula = formula.replace("Eq", "e")
         # formula = formula.replace("X", "X")
+        formula = formula.replace("WUntil", "W")
         formula = formula.replace("Until", "U")
         # formula = formula.replace("G", "G")
         # formula = formula.replace("F", "F")
         formula = formula.replace("Release", "R")
-        formula = formula.replace("WUntil", "W")
         formula = formula.replace("(", " ")
         formula = formula.replace(")", " ")
         return (negate, formula, num_traces)

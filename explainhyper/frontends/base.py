@@ -105,12 +105,15 @@ def opt(args, option):
 def finite_semantics(args):
     """End-of-trace semantics for a counterexample with no detected loop.
 
-    Defaults to FINITE_STRONG, which reproduces the historical behaviour
-    exactly. Pass `-finiteSemantics weak` to treat the horizon as
-    "nothing further observed" instead.
+    ``weak`` (and the CLI default ``auto``) reads the horizon as "nothing
+    further observed". ``strong`` reproduces the historical behaviour, under
+    which ``G`` is false at the horizon; it is also what a caller that sets no
+    ``finiteSemantics`` attribute at all gets, so existing programmatic use is
+    unchanged.
     """
     choice = getattr(args, "finiteSemantics", "strong")
-    return tr.TraceSemantics.FINITE_WEAK if choice == "weak" else tr.TraceSemantics.FINITE_STRONG
+    weak = choice in ("weak", "auto")
+    return tr.TraceSemantics.FINITE_WEAK if weak else tr.TraceSemantics.FINITE_STRONG
 
 
 def build_trace(traces, lasso_start, args):
@@ -154,7 +157,7 @@ class FrontEnd(object):
     summary = ""
     options = ()
     #: names of *common* args (declared by parser.py, not by a front end) that
-    #: this front end cannot work without, e.g. "aag" for the executable model
+    #: this front end cannot work without, e.g. "smv" for the executable model
     requires = ()
 
     def validate(self, args):
@@ -233,7 +236,7 @@ def summaries():
 def all_options():
     """[(owner_name, Option), ...] so the CLI can declare every flag.
 
-    A flag shared by several front ends (``-aag``) is reported once, under the
+    A flag shared by several front ends (``-smv``) is reported once, under the
     first front end that claimed it.
     """
     seen = set()

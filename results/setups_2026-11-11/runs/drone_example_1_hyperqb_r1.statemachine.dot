@@ -1,0 +1,15 @@
+digraph moore {
+    "'state0' = 0; 'state1' = 0;" [label="initial\n"]
+    "'state0' = 0; 'state1' = 1;" [label="emergency"]
+    "'state0' = 1; 'state1' = 0;" [label=""]
+    "'state0' = 1; 'state1' = 1;" [label="increase"]
+    "'state0' = 0; 'state1' = 0;" -> "'state0' = 1; 'state1' = 0;" [label="up ∨ ¬up"]
+    "'state0' = 0; 'state1' = 1;" -> "'state0' = 0; 'state1' = 1;" [label="bound"]
+    "'state0' = 0; 'state1' = 1;" -> "'state0' = 1; 'state1' = 0;" [label="¬bound ∧ ¬up"]
+    "'state0' = 0; 'state1' = 1;" -> "'state0' = 1; 'state1' = 1;" [label="¬bound ∧ up"]
+    "'state0' = 1; 'state1' = 0;" -> "'state0' = 0; 'state1' = 1;" [label="bound"]
+    "'state0' = 1; 'state1' = 0;" -> "'state0' = 1; 'state1' = 0;" [label="¬bound ∧ ¬up"]
+    "'state0' = 1; 'state1' = 0;" -> "'state0' = 1; 'state1' = 1;" [label="¬bound ∧ up"]
+    "'state0' = 1; 'state1' = 1;" -> "'state0' = 1; 'state1' = 0;" [label="bound ∨ ¬up"]
+    "'state0' = 1; 'state1' = 1;" -> "'state0' = 1; 'state1' = 1;" [label="¬bound ∧ up"]
+}

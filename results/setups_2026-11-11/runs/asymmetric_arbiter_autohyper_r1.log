@@ -1,0 +1,2015 @@
+Size of the counter example (|Gamma|) is: 1404
+The size of the formula (|phi|) is 35
+C tilde:
+for trace 0: [('req_0', 1, 0, 0), ('req_1', 153, 0, 0), ('req_1', 122, 0, 0), ('req_0', 148, 0, 0), ('req_1', 43, 0, 0), ('req_1', 142, 0, 0), ('req_1', 145, 0, 0), ('req_1', 140, 0, 0), ('req_1', 89, 0, 0), ('req_1', 66, 0, 0), ('req_0', 92, 0, 0), ('req_1', 84, 0, 0), ('req_1', 86, 0, 0), ('req_1', 97, 0, 0), ('req_1', 35, 0, 0), ('req_0', 151, 0, 0), ('req_0', 99, 0, 0), ('req_0', 95, 0, 0), ('req_1', 41, 0, 0), ('req_1', 0, 1, 0), ('req_0', 0, 1, 0), ('tb_secret', 150, 1, 0), ('req_1', 150, 1, 0), ('req_0', 150, 1, 0), ('tb_secret', 98, 1, 0), ('req_1', 98, 1, 0), ('req_0', 98, 1, 0), ('tb_secret', 154, 1, 0), ('req_1', 154, 1, 0), ('req_0', 154, 1, 0), ('tb_secret', 94, 1, 0), ('req_1', 94, 1, 0), ('req_0', 94, 1, 0), ('tb_secret', 91, 1, 0), ('req_1', 91, 1, 0), ('req_0', 91, 1, 0), ('tb_secret', 147, 1, 0), ('req_1', 147, 1, 0), ('req_0', 147, 1, 0), ('req_1', 37, 0, 0), ('req_0', 37, 1, 0), ('req_1', 117, 0, 0), ('req_0', 117, 1, 0), ('tb_secret', 144, 0, 0), ('req_1', 144, 1, 0), ('req_0', 144, 1, 0), ('req_1', 103, 0, 0), ('req_0', 103, 0, 0), ('req_1', 126, 1, 0), ('req_0', 126, 0, 0), ('req_1', 130, 0, 0), ('req_0', 130, 1, 0), ('req_1', 81, 0, 0), ('req_0', 81, 1, 0), ('req_1', 55, 1, 0), ('req_0', 55, 0, 0), ('req_1', 26, 0, 0), ('req_0', 26, 1, 0), ('req_1', 136, 0, 0), ('req_0', 136, 1, 0), ('req_1', 73, 1, 0), ('req_0', 73, 0, 0), ('req_1', 27, 1, 0), ('req_0', 27, 0, 0), ('tb_secret', 121, 0, 0), ('req_1', 121, 1, 0), ('req_0', 121, 1, 0), ('req_1', 125, 1, 0), ('req_0', 125, 0, 0), ('req_1', 71, 1, 0), ('req_0', 71, 0, 0), ('req_1', 105, 1, 0), ('req_0', 105, 0, 0), ('req_1', 80, 0, 0), ('req_0', 80, 1, 0), ('req_1', 101, 0, 0), ('req_0', 101, 0, 0), ('tb_secret', 34, 0, 0), ('req_1', 34, 1, 0), ('req_0', 34, 1, 0), ('req_1', 72, 0, 0), ('req_0', 72, 1, 0), ('req_1', 14, 1, 0), ('req_0', 14, 0, 0), ('tb_secret', 40, 0, 0), ('req_1', 40, 1, 0), ('req_0', 40, 1, 0), ('req_1', 31, 1, 0), ('req_0', 31, 0, 0), ('req_1', 132, 0, 0), ('req_0', 132, 1, 0), ('req_1', 23, 0, 0), ('req_0', 23, 0, 0), ('req_1', 127, 1, 0), ('req_0', 127, 0, 0), ('req_1', 51, 1, 0), ('req_0', 51, 0, 0), ('req_1', 149, 0, 0), ('req_0', 149, 0, 0), ('req_1', 18, 0, 0), ('req_0', 18, 1, 0), ('req_1', 74, 0, 0), ('req_0', 74, 1, 0), ('req_1', 59, 0, 0), ('req_0', 59, 1, 0), ('req_1', 49, 1, 0), ('req_0', 49, 0, 0), ('tb_secret', 42, 0, 0), ('req_1', 42, 1, 0), ('req_0', 42, 1, 0), ('req_1', 46, 0, 0), ('req_0', 46, 0, 0), ('req_1', 53, 1, 0), ('req_0', 53, 0, 0), ('req_1', 118, 0, 0), ('req_0', 118, 0, 0), ('req_1', 36, 0, 0), ('req_0', 36, 1, 0), ('req_1', 7, 1, 0), ('req_0', 7, 0, 0), ('req_1', 102, 0, 0), ('req_0', 102, 0, 0), ('req_1', 137, 0, 0), ('req_0', 137, 1, 0), ('req_1', 123, 1, 0), ('req_0', 123, 0, 0), ('req_1', 115, 0, 0), ('req_0', 115, 1, 0), ('req_1', 54, 0, 0), ('req_0', 54, 0, 0), ('req_1', 78, 0, 0), ('req_0', 78, 1, 0), ('req_1', 56, 0, 0), ('req_0', 56, 0, 0), ('req_1', 6, 0, 0), ('req_0', 6, 0, 0), ('req_1', 12, 0, 0), ('req_0', 12, 0, 0), ('req_1', 32, 0, 0), ('req_0', 32, 1, 0), ('req_1', 19, 0, 0), ('req_0', 19, 0, 0), ('req_1', 11, 1, 0), ('req_0', 11, 0, 0), ('req_1', 111, 1, 0), ('req_0', 111, 0, 0), ('req_1', 9, 1, 0), ('req_0', 9, 0, 0), ('req_1', 75, 1, 0), ('req_0', 75, 0, 0), ('req_1', 29, 1, 0), ('req_0', 29, 0, 0), ('req_1', 30, 0, 0), ('req_0', 30, 1, 0), ('req_1', 124, 1, 0), ('req_0', 124, 0, 0), ('req_1', 113, 0, 0), ('req_0', 113, 1, 0), ('req_1', 13, 1, 0), ('req_0', 13, 0, 0), ('tb_secret', 83, 0, 0), ('req_1', 83, 1, 0), ('req_0', 83, 1, 0), ('req_1', 110, 0, 0), ('req_0', 110, 0, 0), ('req_1', 61, 0, 0), ('req_0', 61, 1, 0), ('req_1', 68, 1, 0), ('req_0', 68, 0, 0), ('req_1', 76, 0, 0), ('req_0', 76, 1, 0), ('tb_secret', 88, 0, 0), ('req_1', 88, 1, 0), ('req_0', 88, 1, 0), ('req_1', 25, 0, 0), ('req_0', 25, 0, 0), ('req_1', 120, 0, 0), ('req_0', 120, 0, 0), ('req_1', 45, 0, 0), ('req_0', 45, 0, 0), ('req_1', 109, 1, 0), ('req_0', 109, 0, 0), ('req_1', 39, 0, 0), ('req_0', 39, 1, 0), ('req_1', 108, 0, 0), ('req_0', 108, 0, 0), ('req_1', 107, 1, 0), ('req_0', 107, 0, 0), ('req_1', 28, 0, 0), ('req_0', 28, 1, 0), ('req_1', 93, 0, 0), ('req_0', 93, 0, 0), ('tb_secret', 139, 0, 0), ('req_1', 139, 1, 0), ('req_0', 139, 1, 0), ('req_1', 79, 0, 0), ('req_0', 79, 1, 0), ('req_1', 87, 0, 0), ('req_0', 87, 0, 0), ('req_1', 10, 0, 0), ('req_0', 10, 0, 0), ('req_1', 106, 0, 0), ('req_0', 106, 0, 0), ('req_1', 64, 0, 0), ('req_0', 64, 0, 0), ('req_1', 69, 1, 0), ('req_0', 69, 0, 0), ('req_1', 82, 0, 0), ('req_0', 82, 1, 0), ('req_1', 16, 1, 0), ('req_0', 16, 0, 0), ('req_1', 33, 1, 0), ('req_0', 33, 0, 0), ('req_1', 48, 0, 0), ('req_0', 48, 0, 0), ('req_1', 119, 0, 0), ('req_0', 119, 1, 0), ('req_1', 20, 0, 0), ('req_0', 20, 1, 0), ('req_1', 129, 1, 0), ('req_0', 129, 0, 0), ('req_1', 52, 0, 0), ('req_0', 52, 0, 0), ('req_1', 70, 1, 0), ('req_0', 70, 0, 0), ('req_1', 15, 1, 0), ('req_0', 15, 0, 0), ('tb_secret', 65, 0, 0), ('req_1', 65, 1, 0), ('req_0', 65, 1, 0), ('req_1', 77, 1, 0), ('req_0', 77, 0, 0), ('req_1', 4, 0, 0), ('req_0', 4, 0, 0), ('req_1', 47, 0, 0), ('req_0', 47, 0, 0), ('req_1', 112, 0, 0), ('req_0', 112, 0, 0), ('req_1', 90, 0, 0), ('req_0', 90, 0, 0), ('req_1', 22, 0, 0), ('req_0', 22, 1, 0), ('req_1', 2, 0, 0), ('req_0', 2, 0, 0), ('tb_secret', 85, 0, 0), ('req_1', 85, 1, 0), ('req_0', 85, 1, 0), ('tb_secret', 141, 0, 0), ('req_1', 141, 1, 0), ('req_0', 141, 1, 0), ('req_1', 3, 0, 0), ('req_0', 3, 0, 0), ('req_1', 38, 0, 0), ('req_0', 38, 1, 0), ('req_1', 67, 1, 0), ('req_0', 67, 0, 0), ('req_1', 134, 0, 0), ('req_0', 134, 1, 0), ('req_1', 114, 0, 0), ('req_0', 114, 0, 0), ('req_1', 5, 0, 0), ('req_0', 5, 0, 0), ('req_1', 100, 0, 0), ('req_0', 100, 0, 0), ('req_1', 116, 0, 0), ('req_0', 116, 0, 0), ('req_1', 57, 0, 0), ('req_0', 57, 1, 0), ('req_1', 104, 0, 0), ('req_0', 104, 0, 0), ('req_1', 138, 0, 0), ('req_0', 138, 1, 0), ('req_1', 62, 0, 0), ('req_0', 62, 0, 0), ('req_1', 50, 0, 0), ('req_0', 50, 0, 0), ('req_1', 58, 0, 0), ('req_0', 58, 0, 0), ('req_1', 143, 0, 0), ('req_0', 143, 0, 0), ('req_1', 60, 0, 0), ('req_0', 60, 0, 0), ('req_1', 24, 0, 0), ('req_0', 24, 1, 0), ('req_1', 44, 0, 0), ('req_0', 44, 0, 0), ('req_1', 135, 0, 0), ('req_0', 135, 1, 0), ('req_1', 63, 0, 0), ('req_0', 63, 1, 0), ('tb_secret', 96, 0, 0), ('req_1', 96, 1, 0), ('req_0', 96, 1, 0), ('req_1', 17, 1, 0), ('req_0', 17, 0, 0), ('req_1', 21, 0, 0), ('req_0', 21, 0, 0), ('req_1', 146, 0, 0), ('req_0', 146, 0, 0), ('req_1', 8, 0, 0), ('req_0', 8, 0, 0), ('req_1', 128, 0, 0), ('req_0', 128, 1, 0), ('tb_secret', 152, 0, 0), ('req_1', 152, 1, 0), ('req_0', 152, 1, 0), ('req_1', 131, 1, 0), ('req_0', 131, 0, 0), ('req_1', 133, 1, 0), ('req_0', 133, 0, 0)]
+for trace 1: [('req_0', 145, 0, 1), ('req_0', 1, 0, 1), ('req_1', 153, 0, 1), ('req_1', 122, 0, 1), ('req_0', 89, 0, 1), ('req_1', 140, 0, 1), ('req_1', 148, 0, 1), ('req_1', 66, 0, 1), ('req_1', 84, 0, 1), ('req_1', 99, 0, 1), ('req_0', 86, 0, 1), ('req_1', 97, 0, 1), ('req_1', 35, 0, 1), ('req_0', 142, 0, 1), ('req_0', 151, 0, 1), ('req_0', 43, 0, 1), ('req_0', 95, 0, 1), ('req_1', 41, 0, 1), ('req_1', 92, 0, 1), ('req_1', 0, 1, 1), ('req_0', 0, 1, 1), ('tb_secret', 141, 1, 1), ('req_1', 141, 1, 1), ('req_0', 141, 1, 1), ('tb_secret', 150, 1, 1), ('req_1', 150, 1, 1), ('req_0', 150, 1, 1), ('tb_secret', 88, 1, 1), ('req_1', 88, 1, 1), ('req_0', 88, 1, 1), ('tb_secret', 42, 1, 1), ('req_1', 42, 1, 1), ('req_0', 42, 1, 1), ('tb_secret', 85, 1, 1), ('req_1', 85, 1, 1), ('req_0', 85, 1, 1), ('tb_secret', 94, 1, 1), ('req_1', 94, 1, 1), ('req_0', 94, 1, 1), ('tb_secret', 144, 1, 1), ('req_1', 144, 1, 1), ('req_0', 144, 1, 1), ('req_1', 37, 0, 1), ('req_0', 37, 1, 1), ('req_1', 117, 0, 1), ('req_0', 117, 1, 1), ('req_1', 103, 0, 1), ('req_0', 103, 0, 1), ('req_1', 126, 1, 1), ('req_0', 126, 0, 1), ('req_1', 130, 0, 1), ('req_0', 130, 1, 1), ('req_1', 81, 0, 1), ('req_0', 81, 1, 1), ('req_1', 55, 1, 1), ('req_0', 55, 0, 1), ('req_1', 26, 0, 1), ('req_0', 26, 1, 1), ('req_1', 136, 0, 1), ('req_0', 136, 1, 1), ('req_1', 73, 1, 1), ('req_0', 73, 0, 1), ('req_1', 27, 1, 1), ('req_0', 27, 0, 1), ('tb_secret', 121, 0, 1), ('req_1', 121, 1, 1), ('req_0', 121, 1, 1), ('req_1', 125, 1, 1), ('req_0', 125, 0, 1), ('req_1', 71, 1, 1), ('req_0', 71, 0, 1), ('req_1', 105, 1, 1), ('req_0', 105, 0, 1), ('req_1', 80, 0, 1), ('req_0', 80, 1, 1), ('req_1', 101, 0, 1), ('req_0', 101, 0, 1), ('tb_secret', 34, 0, 1), ('req_1', 34, 1, 1), ('req_0', 34, 1, 1), ('req_1', 72, 0, 1), ('req_0', 72, 1, 1), ('req_1', 14, 1, 1), ('req_0', 14, 0, 1), ('tb_secret', 40, 0, 1), ('req_1', 40, 1, 1), ('req_0', 40, 1, 1), ('req_1', 31, 1, 1), ('req_0', 31, 0, 1), ('req_1', 132, 0, 1), ('req_0', 132, 1, 1), ('req_1', 23, 0, 1), ('req_0', 23, 0, 1), ('req_1', 127, 1, 1), ('req_0', 127, 0, 1), ('req_1', 51, 1, 1), ('req_0', 51, 0, 1), ('req_1', 149, 0, 1), ('req_0', 149, 0, 1), ('req_1', 18, 0, 1), ('req_0', 18, 1, 1), ('req_1', 74, 0, 1), ('req_0', 74, 1, 1), ('req_1', 59, 0, 1), ('req_0', 59, 1, 1), ('req_1', 49, 1, 1), ('req_0', 49, 0, 1), ('req_1', 46, 0, 1), ('req_0', 46, 0, 1), ('req_1', 53, 1, 1), ('req_0', 53, 0, 1), ('req_1', 118, 0, 1), ('req_0', 118, 0, 1), ('req_1', 36, 0, 1), ('req_0', 36, 1, 1), ('req_1', 7, 1, 1), ('req_0', 7, 0, 1), ('req_1', 102, 0, 1), ('req_0', 102, 0, 1), ('tb_secret', 98, 0, 1), ('req_1', 98, 1, 1), ('req_0', 98, 1, 1), ('req_1', 137, 0, 1), ('req_0', 137, 1, 1), ('req_1', 123, 1, 1), ('req_0', 123, 0, 1), ('req_1', 115, 0, 1), ('req_0', 115, 1, 1), ('req_1', 54, 0, 1), ('req_0', 54, 0, 1), ('req_1', 78, 0, 1), ('req_0', 78, 1, 1), ('req_1', 56, 0, 1), ('req_0', 56, 0, 1), ('tb_secret', 91, 0, 1), ('req_1', 91, 1, 1), ('req_0', 91, 1, 1), ('req_1', 6, 0, 1), ('req_0', 6, 0, 1), ('req_1', 12, 0, 1), ('req_0', 12, 0, 1), ('req_1', 32, 0, 1), ('req_0', 32, 1, 1), ('req_1', 19, 0, 1), ('req_0', 19, 0, 1), ('req_1', 11, 1, 1), ('req_0', 11, 0, 1), ('req_1', 111, 1, 1), ('req_0', 111, 0, 1), ('req_1', 9, 1, 1), ('req_0', 9, 0, 1), ('req_1', 75, 1, 1), ('req_0', 75, 0, 1), ('req_1', 29, 1, 1), ('req_0', 29, 0, 1), ('req_1', 30, 0, 1), ('req_0', 30, 1, 1), ('req_1', 124, 1, 1), ('req_0', 124, 0, 1), ('req_1', 113, 0, 1), ('req_0', 113, 1, 1), ('req_1', 13, 1, 1), ('req_0', 13, 0, 1), ('tb_secret', 83, 0, 1), ('req_1', 83, 1, 1), ('req_0', 83, 1, 1), ('req_1', 110, 0, 1), ('req_0', 110, 0, 1), ('req_1', 61, 0, 1), ('req_0', 61, 1, 1), ('req_1', 68, 1, 1), ('req_0', 68, 0, 1), ('req_1', 76, 0, 1), ('req_0', 76, 1, 1), ('req_1', 25, 0, 1), ('req_0', 25, 0, 1), ('req_1', 120, 0, 1), ('req_0', 120, 0, 1), ('req_1', 45, 0, 1), ('req_0', 45, 0, 1), ('req_1', 109, 1, 1), ('req_0', 109, 0, 1), ('tb_secret', 154, 0, 1), ('req_1', 154, 1, 1), ('req_0', 154, 1, 1), ('req_1', 39, 0, 1), ('req_0', 39, 1, 1), ('req_1', 108, 0, 1), ('req_0', 108, 0, 1), ('req_1', 107, 1, 1), ('req_0', 107, 0, 1), ('req_1', 28, 0, 1), ('req_0', 28, 1, 1), ('req_1', 93, 0, 1), ('req_0', 93, 0, 1), ('tb_secret', 139, 0, 1), ('req_1', 139, 1, 1), ('req_0', 139, 1, 1), ('req_1', 79, 0, 1), ('req_0', 79, 1, 1), ('req_1', 87, 0, 1), ('req_0', 87, 0, 1), ('req_1', 10, 0, 1), ('req_0', 10, 0, 1), ('tb_secret', 147, 0, 1), ('req_1', 147, 1, 1), ('req_0', 147, 1, 1), ('req_1', 106, 0, 1), ('req_0', 106, 0, 1), ('req_1', 64, 0, 1), ('req_0', 64, 0, 1), ('req_1', 69, 1, 1), ('req_0', 69, 0, 1), ('req_1', 82, 0, 1), ('req_0', 82, 1, 1), ('req_1', 16, 1, 1), ('req_0', 16, 0, 1), ('req_1', 33, 1, 1), ('req_0', 33, 0, 1), ('req_1', 48, 0, 1), ('req_0', 48, 0, 1), ('req_1', 119, 0, 1), ('req_0', 119, 1, 1), ('req_1', 20, 0, 1), ('req_0', 20, 1, 1), ('req_1', 129, 1, 1), ('req_0', 129, 0, 1), ('req_1', 52, 0, 1), ('req_0', 52, 0, 1), ('req_1', 70, 1, 1), ('req_0', 70, 0, 1), ('req_1', 15, 1, 1), ('req_0', 15, 0, 1), ('tb_secret', 65, 0, 1), ('req_1', 65, 1, 1), ('req_0', 65, 1, 1), ('req_1', 77, 1, 1), ('req_0', 77, 0, 1), ('req_1', 4, 0, 1), ('req_0', 4, 0, 1), ('req_1', 47, 0, 1), ('req_0', 47, 0, 1), ('req_1', 112, 0, 1), ('req_0', 112, 0, 1), ('req_1', 90, 0, 1), ('req_0', 90, 0, 1), ('req_1', 22, 0, 1), ('req_0', 22, 1, 1), ('req_1', 2, 0, 1), ('req_0', 2, 0, 1), ('req_1', 3, 0, 1), ('req_0', 3, 0, 1), ('req_1', 38, 0, 1), ('req_0', 38, 1, 1), ('req_1', 67, 1, 1), ('req_0', 67, 0, 1), ('req_1', 134, 0, 1), ('req_0', 134, 1, 1), ('req_1', 114, 0, 1), ('req_0', 114, 0, 1), ('req_1', 5, 0, 1), ('req_0', 5, 0, 1), ('req_1', 100, 0, 1), ('req_0', 100, 0, 1), ('req_1', 116, 0, 1), ('req_0', 116, 0, 1), ('req_1', 57, 0, 1), ('req_0', 57, 1, 1), ('req_1', 104, 0, 1), ('req_0', 104, 0, 1), ('req_1', 138, 0, 1), ('req_0', 138, 1, 1), ('req_1', 62, 0, 1), ('req_0', 62, 0, 1), ('req_1', 50, 0, 1), ('req_0', 50, 0, 1), ('req_1', 58, 0, 1), ('req_0', 58, 0, 1), ('req_1', 143, 0, 1), ('req_0', 143, 0, 1), ('req_1', 60, 0, 1), ('req_0', 60, 0, 1), ('req_1', 24, 0, 1), ('req_0', 24, 1, 1), ('req_1', 44, 0, 1), ('req_0', 44, 0, 1), ('req_1', 135, 0, 1), ('req_0', 135, 1, 1), ('req_1', 63, 0, 1), ('req_0', 63, 1, 1), ('tb_secret', 96, 0, 1), ('req_1', 96, 1, 1), ('req_0', 96, 1, 1), ('req_1', 17, 1, 1), ('req_0', 17, 0, 1), ('req_1', 21, 0, 1), ('req_0', 21, 0, 1), ('req_1', 146, 0, 1), ('req_0', 146, 0, 1), ('req_1', 8, 0, 1), ('req_0', 8, 0, 1), ('req_1', 128, 0, 1), ('req_0', 128, 1, 1), ('tb_secret', 152, 0, 1), ('req_1', 152, 1, 1), ('req_0', 152, 1, 1), ('req_1', 131, 1, 1), ('req_0', 131, 0, 1), ('req_1', 133, 1, 1), ('req_0', 133, 0, 1)]
+Cause syntax: (AP, Time step, Truth value, Trace belonging)
+Time to obtain the counterexample (time(Gamma)):
+1.307018518447876
+Time spent in the model checker itself (time(checker)):
+1.2432384490966797
+Time to compute this set of causes (time(C tilde)):
+1.9905037879943848
+Computing all minimal causes now...
+Traceback (most recent call last):
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/explain_hyper.py", line 428, in <module>
+    main()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/explain_hyper.py", line 417, in main
+    high = actual_causality(args)
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/explain_hyper.py", line 398, in actual_causality
+    if check_formula(phi, counterfactual, args, fold, all_aps, lasso_start, num_traces):
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/explain_hyper.py", line 220, in check_formula
+    high = highlight(f, trace, args, fold)
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/explain_hyper.py", line 42, in highlight
+    high.run(original_formula)
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/highlighter.py", line 261, in run
+    self.eval_new(node, i)
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/highlighter.py", line 309, in eval_new
+    if self.is_true(spot.Or(or_list)):
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/highlighter.py", line 273, in is_true
+    return spot_old.formula(formula.to_str())._is(spot_old.op_tt)
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 195, in str
+    string = string + child.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 177, in to_str
+    string = self.str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/formula.py", line 184, in str
+    return self.operator.to_str()
+  File "/mnt/c/Users/einat/Desktop/תואר/תואר שני/תזה/Projects/explaining-hyperproperty-violations-upgraded/explainhyper/operators.py", line 22, in to_str
+    return self.value[0]
+  File "/home/einat/miniconda/envs/hyper/lib/python3.10/types.py", line 183, in __get__
+    return self.fget(instance)
+RecursionError: maximum recursion depth exceeded

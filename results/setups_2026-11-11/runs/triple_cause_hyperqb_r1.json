@@ -1,0 +1,414 @@
+{
+    "stateVariable": "state",
+    "variables": {
+        "in0": {
+            "type": "input"
+        },
+        "in2": {
+            "type": "input"
+        },
+        "in1": {
+            "type": "input"
+        },
+        "violation": {
+            "type": "output"
+        },
+        "hit": {
+            "type": "latch"
+        }
+    },
+    "lassoStart": -1,
+    "timesteps": [
+        [
+            {
+                "state": 0,
+                "in0": true,
+                "hit": false,
+                "violation": false,
+                "in2": true,
+                "in1": true
+            },
+            {
+                "state": 0,
+                "in0": true,
+                "hit": false,
+                "violation": false,
+                "in2": true,
+                "in1": true
+            },
+            {
+                "state": 0,
+                "in0": true,
+                "hit": false,
+                "violation": false,
+                "in2": true,
+                "in1": true
+            }
+        ],
+        [
+            {
+                "state": 1,
+                "in0": true,
+                "hit": true,
+                "violation": true,
+                "in2": true,
+                "in1": true
+            },
+            {
+                "state": 1,
+                "in0": true,
+                "hit": true,
+                "violation": true,
+                "in2": true,
+                "in1": true
+            },
+            {
+                "state": 1,
+                "in0": true,
+                "hit": true,
+                "violation": true,
+                "in2": true,
+                "in1": true
+            }
+        ],
+        [
+            {
+                "state": 1,
+                "in0": true,
+                "hit": true,
+                "violation": true,
+                "in2": true,
+                "in1": true
+            },
+            {
+                "state": 1,
+                "in0": true,
+                "hit": true,
+                "violation": true,
+                "in2": true,
+                "in1": true
+            },
+            {
+                "state": 1,
+                "in0": true,
+                "hit": true,
+                "violation": true,
+                "in2": true,
+                "in1": true
+            }
+        ],
+        [
+            {
+                "state": 1,
+                "in0": true,
+                "hit": true,
+                "violation": true,
+                "in2": true,
+                "in1": true
+            },
+            {
+                "state": 1,
+                "in0": true,
+                "hit": true,
+                "violation": true,
+                "in2": true,
+                "in1": true
+            },
+            {
+                "state": 1,
+                "in0": true,
+                "hit": true,
+                "violation": true,
+                "in2": true,
+                "in1": true
+            }
+        ],
+        [
+            {
+                "state": 1,
+                "in0": false,
+                "hit": true,
+                "violation": true,
+                "in2": false,
+                "in1": false
+            },
+            {
+                "state": 1,
+                "in0": false,
+                "hit": true,
+                "violation": true,
+                "in2": false,
+                "in1": false
+            },
+            {
+                "state": 1,
+                "in0": false,
+                "hit": true,
+                "violation": true,
+                "in2": false,
+                "in1": false
+            }
+        ],
+        [
+            {
+                "state": 0,
+                "in0": true,
+                "hit": false,
+                "violation": false,
+                "in2": true,
+                "in1": true
+            },
+            {
+                "state": 0,
+                "in0": true,
+                "hit": false,
+                "violation": false,
+                "in2": true,
+                "in1": true
+            },
+            {
+                "state": 0,
+                "in0": true,
+                "hit": false,
+                "violation": false,
+                "in2": true,
+                "in1": true
+            }
+        ],
+        [
+            {
+                "state": 1,
+                "in0": true,
+                "hit": true,
+                "violation": true,
+                "in2": true,
+                "in1": true
+            },
+            {
+                "state": 1,
+                "in0": true,
+                "hit": true,
+                "violation": true,
+                "in2": true,
+                "in1": true
+            },
+            {
+                "state": 1,
+                "in0": true,
+                "hit": true,
+                "violation": true,
+                "in2": true,
+                "in1": true
+            }
+        ],
+        [
+            {
+                "state": 1,
+                "in0": true,
+                "hit": true,
+                "violation": true,
+                "in2": true,
+                "in1": true
+            },
+            {
+                "state": 1,
+                "in0": true,
+                "hit": true,
+                "violation": true,
+                "in2": true,
+                "in1": true
+            },
+            {
+                "state": 1,
+                "in0": true,
+                "hit": true,
+                "violation": true,
+                "in2": true,
+                "in1": true
+            }
+        ],
+        [
+            {
+                "state": 1,
+                "in0": false,
+                "hit": true,
+                "violation": true,
+                "in2": false,
+                "in1": false
+            },
+            {
+                "state": 1,
+                "in0": false,
+                "hit": true,
+                "violation": true,
+                "in2": false,
+                "in1": false
+            },
+            {
+                "state": 1,
+                "in0": false,
+                "hit": true,
+                "violation": true,
+                "in2": false,
+                "in1": false
+            }
+        ]
+    ],
+    "plain": "G((!(violation_0))|(!(violation_1))|(!(violation_2)))",
+    "tree": {
+        "name": "root",
+        "id": -1,
+        "children": {
+            "high": [
+                1,
+                1,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+            ],
+            "isAtomic": false,
+            "id": 0,
+            "name": "G",
+            "children": [
+                {
+                    "high": [
+                        0,
+                        1,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0
+                    ],
+                    "isAtomic": false,
+                    "id": 1,
+                    "name": "|",
+                    "children": [
+                        {
+                            "high": [
+                                0,
+                                1,
+                                0,
+                                0,
+                                0,
+                                0,
+                                0,
+                                0,
+                                0
+                            ],
+                            "isAtomic": false,
+                            "id": 3,
+                            "name": "!",
+                            "children": [
+                                {
+                                    "id": 6,
+                                    "name": "violation",
+                                    "value": 200,
+                                    "isAtomic": true,
+                                    "variable": "violation",
+                                    "trace": 0,
+                                    "high": [
+                                        0,
+                                        1,
+                                        0,
+                                        0,
+                                        0,
+                                        0,
+                                        0,
+                                        0,
+                                        0
+                                    ]
+                                }
+                            ]
+                        },
+                        {
+                            "high": [
+                                0,
+                                1,
+                                0,
+                                0,
+                                0,
+                                0,
+                                0,
+                                0,
+                                0
+                            ],
+                            "isAtomic": false,
+                            "id": 4,
+                            "name": "!",
+                            "children": [
+                                {
+                                    "id": 7,
+                                    "name": "violation",
+                                    "value": 200,
+                                    "isAtomic": true,
+                                    "variable": "violation",
+                                    "trace": 1,
+                                    "high": [
+                                        0,
+                                        1,
+                                        0,
+                                        0,
+                                        0,
+                                        0,
+                                        0,
+                                        0,
+                                        0
+                                    ]
+                                }
+                            ]
+                        },
+                        {
+                            "high": [
+                                0,
+                                1,
+                                0,
+                                0,
+                                0,
+                                0,
+                                0,
+                                0,
+                                0
+                            ],
+                            "isAtomic": false,
+                            "id": 5,
+                            "name": "!",
+                            "children": [
+                                {
+                                    "id": 8,
+                                    "name": "violation",
+                                    "value": 200,
+                                    "isAtomic": true,
+                                    "variable": "violation",
+                                    "trace": 2,
+                                    "high": [
+                                        0,
+                                        1,
+                                        0,
+                                        0,
+                                        0,
+                                        0,
+                                        0,
+                                        0,
+                                        0
+                                    ]
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    "prefix": [
+        "Forall",
+        "Forall",
+        "Forall"
+    ]
+}

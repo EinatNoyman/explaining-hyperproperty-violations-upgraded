@@ -1,6 +1,43 @@
+"""Entry point: explain a HyperLTL violation by its actual causes.
+
+Input:  -smv <system>  -f <HyperLTL formula, universal quantifiers only>
+        -f is hq syntax by default (AutoHyper or HyperQB dialect); it is
+        converted once to the MCHyper s-expression every later step works on
+        (frontends/_formula.py). -formulaFormat mchyper skips the conversion.
+Output: every minimal cause, as (AP, time step, value in Gamma, trace index).
+
+Workflow (actual_causality) -- 4 stations:
+
+  1. Gamma (preprocessing)   load_frontend -> frontends/<checker>.py
+       The external model checker (MCHyper / AutoHyper / HyperQB) runs ONCE.
+       Only its INPUT values are kept; outputs are recomputed by simulating
+       smv.py, the same simulator later used for every counterfactual.
+       The k traces (k = number of quantifiers) are merged into one trace
+       with suffixed APs (out_0, out_1, ...), so phi becomes plain LTL.
+
+  2. C~ (candidate causes)   highlighter.dot_minimization
+       smv2dot.py builds the state machine; each trace's path through it is
+       found; cvc5 unsat cores keep the inputs that decided which transition
+       was taken. C~ may contain non-causes but never misses a cause.
+
+  3. Algorithm 1 (search)    the while-loop in actual_causality
+       line 1-2  subsets of C~, smallest first (this order makes MIN correct)
+       line 3    counterfactual_for: flip C, re-simulate      (empty contingency)
+       line 4    check_formula: Gamma^f |= phi                (see station 4)
+       line 5    record C and continue -> ALL minimal causes, not only the first
+       line 6-9  ComputeContingency: NOT implemented
+
+  4. Gamma^f |= phi          check_formula -> highlight
+       Trace checking, not model checking: phi -> alternating automaton
+       (ltl2alt.py), evaluated backwards over the one concrete trace
+       (highlighter.run). Linear in the trace length.
+
+Cost: (#subsets, up to 2^|C~|) x (trace length). |C~| grows with |Gamma|, so
+the counterexample the checker returns dominates the running time.
+"""
+
 import parser
 import sys
-import aiger
 import re
 from formula import formula as spot
 import ltl2alt
@@ -9,8 +46,12 @@ import highlighter
 from translator import Translator
 import output as out
 import frontends
+from frontends import _formula
 import time
 import itertools
+import os
+import smv
+import smv2dot
 import math
 
 # Re-exported so that `explain_hyper.simulate_circuit(args, f, circuit, num_traces)`
@@ -48,6 +89,16 @@ def load_frontend(args):
     mchyper without having to know the flag exists.
     """
     name = getattr(args, "frontend", "mchyper")
+    # -f arrives in hq syntax by default; every later step works on the MCHyper
+    # s-expression, so convert it once, here. Callers that build `args` by hand
+    # (the tests) set no formulaFormat and pass the s-expression directly.
+    fmt = getattr(args, "formulaFormat", "mchyper")
+    try:
+        args.f = _formula.to_mchyper(args.f, fmt)
+    except _formula.FormulaError as exc:
+        raise frontends.FrontEndError("cannot read the formula (-formulaFormat %s): %s"
+                                      % (fmt, exc))
+    args.formulaFormat = "mchyper"        # converted: a second call must not redo it
     front = frontends.get(name)
     front.validate(args)
     return front.load(args)
@@ -152,7 +203,7 @@ def make_counterfactual_trace(rows, original_trace, lasso_start):
 
 
 def counterfactual_for(cause, original_trace, circuit, all_aps, lasso_start, num_traces):
-    """The Trace of intervene(Gamma, cause, {})."""
+    """The Trace of intervene(Gamma, cause, {}).  [Alg. 1, line 3]"""
     cause_lists = [[] for _ in range(num_traces)]
     for c in cause:
         cause_lists[c[3]].append(c)
@@ -165,6 +216,30 @@ def counterfactual_for(cause, original_trace, circuit, all_aps, lasso_start, num
     return make_counterfactual_trace(rows, original_trace, cf_lasso_start)
 
 
+def state_machine_for(args):
+    """The DOT state machine the candidate-cause step reads.
+
+    `-stateMachine` if the user gave one; otherwise it is generated from `-smv`
+    (smv2dot.py) and written next to the other outputs. Without a state machine
+    no candidate causes exist and every run would report zero causes, so a model
+    that has none (outputs reading the current inputs) is an error, not a
+    silent empty result.
+    """
+    given = getattr(args, "stateMachine", None)
+    if given:
+        return given
+    path = args.outName + ".statemachine.dot"
+    try:
+        text = smv2dot.to_dot(smv.load(args.smv))
+    except smv.SmvError as exc:
+        raise frontends.FrontEndError(
+            "cannot derive the state machine from %s: %s. Candidate causes need it; "
+            "supply one with -stateMachine." % (args.smv, exc))
+    with open(path, "w", encoding="utf-8") as handle:
+        handle.write(text)
+    return path
+
+
 def run_preprocess(args):
     # ask the selected model-checker front end for the counterexample and the
     # system it runs on
@@ -173,11 +248,9 @@ def run_preprocess(args):
     num_traces, lasso_start, all_aps = res.num_traces, res.lasso_start, res.all_aps
     circuit, trace = res.system, res.trace
 
-    list = []
-    if args.stateMachine:
-        list, _, _ = highlighter.Highlighter.dot_minimization(
-            args.stateMachine, trace, args.outName, all_aps, num_traces,
-            solver=getattr(args, "solver", "cvc5"))
+    list, _, _ = highlighter.Highlighter.dot_minimization(
+        state_machine_for(args), trace, args.outName, all_aps, num_traces,
+        solver=getattr(args, "solver", "cvc5"))
     dict = out.trace_to_json(all_aps, trace, args.outName, lasso_start, list, num_traces)
     if (negate):
         f = Translator.negate(f, True)
@@ -187,7 +260,7 @@ def run_preprocess(args):
     return high
 
 def check_formula(f, trace, args, fold, all_aps, lasso_start, num_traces=2):
-    """Does `f` hold at position 0 of `trace`?
+    """Does `f` hold at position 0 of `trace`?  [Alg. 1, line 4: Gamma^f |= phi]
 
     This used to also rewrite <outName>.json on every call, so after a run the
     file held whichever counterfactual was evaluated last rather than the
@@ -288,6 +361,7 @@ def actual_causality(args):
 
     # ask the selected model-checker front end for the counterexample and the
     # system it runs on
+    # [Alg. 1 input] Gamma: the counterexample, from the model checker
     res = load_frontend(args)
     gamma_end = time.time()
     # start time to compute cause set (C tilde)
@@ -296,12 +370,11 @@ def actual_causality(args):
     num_traces, lasso_start, all_aps = res.num_traces, res.lasso_start, res.all_aps
     circuit, trace = res.system, res.trace
 
-    state_list = []
-    candidate_lists = [[] for _ in range(num_traces)]
-    if args.stateMachine:
-        state_list, _, candidate_lists = highlighter.Highlighter.dot_minimization(
-            args.stateMachine, trace, args.outName, all_aps, num_traces,
-            solver=getattr(args, "solver", "cvc5"))
+    # [Alg. 1 input] C~: candidate causes, from unsat cores over the transitions
+    # Gamma takes in the DOT state machine (the paper assumes C~ is given)
+    state_list, _, candidate_lists = highlighter.Highlighter.dot_minimization(
+        state_machine_for(args), trace, args.outName, all_aps, num_traces,
+        solver=getattr(args, "solver", "cvc5"))
     dict = out.trace_to_json(all_aps, trace, args.outName, lasso_start, state_list, num_traces)
     # `phi` is the specification, `f` its negation: Gamma is a counterexample
     # when it satisfies f, and an intervention repairs it when the
@@ -339,6 +412,7 @@ def actual_causality(args):
     high.annotate_original_formula(fold)
     out.to_json(high, args.outName, negate, dict, num_traces)
     original_trace = trace
+    # [Alg. 1] C~ of all traces merged into one list: a cause may mix traces
     total_cause = []
     for tid in range(num_traces):
         total_cause.extend(candidate_lists[tid])
@@ -359,6 +433,8 @@ def actual_causality(args):
     max_cause_size = getattr(args, "maxCauseSize", None)
     all_minimal_causes = []
     size = 1
+    # [Alg. 1, line 1] subset sizes i = 1, 2, ... in increasing order. Going up to
+    # |C~| itself also covers line 10 ("return C~").
     while size <= len(total_cause):
         # an event that is a cause on its own cannot be part of a larger one
         events = [e for e in total_cause if [e] not in all_minimal_causes]
@@ -369,15 +445,29 @@ def actual_causality(args):
             print("stopping at cause size %s (-maxCauseSize); larger causes "
                   "were not searched" % max_cause_size)
             break
+        # [Alg. 1, line 2] every subset C of C~ with |C| = i
         for subset in findsubsets(events, size):
+            # MIN: skip a superset of a cause already found (needed because,
+            # unlike the paper, the search continues after the first cause)
             if any(fs <= set(subset) for fs in found_sets):
                 continue                  # not minimal
+            # [Alg. 1, line 3] Gamma^f = intervene(Gamma, C, {}): flip C and
+            # re-simulate the system, with the EMPTY contingency
             counterfactual = counterfactual_for(subset, original_trace, circuit, all_aps,
                                                 lasso_start, num_traces)
+            # [Alg. 1, line 4] if Gamma^f |= phi
             if check_formula(phi, counterfactual, args, fold, all_aps, lasso_start, num_traces):
+                # [Alg. 1, line 5] C is a cause. Differs from the paper: instead
+                # of returning the first cause, record it and keep searching, so
+                # ALL minimal causes are reported
                 minimal_cause = list(subset)
+                # sanity re-check of the same condition (not in the paper)
                 verify_cause(minimal_cause, original_trace, phi, fold, args, circuit, all_aps, lasso_start, num_traces)
                 all_minimal_causes.append(minimal_cause)
+            # [Alg. 1, lines 6-9] NOT IMPLEMENTED: ComputeContingency is never
+            # called. A subset whose empty-contingency counterfactual still
+            # violates phi is rejected, so causes that need a contingency
+            # (preemption) are not found.
         size = size + 1
     print("The time of the minimality search (time(search)):")
     print(time.time() - search_start)

@@ -2,7 +2,7 @@
 
 A verifier that accepts everything is worthless, so most of these tests are
 negative controls: causes that must be rejected, and must be rejected for the
-right reason. Everything here runs on files committed under examples/ (or
+right reason. Everything here runs on files committed under benchmarks/examples/ (or
 built in tmp_path), never on generated run directories.
 """
 
@@ -18,7 +18,7 @@ sys.path.insert(0, os.path.join(REPO, "tools"))
 
 import verify_cause as v  # noqa: E402
 
-EXAMPLES = os.path.join(REPO, "examples")
+EXAMPLES = os.path.join(REPO, "benchmarks", "examples")
 
 RUNNING_PHI = "G(((lo_0)<->(lo_1))&((ho_0)<->(ho_1)))"
 

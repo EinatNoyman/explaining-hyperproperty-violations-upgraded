@@ -1,0 +1,112 @@
+Model Creation Time: 0.050681292
+Encoding Time: 0.005473334
+result: unsat.
+
+State 0:
+  req0_0_A = true
+  req0_0_B = true
+  req1_0_A = true
+  req1_0_B = true
+  state0_0_A = false
+  state0_0_B = false
+  state1_0_A = false
+  state1_0_B = false
+  state2_0_A = false
+  state2_0_B = false
+
+State 1:
+  req0_1_A = true
+  req0_1_B = false
+  req1_1_A = false
+  req1_1_B = true
+  state0_1_A = true
+  state0_1_B = true
+  state1_1_A = true
+  state1_1_B = true
+  state2_1_A = false
+  state2_1_B = false
+
+State 2:
+  req0_2_A = true
+  req0_2_B = true
+  req1_2_A = true
+  req1_2_B = true
+  state0_2_A = false
+  state0_2_B = false
+  state1_2_A = false
+  state1_2_B = true
+  state2_2_A = true
+  state2_2_B = false
+
+State 3:
+  req0_3_A = false
+  req0_3_B = true
+  req1_3_A = true
+  req1_3_B = false
+  state0_3_A = true
+  state0_3_B = true
+  state1_3_A = true
+  state1_3_B = true
+  state2_3_A = false
+  state2_3_B = false
+
+State 4:
+  req0_4_A = true
+  req0_4_B = false
+  req1_4_A = false
+  req1_4_B = true
+  state0_4_A = false
+  state0_4_B = false
+  state1_4_A = true
+  state1_4_B = false
+  state2_4_A = false
+  state2_4_B = true
+
+State 5:
+  req0_5_A = false
+  req0_5_B = true
+  req1_5_A = true
+  req1_5_B = false
+  state0_5_A = true
+  state0_5_B = true
+  state1_5_A = false
+  state1_5_B = true
+  state2_5_A = false
+  state2_5_B = false
+
+State 6:
+  req0_6_A = true
+  req0_6_B = false
+  req1_6_A = false
+  req1_6_B = true
+  state0_6_A = false
+  state0_6_B = false
+  state1_6_A = true
+  state1_6_B = false
+  state2_6_A = false
+  state2_6_B = true
+
+State 7:
+  req0_7_A = false
+  req0_7_B = true
+  req1_7_A = true
+  req1_7_B = false
+  state0_7_A = true
+  state0_7_B = true
+  state1_7_A = false
+  state1_7_B = true
+  state2_7_A = false
+  state2_7_B = false
+
+State 8:
+  req0_8_A = false
+  req0_8_B = false
+  req1_8_A = false
+  req1_8_B = false
+  state0_8_A = false
+  state0_8_B = false
+  state1_8_A = true
+  state1_8_B = false
+  state2_8_A = false
+  state2_8_B = true
+Solve Time: 0.01

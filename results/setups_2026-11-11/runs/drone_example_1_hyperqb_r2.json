@@ -1,0 +1,381 @@
+{
+    "stateVariable": "state",
+    "variables": {
+        "up": {
+            "type": "input"
+        },
+        "bound": {
+            "type": "input"
+        },
+        "increase": {
+            "type": "output"
+        },
+        "emergency": {
+            "type": "output"
+        },
+        "state1": {
+            "type": "latch"
+        },
+        "state0": {
+            "type": "latch"
+        }
+    },
+    "lassoStart": -1,
+    "timesteps": [
+        [
+            {
+                "state": 0,
+                "bound": false,
+                "emergency": false,
+                "state1": false,
+                "state0": false,
+                "up": false,
+                "increase": false
+            },
+            {
+                "state": 0,
+                "bound": false,
+                "emergency": false,
+                "state1": false,
+                "state0": false,
+                "up": false,
+                "increase": false
+            }
+        ],
+        [
+            {
+                "state": 2,
+                "bound": false,
+                "emergency": false,
+                "state1": false,
+                "state0": true,
+                "up": false,
+                "increase": false
+            },
+            {
+                "state": 2,
+                "bound": false,
+                "emergency": false,
+                "state1": false,
+                "state0": true,
+                "up": false,
+                "increase": false
+            }
+        ],
+        [
+            {
+                "state": 2,
+                "bound": false,
+                "emergency": false,
+                "state1": false,
+                "state0": true,
+                "up": true,
+                "increase": false
+            },
+            {
+                "state": 2,
+                "bound": false,
+                "emergency": false,
+                "state1": false,
+                "state0": true,
+                "up": false,
+                "increase": false
+            }
+        ],
+        [
+            {
+                "state": 3,
+                "bound": true,
+                "emergency": false,
+                "state1": true,
+                "state0": true,
+                "up": false,
+                "increase": true
+            },
+            {
+                "state": 2,
+                "bound": true,
+                "emergency": false,
+                "state1": false,
+                "state0": true,
+                "up": false,
+                "increase": false
+            }
+        ],
+        [
+            {
+                "state": 2,
+                "bound": false,
+                "emergency": false,
+                "state1": false,
+                "state0": true,
+                "up": true,
+                "increase": false
+            },
+            {
+                "state": 1,
+                "bound": false,
+                "emergency": true,
+                "state1": true,
+                "state0": false,
+                "up": false,
+                "increase": false
+            }
+        ],
+        [
+            {
+                "state": 3,
+                "bound": true,
+                "emergency": false,
+                "state1": true,
+                "state0": true,
+                "up": false,
+                "increase": true
+            },
+            {
+                "state": 2,
+                "bound": true,
+                "emergency": false,
+                "state1": false,
+                "state0": true,
+                "up": false,
+                "increase": false
+            }
+        ],
+        [
+            {
+                "state": 2,
+                "bound": true,
+                "emergency": false,
+                "state1": false,
+                "state0": true,
+                "up": false,
+                "increase": false
+            },
+            {
+                "state": 1,
+                "bound": true,
+                "emergency": true,
+                "state1": true,
+                "state0": false,
+                "up": false,
+                "increase": false
+            }
+        ],
+        [
+            {
+                "state": 1,
+                "bound": true,
+                "emergency": true,
+                "state1": true,
+                "state0": false,
+                "up": false,
+                "increase": false
+            },
+            {
+                "state": 1,
+                "bound": true,
+                "emergency": true,
+                "state1": true,
+                "state0": false,
+                "up": false,
+                "increase": false
+            }
+        ],
+        [
+            {
+                "state": 1,
+                "bound": false,
+                "emergency": true,
+                "state1": true,
+                "state0": false,
+                "up": false,
+                "increase": false
+            },
+            {
+                "state": 1,
+                "bound": false,
+                "emergency": true,
+                "state1": true,
+                "state0": false,
+                "up": false,
+                "increase": false
+            }
+        ]
+    ],
+    "plain": "(G((bound_0)<->(bound_1)))->(G((emergency_0)<->(emergency_1)))",
+    "tree": {
+        "name": "root",
+        "id": -1,
+        "children": {
+            "high": [
+                1,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+            ],
+            "isAtomic": false,
+            "id": 0,
+            "name": "->",
+            "children": [
+                {
+                    "high": [
+                        1,
+                        1,
+                        1,
+                        1,
+                        1,
+                        1,
+                        1,
+                        1,
+                        1
+                    ],
+                    "isAtomic": false,
+                    "id": 1,
+                    "name": "G",
+                    "children": [
+                        {
+                            "high": [
+                                1,
+                                1,
+                                1,
+                                1,
+                                1,
+                                1,
+                                1,
+                                1,
+                                1
+                            ],
+                            "isAtomic": false,
+                            "id": 2,
+                            "name": "<->",
+                            "children": [
+                                {
+                                    "high": [
+                                        1,
+                                        1,
+                                        1,
+                                        1,
+                                        1,
+                                        1,
+                                        1,
+                                        1,
+                                        1
+                                    ],
+                                    "isAtomic": true,
+                                    "id": 5,
+                                    "name": "bound",
+                                    "value": 200,
+                                    "variable": "bound",
+                                    "trace": 0
+                                },
+                                {
+                                    "high": [
+                                        1,
+                                        1,
+                                        1,
+                                        1,
+                                        1,
+                                        1,
+                                        1,
+                                        1,
+                                        1
+                                    ],
+                                    "isAtomic": true,
+                                    "id": 6,
+                                    "name": "bound",
+                                    "value": 200,
+                                    "variable": "bound",
+                                    "trace": 1
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "high": [
+                        1,
+                        1,
+                        1,
+                        1,
+                        1,
+                        0,
+                        0,
+                        0,
+                        0
+                    ],
+                    "isAtomic": false,
+                    "id": 10,
+                    "name": "G",
+                    "children": [
+                        {
+                            "high": [
+                                0,
+                                0,
+                                0,
+                                0,
+                                1,
+                                0,
+                                0,
+                                0,
+                                0
+                            ],
+                            "isAtomic": false,
+                            "id": 11,
+                            "name": "<->",
+                            "children": [
+                                {
+                                    "high": [
+                                        0,
+                                        0,
+                                        0,
+                                        0,
+                                        1,
+                                        0,
+                                        0,
+                                        0,
+                                        0
+                                    ],
+                                    "isAtomic": true,
+                                    "id": 14,
+                                    "name": "emergency",
+                                    "value": 200,
+                                    "variable": "emergency",
+                                    "trace": 0
+                                },
+                                {
+                                    "high": [
+                                        0,
+                                        0,
+                                        0,
+                                        0,
+                                        1,
+                                        0,
+                                        0,
+                                        0,
+                                        0
+                                    ],
+                                    "isAtomic": true,
+                                    "id": 15,
+                                    "name": "emergency",
+                                    "value": 200,
+                                    "variable": "emergency",
+                                    "trace": 1
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    "prefix": [
+        "Forall",
+        "Forall"
+    ]
+}
